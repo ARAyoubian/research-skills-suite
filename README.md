@@ -2,7 +2,7 @@
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm_Noncommercial_1.0.0-blue.svg)](./LICENSE)
 [![Handoff Spec](https://img.shields.io/badge/Inter--Skill_Contract-Handoff_Spec_v1.0-teal.svg)](./skills/team-coordinator/references/handoff_spec_v1.md)
-[![DOI](https://img.shields.io/badge/DOI-Pending_Zenodo_Release-lightgrey.svg)](#citation)
+[![DOI](https://zenodo.org/badge/github/1506850783.svg)](https://doi.org/10.5281/zenodo.25521145)
 
 > **Ethical, Zero-Ghostwriting AI Research Coordination & Mentoring Architecture**  
 > مجموعه اسکیل‌های هماهنگ مدیریت تیم پژوهش و منتورینگ علمی (بدون شبح‌نویسی)
