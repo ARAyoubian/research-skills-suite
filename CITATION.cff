@@ -4,10 +4,10 @@ title: "NOETRA Research Skills Suite: Team Coordinator & Researching Assistant"
 version: "1.0.0"
 date-released: "2026-12-11"
 license: "PolyForm-Noncommercial-1.0.0"
-repository-code: "https://github.com/<your-username>/<your-repo-name>"
+repository-code: "https://github.com/ARAyoubian/research-skills-suite"
 authors:
   - name: "NOETRA"
-    alias: "[Author Full Name]"
+    alias: "Amirreza Ayoubian"
     affiliation: "Tehran University of Medical Sciences (TUMS)"
 keywords:
   - research-mentoring
