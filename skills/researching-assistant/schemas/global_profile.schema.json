@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Researcher Global Profile",
+  "type": "object",
+  "required": [
+    "researcher_id",
+    "full_name",
+    "academic_field",
+    "degree_level",
+    "research_experience",
+    "interaction_mode",
+    "report_email",
+    "onboarding_completed",
+    "completed_projects_count",
+    "active_projects"
+  ],
+  "properties": {
+    "researcher_id": { "type": "string", "minLength": 1 },
+    "full_name": { "type": "string", "minLength": 1 },
+    "academic_field": { "type": "string", "minLength": 1 },
+    "degree_level": { "type": "string", "minLength": 1 },
+    "research_experience": { "type": "string", "enum": ["none", "experienced"] },
+    "interaction_mode": { "type": "string", "enum": ["mentorship", "assistant"] },
+    "report_email": { "type": "string", "format": "email", "description": "Default supervisor email used when a project has no dedicated report_email." },
+    "license_access": { "type": "string", "enum": ["free_only", "institutional"] },
+    "os_platform": { "type": "string", "enum": ["windows", "macos", "linux"] },
+    "weekly_hours_budget": { "type": "number", "minimum": 1, "maximum": 80 },
+    "onboarding_completed": { "type": "boolean" },
+    "schedule_created": { "type": "boolean" },
+    "completed_projects_count": { "type": "integer", "minimum": 0 },
+    "active_projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["project_id", "title", "folder", "status"],
+        "properties": {
+          "project_id": { "type": "string" },
+          "title": { "type": "string" },
+          "folder": { "type": "string" },
+          "status": { "type": "string", "enum": ["active", "completed", "paused"] },
+          "report_email": { "type": "string", "format": "email", "description": "Optional project-specific supervisor email overriding global_profile.json report_email." }
+        }
+      }
+    }
+  }
+}

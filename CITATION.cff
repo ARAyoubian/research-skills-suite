@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use Team Coordinator or Researching Assistant in your academic work, please cite this repository."
+title: "NOETRA Research Skills Suite: Team Coordinator & Researching Assistant"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: "PolyForm-Noncommercial-1.0.0"
+repository-code: "https://github.com/ARAyoubian/research-skills-suite"
+authors:
+  - family-names: "Ayoubian"
+    given-names: "Amirreza"
+    alias: "NOETRA"
+    affiliation: "Tehran University of Medical Sciences (TUMS)"
+keywords:
+  - research-mentoring
+  - zero-ghostwriting
+  - credit-taxonomy
+  - equator-network
+  - prisma-2020
+  - strobe
+  - consort-2025
+  - tripod-ai
+  - fsrs
+  - ai-skills
+abstract: >
+  A coordinated two-skill AI agent architecture for ethical, zero-ghostwriting
+  academic research management and mentoring. Team Coordinator generates
+  EQUATOR-compliant Work Breakdown Structures, CRediT role allocations, and
+  per-researcher Handoff Spec v1.0 packages. Researching Assistant ingests
+  these packages into isolated project workspaces, provides Socratic
+  methodology tutoring, 50-tool software coaching, FSRS concept review, and
+  bilingual (Persian + English) 72-hour progress digests routed to per-project
+  or default supervisor emails.

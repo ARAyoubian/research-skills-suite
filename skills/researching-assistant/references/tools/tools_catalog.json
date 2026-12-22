@@ -1,0 +1,1503 @@
+{
+  "version": "1.0",
+  "total_tools": 50,
+  "total_tutorials": 100,
+  "tools": [
+    {
+      "id": "rayyan",
+      "name": "Rayyan",
+      "category_id": "cat-1",
+      "category_fa": "۱. جستجو، غربالگری مرور نظام‌مند و علم‌سنجی",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "رایگان (نسخه پایه) / تجاری",
+      "free_alternatives": [],
+      "description_fa": "پلتفرم وب و موبایل برای غربالگری کور دوگانه (Title/Abstract Screening)، حذف خودکار تکراری‌ها و برچسب‌گذاری معیارهای ورود و خروج در مرورهای نظام‌مند.",
+      "tutorials": [
+        {
+          "title": "How to do a Systematic Review | Rayyan Systematic Review Tutorial",
+          "url": "https://www.youtube.com/watch?v=1YWABilWWIg",
+          "channel": "Rayyan",
+          "duration": "14:02",
+          "format": "quick_start",
+          "summary_fa": "آموزش رسمی از صفر تا صد شامل ساخت پروژه، حذف تکراری‌ها، غربالگری کور، برچسب‌گذاری، رتبه‌بندی هوش مصنوعی، حل تعارض و خروجی گرفتن."
+        },
+        {
+          "title": "How to Use Rayyan (Quick Start Guide) for Systematic Review",
+          "url": "https://www.youtube.com/watch?v=mb_NYwA3YLQ",
+          "channel": "Learn Meta-Analysis",
+          "duration": "17:27",
+          "format": "quick_start",
+          "summary_fa": "راهنمای گام‌به‌گام آکادمیک برای شروع مرور نظام‌مند، غربالگری عنوان/چکیده و متن کامل و آشنایی با نقاط قوت و محدودیت‌ها."
+        }
+      ]
+    },
+    {
+      "id": "covidence",
+      "name": "Covidence",
+      "category_id": "cat-1",
+      "category_fa": "۱. جستجو، غربالگری مرور نظام‌مند و علم‌سنجی",
+      "track": "universal",
+      "cost_tier": "commercial",
+      "license_note_fa": "تجاری / اشتراک دانشگاهی",
+      "free_alternatives": [
+        "Rayyan",
+        "ASReview LAB"
+      ],
+      "description_fa": "استاندارد طلایی مرورهای نظام‌مند (همکار رسمی کاکرین) با پوشش کامل از غربالگری، حل تعارض داوران، استخراج داده، ارزیابی خطر سوگیری و تولید خودکار فلوچارت PRISMA.",
+      "tutorials": [
+        {
+          "title": "Step 2: Screening in Covidence",
+          "url": "https://www.youtube.com/watch?v=3SOMpJ_r91M",
+          "channel": "Covidence",
+          "duration": "58:22",
+          "format": "full_course",
+          "summary_fa": "وبینار کامل رسمی درباره غربالگری عنوان/چکیده و متن کامل، حل تعارض داوران، آپلود گروهی PDF، ردیابی PRISMA و محاسبه توافق بین ارزیابان."
+        },
+        {
+          "title": "Covidence for Systematic Reviews: Essentials for Students and Researchers",
+          "url": "https://www.youtube.com/watch?v=4TkT3ZpVYHA",
+          "channel": "LSU Health Libraries",
+          "duration": "41:47",
+          "format": "full_course",
+          "summary_fa": "کارگاه کتابخانه علوم پزشکی درباره جایگاه Covidence در کل چرخه مرور نظام‌مند، غربالگری، ثبت تصمیم‌ها و استخراج داده."
+        }
+      ]
+    },
+    {
+      "id": "asreview_lab",
+      "name": "ASReview LAB",
+      "category_id": "cat-1",
+      "category_fa": "۱. جستجو، غربالگری مرور نظام‌مند و علم‌سنجی",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "نرم‌افزار متن‌باز مبتنی بر یادگیری فعال (Active Learning) برای اولویت‌بندی و غربالگری سریع هزاران مقاله در مرورهای بسیار بزرگ.",
+      "tutorials": [
+        {
+          "title": "Systematic Reviews with ASReview: Applying SAFE, PRISMA2020 & RDAL",
+          "url": "https://www.youtube.com/watch?v=4XhNYJxOGkA",
+          "channel": "Diego N Medina",
+          "duration": "44:07",
+          "format": "full_course",
+          "summary_fa": "آموزش جامع غربالگری با یادگیری فعال (Active Learning) در ASReview LAB منطبق بر پروتکل SAFE و استاندارد PRISMA 2020."
+        },
+        {
+          "title": "Installing and Using ASReview",
+          "url": "https://www.youtube.com/watch?v=ntE6wX2hFys",
+          "channel": "Learn Meta-Analysis",
+          "duration": "07:29",
+          "format": "quick_start",
+          "summary_fa": "راهنمای عملی نصب لوکال ASReview، بارگذاری دیتاست رفرنس‌ها و شروع سریع غربالگری هوشمند مقالات."
+        }
+      ]
+    },
+    {
+      "id": "vosviewer",
+      "name": "VOSviewer",
+      "category_id": "cat-1",
+      "category_fa": "۱. جستجو، غربالگری مرور نظام‌مند و علم‌سنجی",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان",
+      "free_alternatives": [],
+      "description_fa": "نرم‌افزار استاندارد علم‌سنجی برای ساخت و مصورسازی شبکه‌های هم‌رخدادی کلیدواژه، هم‌نویسندگی و هم‌استنادی از خروجی‌های PubMed، Scopus، Web of Science و OpenAlex.",
+      "tutorials": [
+        {
+          "title": "Bibliometric Analysis with VOSviewer, Excel & Thesaurus File | A Complete Guide",
+          "url": "https://www.youtube.com/watch?v=uLgIcqJWnVY",
+          "channel": "MyEdugateway",
+          "duration": "50:37",
+          "format": "full_course",
+          "summary_fa": "دوره کامل علم‌سنجی شامل خروجی Web of Science، ساخت نقشه در VOSviewer، پاک‌سازی کلیدواژه‌ها با فایل Thesaurus و تحلیل خوشه‌ها."
+        },
+        {
+          "title": "VOSviewer: Learn to use VOSviewer (Beginner Tutorial)",
+          "url": "https://www.youtube.com/watch?v=cKPDo2_U0sY",
+          "channel": "Gary Eckstein",
+          "duration": "07:27",
+          "format": "quick_start",
+          "summary_fa": "آموزش سریع و شفاف برای مبتدیان جهت ورود رکوردها و رسم شبکه هم‌رخدادی کلیدواژه‌ها."
+        }
+      ]
+    },
+    {
+      "id": "biblioshiny_bibliometrix_r",
+      "name": "Biblioshiny / bibliometrix (R)",
+      "category_id": "cat-1",
+      "category_fa": "۱. جستجو، غربالگری مرور نظام‌مند و علم‌سنجی",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان",
+      "free_alternatives": [],
+      "description_fa": "ابزارهای تخصصی تحلیل علم‌سنجی پیشرفته، شناسایی نقاط عطف پژوهشی (Citation Bursts) و ترسیم نقشه‌های تکامل موضوعی.",
+      "tutorials": [
+        {
+          "title": "Bibliometric Analysis Using Biblioshiny in RStudio | Step-by-Step Guide for Researchers",
+          "url": "https://www.youtube.com/watch?v=eItdXZWuvMw",
+          "channel": "Future",
+          "duration": "1:45:06",
+          "format": "full_course",
+          "summary_fa": "آموزش کامل و بدون نیاز به کدنویسی شامل نصب bibliometrix در RStudio، اجرای محیط وب Biblioshiny و نگاشت ساختارهای فکری و روندها."
+        },
+        {
+          "title": "Bibliometric Analysis Made Easy with Biblioshiny",
+          "url": "https://www.youtube.com/watch?v=4NaLLK3-QcE",
+          "channel": "Dr. USP",
+          "duration": "31:34",
+          "format": "full_course",
+          "summary_fa": "اجرای عملی روی ۵۴۵ مقاله شامل ادغام پایگاه‌ها، نمودار سه‌فیلدی (Three-Field Plot)، قانون لوتکا و خوشه‌بندی موضوعی."
+        }
+      ]
+    },
+    {
+      "id": "connected_papers_researchrabbit",
+      "name": "Connected Papers & ResearchRabbit",
+      "category_id": "cat-1",
+      "category_fa": "۱. جستجو، غربالگری مرور نظام‌مند و علم‌سنجی",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "Freemium",
+      "free_alternatives": [],
+      "description_fa": "موتورهای گراف استنادی برای کشف مقالات مرتبط، ردیابی مقالات پایه و دریافت هشدار انتشار مقالات جدید در موضوع مطالعه.",
+      "tutorials": [
+        {
+          "title": "First Time User's Guide to Connected Papers for Research",
+          "url": "https://www.youtube.com/watch?v=RWu5eA-j7yU",
+          "channel": "Andy Stapleton",
+          "duration": "10:23",
+          "format": "quick_start",
+          "summary_fa": "آموزش کامل Connected Papers برای جستجو با DOI، خواندن گراف شباهت، و کشف مقالات پایه (Prior) و مشتق‌شده (Derivative)."
+        },
+        {
+          "title": "Lost in the Literature? Mushtaq Bilal shows you how to start your literature review",
+          "url": "https://www.youtube.com/watch?v=hXzXgDvM1Po",
+          "channel": "ResearchRabbit",
+          "duration": "27:58",
+          "format": "full_course",
+          "summary_fa": "آموزش رسمی ResearchRabbit شامل ساخت کالکشن، انتخاب مقالات بذر، گراف استنادی، اتصال به Zotero و فیلتر دسترسی آزاد."
+        }
+      ]
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero",
+      "category_id": "cat-2",
+      "category_fa": "۲. مدیریت رفرنس و یادداشت‌برداری پژوهشی",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "محبوب‌ترین مدیر رفرنس رایگان و متن‌باز با پشتیبانی از بیش از ۹۰۰۰ سبک استناددهی (ونکوور، AMA، APA)، پی‌دی‌اف‌خوان داخلی، افزونه Word/Google Docs و هماهنگی عالی با Obsidian.",
+      "tutorials": [
+        {
+          "title": "How To Use Zotero (Including Zotero Connector) - Full Tutorial With Examples",
+          "url": "https://www.youtube.com/watch?v=tnbwKj6-pD8",
+          "channel": "Grad Coach",
+          "duration": "24:23",
+          "format": "quick_start",
+          "summary_fa": "آموزش کامل از نصب و افزونه مرورگر تا ورود مقاله با DOI/PMID، حاشیه‌نویسی PDF و استناددهی خودکار در Word و Google Docs."
+        },
+        {
+          "title": "Learning Zotero 8 Workshop - Spring 2026",
+          "url": "https://www.youtube.com/watch?v=iun7h5cv2Ms",
+          "channel": "OSU-Tulsa Library",
+          "duration": "42:03",
+          "format": "full_course",
+          "summary_fa": "کارگاه دانشگاهی به‌روز ۲۰۲۶ برای تسلط بر قابلیت‌ها و جریان کار نسخه‌های جدید Zotero 7 و Zotero 8."
+        }
+      ]
+    },
+    {
+      "id": "endnote",
+      "name": "EndNote",
+      "category_id": "cat-2",
+      "category_fa": "۲. مدیریت رفرنس و یادداشت‌برداری پژوهشی",
+      "track": "universal",
+      "cost_tier": "commercial",
+      "license_note_fa": "تجاری / دانشگاهی",
+      "free_alternatives": [
+        "Zotero"
+      ],
+      "description_fa": "نرم‌افزار کلاسیک و بسیار رایج در دانشگاه‌های علوم پزشکی برای مدیریت کتابخانه‌های بسیار حجیم، جستجوی مستقیم در PubMed و حذف تکراری‌های مرور نظام‌مند.",
+      "tutorials": [
+        {
+          "title": "Library Research Training for Clinical Researchers - Managing Your Research Flow with EndNote",
+          "url": "https://www.youtube.com/watch?v=64cbdSUlez0",
+          "channel": "UTHSC Library",
+          "duration": "41:49",
+          "format": "full_course",
+          "summary_fa": "کارگاه تخصصی پژوهشگران بالینی شامل ساخت کتابخانه، ورود از پایگاه‌های پزشکی، دانلود خودکار PDF و Cite While You Write."
+        },
+        {
+          "title": "How To Use EndNote (A Complete Beginner's Guide)",
+          "url": "https://www.youtube.com/watch?v=XpqGuIJbP2I",
+          "channel": "Steven Bradburn",
+          "duration": "14:19",
+          "format": "quick_start",
+          "summary_fa": "آموزش فصل‌بندی‌شده از صفر تا صد شامل حذف تکراری‌ها، گروه‌بندی، اتصال به Word و تغییر سبک رفرنس‌دهی."
+        }
+      ]
+    },
+    {
+      "id": "mendeley_reference_manager",
+      "name": "Mendeley Reference Manager",
+      "category_id": "cat-2",
+      "category_fa": "۲. مدیریت رفرنس و یادداشت‌برداری پژوهشی",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "Freemium",
+      "free_alternatives": [],
+      "description_fa": "مدیر رفرنس متعلق به الزویر با همگام‌سازی ابری ساده و افزونه Mendeley Cite برای ورد؛ مناسب پروژه‌های تیمی سبک.",
+      "tutorials": [
+        {
+          "title": "How To Use Mendeley (Including Web Importer & Cite) - Full Tutorial With Examples",
+          "url": "https://www.youtube.com/watch?v=PJXnfBSq4Lg",
+          "channel": "Grad Coach",
+          "duration": "21:18",
+          "format": "quick_start",
+          "summary_fa": "راهنمای جامع شامل ساخت حساب، Web Importer، افزونه Mendeley Cite در Word، هایلایت PDF و ساخت کتاب‌نامه."
+        },
+        {
+          "title": "How To Use Mendeley Reference Manager (Complete Beginner's Guide)",
+          "url": "https://www.youtube.com/watch?v=OzFHGFnAM2Q",
+          "channel": "Steven Bradburn",
+          "duration": "16:53",
+          "format": "quick_start",
+          "summary_fa": "آموزش کامل مبتدی شامل برچسب‌گذاری، فیلتر کردن، گروه‌های خصوصی، Notebook و دسترسی ابری."
+        }
+      ]
+    },
+    {
+      "id": "obsidian_zotero",
+      "name": "Obsidian (با اتصال به Zotero)",
+      "category_id": "cat-2",
+      "category_fa": "۲. مدیریت رفرنس و یادداشت‌برداری پژوهشی",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "محبوب‌ترین مدیر رفرنس رایگان و متن‌باز با پشتیبانی از بیش از ۹۰۰۰ سبک استناددهی (ونکوور، AMA، APA)، پی‌دی‌اف‌خوان داخلی، افزونه Word/Google Docs و هماهنگی عالی با Obsidian.",
+      "tutorials": [
+        {
+          "title": "How to Connect Zotero and Obsidian for the ULTIMATE PhD Workflow",
+          "url": "https://www.youtube.com/watch?v=hRCiuycpAIU",
+          "channel": "Girl in Blue Music",
+          "duration": "21:51",
+          "format": "quick_start",
+          "summary_fa": "جریان کار کامل دکترا برای انتقال خودکار هایلایت‌های Zotero به Obsidian با قالب‌های سفارشی، یادداشت‌های اتمی و Graph View."
+        },
+        {
+          "title": "Zettelkasten workflow for research papers | Zotero & Obsidian link",
+          "url": "https://www.youtube.com/watch?v=D9ivU_IKO6M",
+          "channel": "Artem Kirsanov",
+          "duration": "13:58",
+          "format": "quick_start",
+          "summary_fa": "آموزش پژوهشگر علوم اعصاب برای پیاده‌سازی سیستم زتلکاستن و اتصال Zotero به Obsidian با Better BibTeX."
+        }
+      ]
+    },
+    {
+      "id": "g_power",
+      "name": "G*Power",
+      "category_id": "cat-3",
+      "category_fa": "۳. طراحی مطالعه، محاسبه حجم نمونه و گردآوری داده",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان",
+      "free_alternatives": [],
+      "description_fa": "استاندارد دانشگاهی محاسبه حجم نمونه و توان آماری برای آزمون‌های t، ANOVA، کای‌اسکوئر، همبستگی و رگرسیون پیش از تصویب پروپوزال.",
+      "tutorials": [
+        {
+          "title": "G*Power 3.1 Tutorials (Full Playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLvYqRUmlLZUMgwEM-fo6uSs5FpaOJR0lN",
+          "channel": "Alexander Swan, Ph.D.",
+          "duration": "Playlist",
+          "format": "full_course",
+          "summary_fa": "پلی‌لیست کامل آموزش تحلیل توان آماری و محاسبه حجم نمونه در G*Power 3.1 برای آزمون‌های اصلی آماری."
+        },
+        {
+          "title": "How to Calculate Sample Size for RCT Using G Power: Step-by-Step Tutorial",
+          "url": "https://www.youtube.com/watch?v=L5LJIm-h9bc",
+          "channel": "Rehab Academia",
+          "duration": "03:04",
+          "format": "quick_start",
+          "summary_fa": "آموزش سریع و کاربردی محاسبه حجم نمونه کارآزمایی بالینی تصادفی‌شده (RCT) شامل تنظیم آلفا، توان، اندازه اثر و ریزش نمونه."
+        }
+      ]
+    },
+    {
+      "id": "redcap",
+      "name": "REDCap",
+      "category_id": "cat-3",
+      "category_fa": "۳. طراحی مطالعه، محاسبه حجم نمونه و گردآوری داده",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان برای دانشگاه‌ها",
+      "free_alternatives": [],
+      "description_fa": "پلتفرم امن و استاندارد جهانی برای ساخت فرم‌های ثبت داده بالینی (eCRF)، مطالعات طولی، تصادفی‌سازی و پرسشنامه‌های منطبق با HIPAA و 21 CFR Part 11 با خروجی مستقیم برای SPSS و R.",
+      "tutorials": [
+        {
+          "title": "REDCap Training Series - REDCap Beginner Course",
+          "url": "https://www.youtube.com/watch?v=PL7VjUB_-8g",
+          "channel": "UA CB2: REDCap",
+          "duration": "2:10:14",
+          "format": "full_course",
+          "summary_fa": "دوره کامل مقدماتی دانشگاه آریزونا برای یادگیری اصول طراحی پایگاه داده بالینی در REDCap همراه با فایل تمرین."
+        },
+        {
+          "title": "WashU REDCap - Creating Forms and Surveys",
+          "url": "https://www.youtube.com/watch?v=z_6roDn_qAY",
+          "channel": "WashU REDCap Support",
+          "duration": "1:20:45",
+          "format": "full_course",
+          "summary_fa": "وبینار دانشگاه واشنگتن درباره ساخت فرم‌های ثبت داده، فیلدهای محاسباتی، فعال‌سازی پرسشنامه آنلاین و تست ابزار."
+        }
+      ]
+    },
+    {
+      "id": "openclinica",
+      "name": "OpenClinica",
+      "category_id": "cat-3",
+      "category_fa": "۳. طراحی مطالعه، محاسبه حجم نمونه و گردآوری داده",
+      "track": "biomed",
+      "cost_tier": "commercial",
+      "license_note_fa": "متن‌باز / تجاری",
+      "free_alternatives": [],
+      "description_fa": "سیستم‌های تخصصی مدیریت داده‌های کارآزمایی بالینی (Clinical Trial EDC) با ثبت دقیق تاریخچه تغییرات (Audit Trail) برای مطالعات چندمرکزی و رگولاتوری.",
+      "tutorials": [
+        {
+          "title": "OpenClinica: from zero to CRF in 10 minutes",
+          "url": "https://www.youtube.com/watch?v=Mz67XBwDZes",
+          "channel": "OpenClinica",
+          "duration": "10:12",
+          "format": "quick_start",
+          "summary_fa": "آموزش رسمی طراحی فرم گزارش مورد بالینی (CRF) با آیتم‌های تکرارشونده در OpenClinica."
+        },
+        {
+          "title": "E-Freeze Training - OpenClinica Introduction and Data Entry | NPEU",
+          "url": "https://www.youtube.com/watch?v=hl8-I68ZBRo",
+          "channel": "NPEU, University of Oxford",
+          "duration": "13:04",
+          "format": "quick_start",
+          "summary_fa": "آموزش کارآزمایی بالینی دانشگاه آکسفورد درباره ناوبری و ورود استاندارد داده‌های بالینی در OpenClinica."
+        }
+      ]
+    },
+    {
+      "id": "qualtrics",
+      "name": "Qualtrics",
+      "category_id": "cat-3",
+      "category_fa": "۳. طراحی مطالعه، محاسبه حجم نمونه و گردآوری داده",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "متن‌باز / Freemium",
+      "free_alternatives": [
+        "LimeSurvey"
+      ],
+      "description_fa": "پلتفرم‌های طراحی پرسشنامه حرفه‌ای با منطق شرطی، آزمون‌های پیش‌آزمون/پس‌آزمون، مطالعات دلفی و ارزیابی برنامه درسی (پرس‌لاین برای پیمایش‌های فارسی و دانشگاه‌های ایران بسیار کاربردی است).",
+      "tutorials": [
+        {
+          "title": "Qualtrics Crash Course: Intro to Survey Design & Distribution",
+          "url": "https://www.youtube.com/watch?v=871XHYfBQlE",
+          "channel": "The GradPathways Institute",
+          "duration": "1:45:20",
+          "format": "full_course",
+          "summary_fa": "کارگاه پژوهشی دانشگاه کالیفرنیا (UC Davis) درباره طراحی پرسشنامه علمی، توزیع، جذب شرکت‌کننده و گزارش‌گیری."
+        },
+        {
+          "title": "Create Qualtrics Surveys in 2025 | Easy Beginners Tutorial",
+          "url": "https://www.youtube.com/watch?v=Tp5mvAWYtBE",
+          "channel": "Teacher & Student",
+          "duration": "10:36",
+          "format": "quick_start",
+          "summary_fa": "آموزش سریع و به‌روز شامل ساخت پروژه، افزودن سوالات، شخصی‌سازی ظاهر، انتشار و مشاهده نتایج."
+        }
+      ]
+    },
+    {
+      "id": "limesurvey",
+      "name": "LimeSurvey",
+      "category_id": "cat-3",
+      "category_fa": "۳. طراحی مطالعه، محاسبه حجم نمونه و گردآوری داده",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "متن‌باز / Freemium",
+      "free_alternatives": [],
+      "description_fa": "پلتفرم‌های طراحی پرسشنامه حرفه‌ای با منطق شرطی، آزمون‌های پیش‌آزمون/پس‌آزمون، مطالعات دلفی و ارزیابی برنامه درسی (پرس‌لاین برای پیمایش‌های فارسی و دانشگاه‌های ایران بسیار کاربردی است).",
+      "tutorials": [
+        {
+          "title": "LimeSurvey - Tutorial: Create a Survey",
+          "url": "https://www.youtube.com/watch?v=H8hQ4kk55SM",
+          "channel": "LimeSurvey-Tutorials",
+          "duration": "12:36",
+          "format": "quick_start",
+          "summary_fa": "آموزش جامع شریک رسمی LimeSurvey برای ساخت، پیکربندی و پیش‌نمایش پرسشنامه در نسخه ۶."
+        },
+        {
+          "title": "Create Your First Survey: LimeSurvey for beginners [1]",
+          "url": "https://www.youtube.com/watch?v=C6qafHO_7Rc",
+          "channel": "LimeSurvey GmbH",
+          "duration": "05:17",
+          "format": "quick_start",
+          "summary_fa": "ویدیوی رسمی برای ساخت نخستین پرسشنامه، گروه‌بندی سوالات و فعال‌سازی نظرسنجی."
+        }
+      ]
+    },
+    {
+      "id": "epi_info",
+      "name": "Epi Info",
+      "category_id": "cat-3",
+      "category_fa": "۳. طراحی مطالعه، محاسبه حجم نمونه و گردآوری داده",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان",
+      "free_alternatives": [],
+      "description_fa": "مجموعه ابزارهای رایگان مرکز کنترل بیماری‌های آمریکا (CDC) برای محاسبات سریع اپیدمیولوژیک، حجم نمونه مطالعات مقطعی/مورد-شاهدی و جداول ۲×۲.",
+      "tutorials": [
+        {
+          "title": "Epi Info for Research & Public Health: Learn It Fast, Use It Well - Part 1",
+          "url": "https://www.youtube.com/watch?v=lac_W9PSENk",
+          "channel": "Felix Emeka Anyiam",
+          "duration": "2:05:40",
+          "format": "full_course",
+          "summary_fa": "کارگاه دو ساعته بهداشت عمومی شامل نصب Epi Info 7، ورود داده، جداول فراوانی، جداول توافقی و تفسیر خروجی‌ها."
+        },
+        {
+          "title": "How to analyze data using Epi Info For PC. Easy Peasy Tutorial for Beginners",
+          "url": "https://www.youtube.com/watch?v=_HimV0kW4dM",
+          "channel": "Epi-Info for Rookies",
+          "duration": "17:40",
+          "format": "quick_start",
+          "summary_fa": "آموزش ساده و کاربردی مدیریت داده و تحلیل‌های پایه اپیدمیولوژیک در نسخه ویندوز Epi Info."
+        }
+      ]
+    },
+    {
+      "id": "benchling",
+      "name": "Benchling",
+      "category_id": "cat-3",
+      "category_fa": "۳. طراحی مطالعه، محاسبه حجم نمونه و گردآوری داده",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان (دانشگاهی/متن‌باز)",
+      "free_alternatives": [],
+      "description_fa": "دفترچه آزمایشگاهی الکترونیک (ELN) برای ثبت روزانه پروتکل‌ها، نمونه‌ها، ردیابی سلول‌ها و مستندسازی تکرارپذیر آزمایش‌های علوم پایه.",
+      "tutorials": [
+        {
+          "title": "Benchling for Academics: Company Overview and Demo",
+          "url": "https://www.youtube.com/watch?v=5TC1GPHSxfY",
+          "channel": "Benchling",
+          "duration": "18:50",
+          "format": "quick_start",
+          "summary_fa": "دموی رسمی دانشگاهی شامل دفترچه آزمایشگاهی الکترونیک (ELN)، تحلیل توالی و مونتاژ پلاسمید."
+        },
+        {
+          "title": "Mini-Workshop by Ice : Benchling Basics and Cloning by Scenarios",
+          "url": "https://www.youtube.com/watch?v=rwU1ssBcPBw",
+          "channel": "theicechol",
+          "duration": "1:09:49",
+          "format": "full_course",
+          "summary_fa": "کارگاه زیست‌شناسی سنتتیک دانشگاه واشنگتن شامل حاشیه‌نویسی DNA، کلونینگ Gibson/Golden Gate و طراحی gRNA."
+        }
+      ]
+    },
+    {
+      "id": "ibm_spss_statistics",
+      "name": "IBM SPSS Statistics",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "universal",
+      "cost_tier": "commercial",
+      "license_note_fa": "تجاری",
+      "free_alternatives": [
+        "Jamovi",
+        "JASP",
+        "R & RStudio"
+      ],
+      "description_fa": "رایج‌ترین نرم‌افزار منومحور آمار پزشکی در بیمارستان‌ها و دانشکده‌ها برای آمار توصیفی، آزمون‌های مقایسه‌ای، رگرسیون لجستیک، تحلیل بقا (Kaplan-Meier/Cox) و پایایی پرسشنامه.",
+      "tutorials": [
+        {
+          "title": "SPSS for Beginners - Full Course",
+          "url": "https://www.youtube.com/watch?v=ZpwZS3XnEZA",
+          "channel": "freeCodeCamp.org",
+          "duration": "2:16:58",
+          "format": "full_course",
+          "summary_fa": "دوره کامل از ورود و پاک‌سازی داده تا آمار توصیفی، نمودارها، تحلیل عاملی، خوشه‌بندی و رگرسیون."
+        },
+        {
+          "title": "SPSS for Beginners Made Easy | Step by Step Guide | Biostatistics | Medical Research",
+          "url": "https://www.youtube.com/watch?v=MalsHDJ28CI",
+          "channel": "SALT",
+          "duration": "1:40:06",
+          "format": "full_course",
+          "summary_fa": "آموزش اختصاصی آمار زیستی و پژوهش پزشکی شامل آزمون نرمالیتی، آزمون t، ANOVA، کای‌اسکوئر، همبستگی و رگرسیون لجستیک."
+        }
+      ]
+    },
+    {
+      "id": "r_rstudio",
+      "name": "R & RStudio",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "رایگان (نسخه پایه) / تجاری",
+      "free_alternatives": [],
+      "description_fa": "پلتفرم وب و موبایل برای غربالگری کور دوگانه (Title/Abstract Screening)، حذف خودکار تکراری‌ها و برچسب‌گذاری معیارهای ورود و خروج در مرورهای نظام‌مند.",
+      "tutorials": [
+        {
+          "title": "Learn R Programming for Data Analysis | Full Beginner's Course | A to Z",
+          "url": "https://www.youtube.com/watch?v=VRRPvzFxaDU",
+          "channel": "The GRAPH Courses",
+          "duration": "9:02:45",
+          "format": "full_course",
+          "summary_fa": "دوره کامل ۹ ساعته مبتنی بر داده‌های سلامت شامل RStudio، R Markdown، دستکاری داده با dplyr و رسم نمودار با ggplot2."
+        },
+        {
+          "title": "R/Medicine 101: Intro to R for Clinical Data",
+          "url": "https://www.youtube.com/watch?v=jTf_N5zX5wY",
+          "channel": "R Consortium",
+          "duration": "2:24:10",
+          "format": "full_course",
+          "summary_fa": "کارگاه رسمی کنفرانس R/Medicine ویژه تحلیل داده‌های بالینی و پزشکی در R و RStudio."
+        }
+      ]
+    },
+    {
+      "id": "python_pandas_statsmodels_scikit_learn",
+      "name": "Python (pandas / statsmodels / scikit-learn)",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
+          "url": "https://www.youtube.com/watch?v=r-uOLxNrNk8",
+          "channel": "freeCodeCamp.org",
+          "duration": "4:22:13",
+          "format": "full_course",
+          "summary_fa": "دوره کامل ۴ ساعته کار با Jupyter، NumPy، Pandas، Matplotlib و Seaborn برای تحلیل داده علمی."
+        },
+        {
+          "title": "Pandas, Visualization & Statistical Testing",
+          "url": "https://www.youtube.com/watch?v=EUZCMloCBgg",
+          "channel": "Bioalgothinkers",
+          "duration": "29:36",
+          "format": "full_course",
+          "summary_fa": "اجرای عملی روی دیتاست پزشکی حمله قلبی با Pandas، SciPy و Statsmodels برای EDA، آزمون t، کای‌اسکوئر و ANOVA."
+        }
+      ]
+    },
+    {
+      "id": "graphpad_prism",
+      "name": "GraphPad Prism",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [
+        "R & RStudio",
+        "Python (pandas / statsmodels / scikit-learn)",
+        "Jamovi"
+      ],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "A basic guide to design graphs using Graphpad Prism",
+          "url": "https://www.youtube.com/watch?v=pnuYvtBoqfU",
+          "channel": "Dr. Asif's Mol. Biology",
+          "duration": "23:14",
+          "format": "quick_start",
+          "summary_fa": "آموزش گام‌به‌گام طراحی نمودارهای آماده چاپ آزمایشگاهی، ورود داده، ابزار Magic و خروجی باکیفیت."
+        },
+        {
+          "title": "Graphpad Prism 11 (Full Course Playlist)",
+          "url": "https://www.youtube.com/playlist?list=PL0_vVJARnkX_o9_5E0QMk4imFphwi-DWa",
+          "channel": "Dr. Md. Arif Hussain",
+          "duration": "Playlist",
+          "format": "full_course",
+          "summary_fa": "دوره کامل چندقسمتی نسخه ۱۱ شامل انواع جداول (Column، Grouped، XY)، آزمون‌های آماری و خروجی فیگور."
+        }
+      ]
+    },
+    {
+      "id": "jasp",
+      "name": "JASP",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "جایگزین‌های مدرن، رایگان و بسیار خوش‌دست برای SPSS (مبتنی بر موتور R) با پشتیبانی عالی از آمار بیزین، مدل‌سازی معادلات ساختاری (SEM)، متاآنالیز و خروجی آماده APA.",
+      "tutorials": [
+        {
+          "title": "Discovering Statistics with JASP (Full Course Playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLVI_iGT5ZuRnIqpav1UaadEJmj2e8QHzn",
+          "channel": "Research By Design",
+          "duration": "Playlist",
+          "format": "full_course",
+          "summary_fa": "پلی‌لیست کامل و روان از نصب و ورود فایل‌های اکسل/SPSS/OSF تا اجرای تحلیل‌های اصلی آماری در JASP."
+        },
+        {
+          "title": "JASP Tutorials (Full Playlist)",
+          "url": "https://www.youtube.com/playlist?list=PLvYqRUmlLZUPlNGigOjYZx0CAEs1PM67Y",
+          "channel": "Alexander Swan, Ph.D.",
+          "duration": "Playlist",
+          "format": "full_course",
+          "summary_fa": "مجموعه آموزش‌های دانشگاهی برای اجرای آزمون‌ها، بررسی پیش‌فرض‌ها و تفسیر دقیق خروجی‌های JASP."
+        }
+      ]
+    },
+    {
+      "id": "jamovi",
+      "name": "Jamovi",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "جایگزین‌های مدرن، رایگان و بسیار خوش‌دست برای SPSS (مبتنی بر موتور R) با پشتیبانی عالی از آمار بیزین، مدل‌سازی معادلات ساختاری (SEM)، متاآنالیز و خروجی آماده APA.",
+      "tutorials": [
+        {
+          "title": "jamovi for Data Analysis - Full Tutorial",
+          "url": "https://www.youtube.com/watch?v=mZomeS0tLxY",
+          "channel": "freeCodeCamp.org",
+          "duration": "4:58:41",
+          "format": "full_course",
+          "summary_fa": "دوره جامع ۵ ساعته از نصب تا آزمون‌های پارامتریک و ناپارامتریک، ANOVA/MANCOVA، رگرسیون لجستیک و تحلیل عاملی."
+        },
+        {
+          "title": "Complete Jamovi Tutorial for Beginners — Data Analysis in 30 Minutes with Interpretation",
+          "url": "https://www.youtube.com/watch?v=FUfEDWiK_IM",
+          "channel": "Public Health Made Easy",
+          "duration": "30:33",
+          "format": "full_course",
+          "summary_fa": "آموزش سریع و کاربردی بهداشت عمومی شامل نرمالیتی شاپیرو-ویلک، کای‌اسکوئر، آزمون t، ANOVA و نحوه تفسیر نتایج."
+        }
+      ]
+    },
+    {
+      "id": "stata",
+      "name": "Stata",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "universal",
+      "cost_tier": "commercial",
+      "license_note_fa": "تجاری",
+      "free_alternatives": [
+        "R & RStudio",
+        "Jamovi"
+      ],
+      "description_fa": "Stata استاندارد اپیدمیولوژی، کارآزمایی‌های بالینی و متاآنالیز است؛ MedCalc به‌طور ویژه برای ارزیابی تست‌های تشخیصی، منحنی ROC، توافق Bland-Altman و آمار آزمایشگاهی بالینی شناخته می‌شود.",
+      "tutorials": [
+        {
+          "title": "Stata for Epidemiology | Public Health Research & Data Analysis Tutorial",
+          "url": "https://www.youtube.com/watch?v=orntumLNX44",
+          "channel": "SciExperts",
+          "duration": "2:33:59",
+          "format": "full_course",
+          "summary_fa": "کارگاه تخصصی کاربرد Stata در اپیدمیولوژی و پژوهش‌های سلامت و تحلیل داده‌های بالینی."
+        },
+        {
+          "title": "STATA for beginners course: Stats basics, creating variables, data entry, descriptive stats",
+          "url": "https://www.youtube.com/watch?v=gdnDkjoPJTM",
+          "channel": "Data for Development",
+          "duration": "1:43:26",
+          "format": "full_course",
+          "summary_fa": "دوره کامل مقدماتی شامل ساختار دستورات، ورود داده از Excel/SPSS، نوشتن Do-file، ساخت متغیر و آمار توصیفی."
+        }
+      ]
+    },
+    {
+      "id": "medcalc",
+      "name": "MedCalc",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "biomed",
+      "cost_tier": "commercial",
+      "license_note_fa": "تجاری",
+      "free_alternatives": [
+        "R & RStudio",
+        "JASP"
+      ],
+      "description_fa": "Stata استاندارد اپیدمیولوژی، کارآزمایی‌های بالینی و متاآنالیز است؛ MedCalc به‌طور ویژه برای ارزیابی تست‌های تشخیصی، منحنی ROC، توافق Bland-Altman و آمار آزمایشگاهی بالینی شناخته می‌شود.",
+      "tutorials": [
+        {
+          "title": "ROC Curve Analysis in MedCalc | Diagnostic Test Accuracy & Options Explained",
+          "url": "https://www.youtube.com/watch?v=mHQcz1jo1uI",
+          "channel": "Statistics Bio7",
+          "duration": "10:58",
+          "format": "quick_start",
+          "summary_fa": "آموزش تحلیل منحنی ROC روی داده زیست‌پزشکی CRP شامل حساسیت، ویژگی، AUC، شاخص یودن و ارزش اخباری."
+        },
+        {
+          "title": "Performing Bland-Altman Analysis in MedCalc",
+          "url": "https://www.youtube.com/watch?v=ngVdmZ_bUWc",
+          "channel": "Moses Banyeh",
+          "duration": "11:44",
+          "format": "quick_start",
+          "summary_fa": "آموزش گام‌به‌گام اجرا، رسم و تفسیر نمودار توافق Bland-Altman برای مقایسه دو روش اندازه‌گیری بالینی."
+        }
+      ]
+    },
+    {
+      "id": "revman_cochrane_review_manager",
+      "name": "RevMan (Cochrane Review Manager)",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "RevMan - online tool for meta-analysis",
+          "url": "https://www.youtube.com/watch?v=YGgpZufyA3k",
+          "channel": "Cochrane Training",
+          "duration": "37:48",
+          "format": "full_course",
+          "summary_fa": "آموزش رسمی کاکرین برای انجام متاآنالیز مرور نظام‌مند در نسخه آنلاین RevMan."
+        },
+        {
+          "title": "Meta-analysis data entry & analysis using RevMan Web 2025 software",
+          "url": "https://www.youtube.com/watch?v=0zrs7Rke1Sk",
+          "channel": "Deep Dutta",
+          "duration": "32:27",
+          "format": "full_course",
+          "summary_fa": "آموزش عملی بالینی شامل ورود داده‌های مطالعات، اجرای متاآنالیز و ساخت و دانلود Forest Plot در RevMan Web."
+        }
+      ]
+    },
+    {
+      "id": "smartpls",
+      "name": "SmartPLS",
+      "category_id": "cat-4",
+      "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [
+        "R & RStudio (lavaan/seminr)",
+        "Jamovi"
+      ],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "I have finished my Research Data Collection! How do I start the Data Analysis using SmartPLS",
+          "url": "https://www.youtube.com/watch?v=jaH9iYi-Wnw",
+          "channel": "Research With Fawad",
+          "duration": "1:07:01",
+          "format": "full_course",
+          "summary_fa": "آموزش کامل از صفر تا صد شامل ارزیابی روایی و پایایی مدل اندازه‌گیری، آزمون فرضیات ساختاری، میانجی‌گری و تعدیل‌گری."
+        },
+        {
+          "title": "PLS-SEM Data Analysis: A SmartPLS 4 Short Course (v4.1.1.4)",
+          "url": "https://www.youtube.com/watch?v=UsN31dMyBQE",
+          "channel": "Mahboob Channel",
+          "duration": "29:16",
+          "format": "full_course",
+          "summary_fa": "دوره کوتاه و به‌روز SmartPLS 4 شامل بوت‌استرپینگ، ضرایب مسیر، R² و نحوه گزارش‌دهی نتایج در مقاله و پایان‌نامه."
+        }
+      ]
+    },
+    {
+      "id": "maxqda",
+      "name": "MAXQDA",
+      "category_id": "cat-5",
+      "category_fa": "۵. تحلیل کیفی و روش‌های ترکیبی (ویژه آموزش پزشکی)",
+      "track": "universal",
+      "cost_tier": "commercial",
+      "license_note_fa": "تجاری",
+      "free_alternatives": [
+        "Taguette",
+        "QualCoder"
+      ],
+      "description_fa": "یکی از بهترین گزینه‌ها برای پژوهش‌های کیفی و به‌ویژه روش‌های ترکیبی (Mixed Methods) با پشتیبانی مناسب از متون فارسی، کدگذاری مصاحبه و ماژول آمار داخلی.",
+      "tutorials": [
+        {
+          "title": "How to Analyze Qualitative Data in MAXQDA: Complete Tutorial",
+          "url": "https://www.youtube.com/watch?v=AXRXxnSiBRo",
+          "channel": "Philip Adu, Ph.D.",
+          "duration": "1:10:56",
+          "format": "full_course",
+          "summary_fa": "آموزش جامع از ساخت پروژه و ورود متن مصاحبه و دموگرافیک اکسل تا کدگذاری، استخراج مضامین، ماتریس‌ها و خروجی کتابچه کد."
+        },
+        {
+          "title": "Using MAXQDA for Your Mixed Methods Study",
+          "url": "https://www.youtube.com/watch?v=pwZEv3V_9NE",
+          "channel": "Annie Johnson",
+          "duration": "25:22",
+          "format": "quick_start",
+          "summary_fa": "آموزش تخصصی پژوهش‌های روش ترکیبی (Mixed Methods) برای تلفیق یافته‌های کمی و کیفی درون MAXQDA."
+        }
+      ]
+    },
+    {
+      "id": "nvivo",
+      "name": "NVivo",
+      "category_id": "cat-5",
+      "category_fa": "۵. تحلیل کیفی و روش‌های ترکیبی (ویژه آموزش پزشکی)",
+      "track": "universal",
+      "cost_tier": "commercial",
+      "license_note_fa": "تجاری",
+      "free_alternatives": [
+        "Taguette",
+        "QualCoder"
+      ],
+      "description_fa": "دو نرم‌افزار پیشرو و پرکاربرد جهانی برای تحلیل متن، صوت، ویدئو و مصاحبه‌های نیمه‌ساختاریافته در مطالعات پدیدارشناسی و نظریه داده‌بنیاد (Grounded Theory).",
+      "tutorials": [
+        {
+          "title": "Master Qualitative Analysis of Interviews with Nvivo (Full Course Tutorial)",
+          "url": "https://www.youtube.com/watch?v=Fk4kgZqxLMU",
+          "channel": "Survivingresearch- Bernard",
+          "duration": "1:05:48",
+          "format": "full_course",
+          "summary_fa": "دوره کامل یک‌ساعته از متن خام مصاحبه و کدگذاری تا توسعه تم‌ها، مصورسازی و گزارش یافته‌ها در NVivo."
+        },
+        {
+          "title": "NVivo for Beginners: How to Code Qualitative Data with Ease",
+          "url": "https://www.youtube.com/watch?v=fI-kSSHjWxM",
+          "channel": "Philip Adu, Ph.D.",
+          "duration": "35:44",
+          "format": "full_course",
+          "summary_fa": "راهنمای گام‌به‌گام مبتدی شامل تفاوت تحلیل محتوا و تحلیل مضمون و سازمان‌دهی کدها بر اساس سوالات پژوهش."
+        }
+      ]
+    },
+    {
+      "id": "atlas_ti",
+      "name": "ATLAS.ti",
+      "category_id": "cat-5",
+      "category_fa": "۵. تحلیل کیفی و روش‌های ترکیبی (ویژه آموزش پزشکی)",
+      "track": "universal",
+      "cost_tier": "commercial",
+      "license_note_fa": "تجاری",
+      "free_alternatives": [
+        "Taguette",
+        "QualCoder"
+      ],
+      "description_fa": "دو نرم‌افزار پیشرو و پرکاربرد جهانی برای تحلیل متن، صوت، ویدئو و مصاحبه‌های نیمه‌ساختاریافته در مطالعات پدیدارشناسی و نظریه داده‌بنیاد (Grounded Theory).",
+      "tutorials": [
+        {
+          "title": "ATLAS.ti Tutorial: Qualitative Data Analysis of Interviews",
+          "url": "https://www.youtube.com/watch?v=OjA-0CKF5eA",
+          "channel": "Survivingresearch- Bernard",
+          "duration": "39:03",
+          "format": "full_course",
+          "summary_fa": "اجرای کامل شش گام تحلیل مضمون براون و کلارک در نسخه دسکتاپ ATLAS.ti تا ساخت شبکه ذهنی و گزارش نهایی."
+        },
+        {
+          "title": "ATLAS.ti Web Tutorial: Analyze Qualitative Data Like a Pro (Full Walkthrough)",
+          "url": "https://www.youtube.com/watch?v=gAWU65nm25I",
+          "channel": "Philip Adu, Ph.D.",
+          "duration": "43:04",
+          "format": "full_course",
+          "summary_fa": "آموزش کامل نسخه وب ATLAS.ti شامل اتصال داده‌های دموگرافیک، کدگذاری مضمونی، گزارش‌های بصری و کدگذاری با هوش مصنوعی."
+        }
+      ]
+    },
+    {
+      "id": "dedoose",
+      "name": "Dedoose",
+      "category_id": "cat-5",
+      "category_fa": "۵. تحلیل کیفی و روش‌های ترکیبی (ویژه آموزش پزشکی)",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "اشتراکی / رایگان متن‌باز",
+      "free_alternatives": [
+        "Taguette",
+        "QualCoder"
+      ],
+      "description_fa": "Dedoose ابزار تحت وب و تیمی (ساخته‌شده در UCLA) برای تحلیل ترکیبی است؛ Taguette و QualCoder جایگزین‌های رایگان و متن‌باز برای کدگذاری متنی هستند.",
+      "tutorials": [
+        {
+          "title": "Getting Started with Dedoose 10 | Webinar 2025 | Qualitative and Mixed Methods Analysis",
+          "url": "https://www.youtube.com/watch?v=mAmu3dxn3e4",
+          "channel": "Dedoose Support",
+          "duration": "52:30",
+          "format": "full_course",
+          "summary_fa": "وبینار رسمی Dedoose 10 شامل ساخت پروژه، بارگذاری متن/صوت/ویدئو/PDF و مدیریت کتابچه کد در مطالعات کیفی و ترکیبی."
+        },
+        {
+          "title": "Video Tutorial 101: Qualitative & Mixed Methods Research Using Dedoose",
+          "url": "https://www.youtube.com/watch?v=NP8K7z0MSiw",
+          "channel": "Dedoose Support",
+          "duration": "11:52",
+          "format": "quick_start",
+          "summary_fa": "آموزش رسمی هم‌بنیان‌گذار Dedoose درباره تلفیق داده‌های کمی و کیفی و استفاده از نمودارهای تعاملی."
+        }
+      ]
+    },
+    {
+      "id": "imagej_fiji",
+      "name": "ImageJ / Fiji",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "استاندارد بی‌رقیب و رایگان تحلیل تصاویر میکروسکوپی، فلورسانس، کمّی‌سازی باندهای وسترن بلات (Western Blot)، شمارش سلولی و پردازش تصویر زیستی.",
+      "tutorials": [
+        {
+          "title": "A beginners guide to ImageJ (and Fiji)",
+          "url": "https://www.youtube.com/watch?v=y567dfZ_reI",
+          "channel": "Craig Daly",
+          "duration": "41:15",
+          "format": "full_course",
+          "summary_fa": "آموزش پایه و کامل ImageJ و Fiji شامل پلاگین‌ها، LUTها، فیلترها، آستانه‌گذاری، پردازش باینری و تصاویر Z-stack سه‌بعدی."
+        },
+        {
+          "title": "ImageJ 101 For Every PhD with Image Data!",
+          "url": "https://www.youtube.com/watch?v=wmAF9yFphhk",
+          "channel": "PhDCoffeeTime",
+          "duration": "14:08",
+          "format": "quick_start",
+          "summary_fa": "کاربردهای کلیدی زیست‌پزشکی شامل شمارش سلولی، کمّی‌سازی باند وسترن بلات، شدت فلورسانس و پردازش گروهی با ماکرو."
+        }
+      ]
+    },
+    {
+      "id": "qupath",
+      "name": "QuPath",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "QuPath ابزار رایگان استاندارد پاتولوژی دیجیتال برای آنالیز اسلایدهای کامل بافتی (Whole Slide Images) و رنگ‌آمیزی IHC است؛ CellProfiler برای تحلیل خودکار هزاران تصویر سلولی (High-Content Screening) به کار می‌رود.",
+      "tutorials": [
+        {
+          "title": "QuPath for Beginners",
+          "url": "https://www.youtube.com/watch?v=m0x5xuVSE2M",
+          "channel": "I2K Conference",
+          "duration": "1:05:00",
+          "format": "full_course",
+          "summary_fa": "کارگاه رسمی دانشگاه ادینبرو درباره حاشیه‌نویسی اسلایدهای کامل بافتی (WSI)، یادگیری ماشین تعاملی، اسکریپت‌نویسی و افزونه‌ها."
+        },
+        {
+          "title": "QuPath for Fiji Users (I2K 2022 workshop)",
+          "url": "https://www.youtube.com/watch?v=xW2Ya205nvo",
+          "channel": "Pete Bankhead",
+          "duration": "1:16:59",
+          "format": "full_course",
+          "summary_fa": "کارگاه کامل سازنده اصلی QuPath درباره جریان کار پاتولوژی دیجیتال و ترکیب QuPath با ImageJ/Fiji."
+        }
+      ]
+    },
+    {
+      "id": "cellprofiler",
+      "name": "CellProfiler",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "Introduction to CellProfiler: A beginner's guide to pipelines and segmentation",
+          "url": "https://www.youtube.com/watch?v=oYWINuu8t5I",
+          "channel": "I2K Conference",
+          "duration": "47:10",
+          "format": "full_course",
+          "summary_fa": "کارگاه موسسه Broad درباره ساخت پایپ‌لاین خودکار آنالیز تصاویر میکروسکوپی و سگمنتیشن سلولی."
+        },
+        {
+          "title": "Intro to CellProfiler Workshop at CZI",
+          "url": "https://www.youtube.com/watch?v=LOD2yqBLXXk",
+          "channel": "COBA: Center for Open Bioimage Analysis",
+          "duration": "1:23:11",
+          "format": "full_course",
+          "summary_fa": "کارگاه کامل رسمی COBA درباره اصول آنالیز تصاویر زیستی و طراحی پایپ‌لاین‌های تکرارپذیر."
+        }
+      ]
+    },
+    {
+      "id": "snapgene",
+      "name": "SnapGene",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "freemium",
+      "license_note_fa": "تجاری / نسخه رایگان",
+      "free_alternatives": [
+        "ApE",
+        "Benchling"
+      ],
+      "description_fa": "طراحی پرایمر، شبیه‌سازی کلونینگ، نقشه پلاسمید، آنالیز توالی سنگر (Sanger) و مستندسازی زیست‌شناسی مولکولی (ApE و SnapGene Viewer رایگان هستند).",
+      "tutorials": [
+        {
+          "title": "DESIGN YOUR OWN PLASMID USING SNAPGENE TOOL",
+          "url": "https://www.youtube.com/watch?v=Gq-QuyO5-P0",
+          "channel": "Fun Molecules",
+          "duration": "13:56",
+          "format": "quick_start",
+          "summary_fa": "آموزش گام‌به‌گام طراحی و حاشیه‌نویسی نقشه پلاسمید، درج جایگاه برش آنزیمی، ژن مقاومت و شبیه‌سازی هضم آنزیمی."
+        },
+        {
+          "title": "How to Create Primers and Simulate PCR in SnapGene",
+          "url": "https://www.youtube.com/watch?v=e5xp7SvLo0Q",
+          "channel": "SnapGene",
+          "duration": "05:01",
+          "format": "quick_start",
+          "summary_fa": "آموزش رسمی طراحی پرایمرهای Forward/Reverse، افزودن جایگاه برش و شبیه‌سازی واکنش PCR."
+        }
+      ]
+    },
+    {
+      "id": "flowjo",
+      "name": "FlowJo",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "freemium",
+      "license_note_fa": "تجاری / رایگان وب",
+      "free_alternatives": [
+        "Floreada.io"
+      ],
+      "description_fa": "تحلیل داده‌های فلوسایتومتری، گیت‌بندی (Gating) جمعیت‌های سلولی ایمنی و تولید نمودارهای دات‌پلات و هیستوگرام (Floreada رایگان و تحت وب است).",
+      "tutorials": [
+        {
+          "title": "Introduction to FlowJo v10",
+          "url": "https://www.youtube.com/watch?v=VQGSCkuljY8",
+          "channel": "FlowJo Media",
+          "duration": "1:52:30",
+          "format": "full_course",
+          "summary_fa": "وبینار رسمی و جامع FlowJo شامل تنظیم فضای کار، ورود فایل‌های FCS، گیت‌بندی (Gating)، آمار و ساخت چیدمان گرافیکی."
+        },
+        {
+          "title": "OpenFlow: Introduction to Flow Cytometric Data Analysis Part I",
+          "url": "https://www.youtube.com/watch?v=z592Kack9B0",
+          "channel": "OpenFlow Cytometry",
+          "duration": "1:33:26",
+          "format": "full_course",
+          "summary_fa": "جلسه آموزشی کامل تحلیل داده‌های فلوسایتومتری در FlowJo شامل کنترل کیفیت، مقیاس‌بندی و انتخاب نواحی گیت."
+        }
+      ]
+    },
+    {
+      "id": "pymol",
+      "name": "PyMOL",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان دانشگاهی / متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "مصورسازی سه‌بعدی ساختار پروتئین‌ها (فایل‌های PDB)، تحلیل برهم‌کنش لیگاند-گیرنده و داکینگ مولکولی در فارماکولوژی و بیوشیمی ساختاری.",
+      "tutorials": [
+        {
+          "title": "PyMOL workshop by Garrett Morris",
+          "url": "https://www.youtube.com/watch?v=qOxS2wqajdg",
+          "channel": "RSC_CICAG",
+          "duration": "1:54:46",
+          "format": "full_course",
+          "summary_fa": "کارگاه جامع انجمن سلطنتی شیمی (RSC) درباره نصب، ناوبری، رندرینگ سه‌بعدی زیست‌مولکول‌ها و ساخت انیمیشن پروتئین."
+        },
+        {
+          "title": "Workshop: Molecular Visualization — Protein Data Bank and PyMol",
+          "url": "https://www.youtube.com/watch?v=MrdjNSMMfeI",
+          "channel": "Kelly Thayer",
+          "duration": "23:31",
+          "format": "quick_start",
+          "summary_fa": "کارگاه کاربردی دریافت ساختار از PDB، شخصی‌سازی نماهای مولکولی و خروجی فیگور باکیفیت چاپ."
+        }
+      ]
+    },
+    {
+      "id": "ucsf_chimerax_autodock_vina",
+      "name": "UCSF ChimeraX & AutoDock Vina",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "Introduction to ChimeraX and protein structural visualisation",
+          "url": "https://www.youtube.com/watch?v=4s0GrGS0vIk",
+          "channel": "BeansBio",
+          "duration": "21:48",
+          "format": "quick_start",
+          "summary_fa": "آموزش کامل ChimeraX شامل بارگذاری PDB، خط فرمان، نمایش‌های ساختاری پروتئین و خروجی تصویر."
+        },
+        {
+          "title": "Molecular Docking Tutorial: AutoDock Vina | Ligand Protein Dock | PyMOL",
+          "url": "https://www.youtube.com/watch?v=5XKX7u96QMk",
+          "channel": "Dr. H Ismail",
+          "duration": "48:16",
+          "format": "full_course",
+          "summary_fa": "جریان کار کامل داکینگ مولکولی با AutoDock Vina از آماده‌سازی فایل‌های PDBQT تا اجرا و مصورسازی برهم‌کنش‌ها."
+        }
+      ]
+    },
+    {
+      "id": "galaxy",
+      "name": "Galaxy (بیوانفورماتیک بدون کدنویسی)",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "تحلیل داده‌های RNA-seq و Single-Cell (Seurat/DESeq2)، آنالیز بدون کدنویسی بیوانفورماتیک (Galaxy)، شبکه‌های پروتئین-پروتئین (Cytoscape) و درخت فیلوژنتیک (MEGA).",
+      "tutorials": [
+        {
+          "title": "Galaxy RNA Seq Full Tutorial",
+          "url": "https://www.youtube.com/watch?v=Ui0ROcJGiXU",
+          "channel": "Fathima Shaik",
+          "duration": "38:04",
+          "format": "full_course",
+          "summary_fa": "تحلیل کامل RNA-seq روی usegalaxy.org شامل FastQC، Trimmomatic، هم‌ترازی HISAT2، featureCounts و بیان افتراقی Limma."
+        },
+        {
+          "title": "Tutorial: RNA-Seq Workflow with Galaxy | No Coding Involved (Step-by-Step)",
+          "url": "https://www.youtube.com/watch?v=KVh98S89yUU",
+          "channel": "Arman Ghodsinia",
+          "duration": "26:48",
+          "format": "full_course",
+          "summary_fa": "آموزش مرحله‌به‌مرحله اجرای کامل جریان کار RNA-seq روی سرور وب Galaxy بدون نیاز به برنامه‌نویسی."
+        }
+      ]
+    },
+    {
+      "id": "cytoscape",
+      "name": "Cytoscape",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "تحلیل داده‌های RNA-seq و Single-Cell (Seurat/DESeq2)، آنالیز بدون کدنویسی بیوانفورماتیک (Galaxy)، شبکه‌های پروتئین-پروتئین (Cytoscape) و درخت فیلوژنتیک (MEGA).",
+      "tutorials": [
+        {
+          "title": "From Differential Expression to Mechanism: Interaction Network Analysis, Clusters, Functions, Hubs",
+          "url": "https://www.youtube.com/watch?v=QOrRu7scvG8",
+          "channel": "BioinfoDemos",
+          "duration": "18:56",
+          "format": "quick_start",
+          "summary_fa": "کارگاه کامل شبکه برهم‌کنش پروتئین-پروتئین (PPI) با STRING و Cytoscape شامل استخراج ماژول‌ها، پروتئین‌های هاب و غنی‌سازی."
+        },
+        {
+          "title": "Cytoscape hub genes | STRING Database | Gene Interaction Networks Publications",
+          "url": "https://www.youtube.com/watch?v=4eczXPAitUs",
+          "channel": "Future Omics",
+          "duration": "33:35",
+          "format": "full_course",
+          "summary_fa": "آموزش دقیق ساخت شبکه تعامل ژنی از STRING و شناسایی ژن‌های کلیدی (Hub Genes) با افزونه CytoHubba."
+        }
+      ]
+    },
+    {
+      "id": "3d_slicer",
+      "name": "3D Slicer",
+      "category_id": "cat-6",
+      "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "3D Segmentation Workshop - Dicom to STL model using 3D slicer",
+          "url": "https://www.youtube.com/watch?v=ubJhQgkfD5k",
+          "channel": "Dr. Zibran OMFS",
+          "duration": "28:33",
+          "format": "full_course",
+          "summary_fa": "کارگاه عملی بارگذاری اسکن‌های پزشکی DICOM، سگمنتیشن ساختارهای آناتومیک و خروجی مدل سه‌بعدی STL."
+        },
+        {
+          "title": "3D Slicer Tutorial (2026): Brain Tumor MRI Segmentation + Volume Calculation + 3D Model",
+          "url": "https://www.youtube.com/watch?v=XKvYqAyb5i0",
+          "channel": "Academy-XRM",
+          "duration": "08:57",
+          "format": "quick_start",
+          "summary_fa": "آموزش به‌روز ۲۰۲۶ سگمنتیشن تومور مغزی در MRI، محاسبه دقیق حجم تومور و خروجی سه‌بعدی."
+        }
+      ]
+    },
+    {
+      "id": "biorender",
+      "name": "BioRender",
+      "category_id": "cat-7",
+      "category_fa": "۷. رسم نمودار علمی، تصویرسازی پزشکی و طراحی فیگور",
+      "track": "biomed",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [
+        "Inkscape (جایگزین رایگان برداری)",
+        "draw.io / diagrams.net"
+      ],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "BioRender Graphical Abstracts Webinar",
+          "url": "https://www.youtube.com/watch?v=kR5TbTI7XhA",
+          "channel": "BioRender",
+          "duration": "56:04",
+          "format": "full_course",
+          "summary_fa": "وبینار رسمی مدیرعامل BioRender درباره اصول حرفه‌ای طراحی Graphical Abstract و فیگورهای استاندارد ژورنال‌ها."
+        },
+        {
+          "title": "How to Create Scientific Figures Easily with BioRender | Step-by-Step Tutorial",
+          "url": "https://www.youtube.com/watch?v=Eh18faSgnQ4",
+          "channel": "GreenTrail Media",
+          "duration": "19:52",
+          "format": "quick_start",
+          "summary_fa": "آموزش گام‌به‌گام استفاده از قالب‌ها، سفارشی‌سازی آیکون‌های زیستی و خروجی با رزولوشن بالا برای مقاله و پایان‌نامه."
+        }
+      ]
+    },
+    {
+      "id": "adobe_illustrator",
+      "name": "Adobe Illustrator (برای فیگور علمی)",
+      "category_id": "cat-7",
+      "category_fa": "۷. رسم نمودار علمی، تصویرسازی پزشکی و طراحی فیگور",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [
+        "Inkscape (جایگزین رایگان برداری)"
+      ],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "Introduction to Adobe Illustrator for Scientists",
+          "url": "https://www.youtube.com/watch?v=C60y2qkRtw4",
+          "channel": "Jenna Mccullough",
+          "duration": "1:01:01",
+          "format": "full_course",
+          "summary_fa": "کارگاه یک‌ساعته ویرایش نمودارهای خروجی R در Illustrator، مدیریت لایه‌ها و چیدمان یک فیگور چهارپنلی آماده چاپ."
+        },
+        {
+          "title": "Scientific figures in Adobe Illustrator",
+          "url": "https://www.youtube.com/watch?v=dK6XWflNQhk",
+          "channel": "BioInformaTony",
+          "duration": "22:28",
+          "format": "quick_start",
+          "summary_fa": "راهنمای عملی ساخت فیگورهای ترکیبی چندپنلی (Multi-panel) مطابق استاندارد مجلات علمی همراه با فایل تمرینی."
+        }
+      ]
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape (جایگزین رایگان برداری)",
+      "category_id": "cat-7",
+      "category_fa": "۷. رسم نمودار علمی، تصویرسازی پزشکی و طراحی فیگور",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "تجاری / رایگان (Inkscape)",
+      "free_alternatives": [],
+      "description_fa": "نرم‌افزارهای گرافیک برداری (Vector) برای چیدمان نهایی پنل‌های چندبخشی فیگور (A, B, C)، تنظیم رزولوشن 300–600 DPI و خروجی TIFF/EPS مطابق دستورالعمل ژورنال‌ها (Inkscape کاملا رایگان است).",
+      "tutorials": [
+        {
+          "title": "Creating Scientific Figures in Inkscape",
+          "url": "https://www.youtube.com/watch?v=j-3B2Eut5ow",
+          "channel": "Dominic Phillips",
+          "duration": "42:46",
+          "format": "full_course",
+          "summary_fa": "کارگاه دانشگاه ادینبرو شامل ابزارهای برداری، چیدمان اشکال، برش تصویر، تغییر اندازه بوم و درج فرمول‌های LaTeX."
+        },
+        {
+          "title": "Inkscape for Scientific Figures | Part 1: Complete Beginner's Tutorial",
+          "url": "https://www.youtube.com/watch?v=S9S4OP7Uo1c",
+          "channel": "Youven",
+          "duration": "18:16",
+          "format": "quick_start",
+          "summary_fa": "آموزش روان مبتدی از نصب تا رسم دیاگرام علمی، مدیریت لایه‌ها، تئوری رنگ و خروجی برای مقاله."
+        }
+      ]
+    },
+    {
+      "id": "ggplot2_r_matplotlib_seaborn_python",
+      "name": "ggplot2 (R) & Matplotlib / Seaborn (Python)",
+      "category_id": "cat-7",
+      "category_fa": "۷. رسم نمودار علمی، تصویرسازی پزشکی و طراحی فیگور",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "Creating publication quality figures in R with ggplot2 (CC066)",
+          "url": "https://www.youtube.com/watch?v=3y7pJYURspA",
+          "channel": "Riffomonas Project",
+          "duration": "37:19",
+          "format": "full_course",
+          "summary_fa": "آموزش کدنویسی زنده برای تنظیم ابعاد، فونت، برچسب‌ها و خروجی نمودارهای استاندارد چاپ با ggplot2 در R."
+        },
+        {
+          "title": "High quality figures in Python with matplotlib and seaborn - bar plots",
+          "url": "https://www.youtube.com/watch?v=fNyJUeiXX3c",
+          "channel": "Sanbomics",
+          "duration": "16:57",
+          "format": "quick_start",
+          "summary_fa": "ترکیب Matplotlib و Seaborn برای تولید نمودارهای علمی سبک GraphPad با میله خطا، نقاط داده و تایپوگرافی سفارشی."
+        }
+      ]
+    },
+    {
+      "id": "draw_io_diagrams_net",
+      "name": "draw.io / diagrams.net",
+      "category_id": "cat-7",
+      "category_fa": "۷. رسم نمودار علمی، تصویرسازی پزشکی و طراحی فیگور",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "Draw.io tutorial for amazing architecture diagrams and flow charts - Zero to Hero",
+          "url": "https://www.youtube.com/watch?v=04Y4aCGmN60",
+          "channel": "Learning Software",
+          "duration": "20:33",
+          "format": "quick_start",
+          "summary_fa": "آموزش کامل از صفر تا پیشرفته شامل اشکال، تراز دقیق، خطوط اتصال، لایه‌ها و خروجی PNG/SVG/PDF."
+        },
+        {
+          "title": "Draw.io for Researchers: FREE Diagrams, Models & Paper-Ready Figures",
+          "url": "https://www.youtube.com/watch?v=QpDv0mcz3SM",
+          "channel": "Quick Research Reviews (QRR)",
+          "duration": "09:37",
+          "format": "quick_start",
+          "summary_fa": "نکات تخصصی پژوهشگران برای رسم فلوچارت روش‌شناسی (PRISMA/CONSORT) و مدل‌های مفهومی آماده چاپ."
+        }
+      ]
+    },
+    {
+      "id": "overleaf_latex",
+      "name": "Overleaf / LaTeX",
+      "category_id": "cat-8",
+      "category_fa": "۸. نگارش علمی، حروف‌چینی و دستیارهای هوش مصنوعی",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "How to Write a Scientific Journal Article Using Overleaf - Academic Writing Tutorial in LaTeX",
+          "url": "https://www.youtube.com/watch?v=58CoXgze71Y",
+          "channel": "Ciara Feely",
+          "duration": "25:08",
+          "format": "quick_start",
+          "summary_fa": "آموزش کامل نگارش مقاله علمی در Overleaf شامل قالب مجلات، فرمول‌ها، جداول، فیگورها، ارجاعات BibTeX و کار تیمی."
+        },
+        {
+          "title": "How to write a great looking research article using LaTeX on Overleaf",
+          "url": "https://www.youtube.com/watch?v=mX8ctLGR_FY",
+          "channel": "Data Professor",
+          "duration": "25:42",
+          "format": "quick_start",
+          "summary_fa": "راهنمای گام‌به‌گام صفحه‌آرایی حرفه‌ای مقاله پژوهشی و تنظیم سبک‌های استناددهی مانند ونکوور و APA."
+        }
+      ]
+    },
+    {
+      "id": "quarto",
+      "name": "Quarto",
+      "category_id": "cat-8",
+      "category_fa": "۸. نگارش علمی، حروف‌چینی و دستیارهای هوش مصنوعی",
+      "track": "universal",
+      "cost_tier": "free",
+      "license_note_fa": "رایگان و متن‌باز",
+      "free_alternatives": [],
+      "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
+      "tutorials": [
+        {
+          "title": "Quarto Crash Course | Create Professional Reports, Dashboards & Websites w/ Markdown & Python Code!",
+          "url": "https://www.youtube.com/watch?v=_VKxTPWDhA4",
+          "channel": "Posit PBC",
+          "duration": "1:36:25",
+          "format": "full_course",
+          "summary_fa": "دوره رسمی Posit برای ترکیب کد پایتون و مارک‌داون در تولید گزارش‌ها، اسلایدها و اسناد علمی تکرارپذیر (HTML/PDF/Word)."
+        },
+        {
+          "title": "Hello, Quarto: A World of Possibilities (for Reproducible Publishing)",
+          "url": "https://www.youtube.com/watch?v=Qrz2rUWM-uY",
+          "channel": "Duke Center for Computational Thinking",
+          "duration": "51:40",
+          "format": "full_course",
+          "summary_fa": "کارگاه عملی دانشگاه دوک درباره انتشار علمی تکرارپذیر در R و Python برای مقالات، کتاب‌ها و وب‌سایت‌های پژوهشی."
+        }
+      ]
+    },
+    {
+      "id": "elicit_consensus",
+      "name": "Elicit & Consensus",
+      "category_id": "cat-8",
+      "category_fa": "۸. نگارش علمی، حروف‌چینی و دستیارهای هوش مصنوعی",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "Freemium",
+      "free_alternatives": [],
+      "description_fa": "دستیارهای هوش مصنوعی پژوهشی برای جستجوی معنایی، استخراج جدول داده‌ها از PDF مقالات (Elicit)، بررسی اجماع علمی (Consensus)، ردیابی استنادات تاییدکننده یا ردکننده (Scite) و کار روی مجموعه PDFهای خودتان (NotebookLM).",
+      "tutorials": [
+        {
+          "title": "New! Automate your Systematic Review with Elicit",
+          "url": "https://www.youtube.com/watch?v=mJXZuisO7vU",
+          "channel": "Elicit",
+          "duration": "26:58",
+          "format": "full_course",
+          "summary_fa": "آموزش رسمی Elicit برای تدوین سوال پژوهش، غربالگری با هوش مصنوعی، استخراج خودکار جدول داده از PDF و خروجی گزارش."
+        },
+        {
+          "title": "Consensus AI Step-By-Step: The Fastest Way To Do Evidence-Based Research",
+          "url": "https://www.youtube.com/watch?v=UMxAlp0TPVg",
+          "channel": "Andy Stapleton",
+          "duration": "17:46",
+          "format": "quick_start",
+          "summary_fa": "راهنمای گام‌به‌گام Consensus AI برای جستجوی شواهدبنیاد، فیلتر رتبه مجله، کشف شکاف پژوهشی و مرور متون."
+        }
+      ]
+    },
+    {
+      "id": "notebooklm",
+      "name": "NotebookLM",
+      "category_id": "cat-8",
+      "category_fa": "۸. نگارش علمی، حروف‌چینی و دستیارهای هوش مصنوعی",
+      "track": "universal",
+      "cost_tier": "freemium",
+      "license_note_fa": "Freemium",
+      "free_alternatives": [],
+      "description_fa": "دستیارهای هوش مصنوعی پژوهشی برای جستجوی معنایی، استخراج جدول داده‌ها از PDF مقالات (Elicit)، بررسی اجماع علمی (Consensus)، ردیابی استنادات تاییدکننده یا ردکننده (Scite) و کار روی مجموعه PDFهای خودتان (NotebookLM).",
+      "tutorials": [
+        {
+          "title": "Research with Gemini Notebook (NotebookLM): From Question to Literature Review (Full Course)",
+          "url": "https://www.youtube.com/watch?v=7ZkEF7iBDJs",
+          "channel": "CompumasterHaiti",
+          "duration": "38:17",
+          "format": "full_course",
+          "summary_fa": "دوره کامل پژوهش با NotebookLM شامل بارگذاری PDFهای PubMed، راستی‌آزمایی استنادات خطی، جدول استخراج داده و نقشه ذهنی."
+        },
+        {
+          "title": "Gemini Notebook Full Course For Research - Master NotebookLM in 18 Minutes",
+          "url": "https://www.youtube.com/watch?v=OmHmO-s0Rqo",
+          "channel": "Andy Stapleton",
+          "duration": "17:38",
+          "format": "quick_start",
+          "summary_fa": "آموزش فشرده و کاربردی همگام‌سازی فایل‌ها، ساخت جداول مرور متون با رفرنس دقیق، نقشه ذهنی و خلاصه صوتی."
+        }
+      ]
+    }
+  ]
+}
