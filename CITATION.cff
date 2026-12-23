@@ -9,7 +9,7 @@ doi: "10.5281/zenodo.25521146"
 authors:
   - family-names: "Ayoubian"
     given-names: "Amirreza"
-    orcid: "[https://orcid.org/0009-0003-3790-7255](https://orcid.org/0009-0003-3790-7255)"
+    orcid: "https://orcid.org/0009-0003-3790-7255"
     alias: "NOETRA"
     affiliation: "Tehran University of Medical Sciences (TUMS)"
 keywords:
