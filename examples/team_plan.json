@@ -1,0 +1,122 @@
+{
+  "guideline_url": "https://www.prisma-statement.org/prisma-2020",
+  "members": [
+    {
+      "credit_roles": [
+        "Investigation (equal)",
+        "Data curation (lead)"
+      ],
+      "handoff_dependencies": "Screening set feeds Member_02 extraction",
+      "name": "سارا محمدی",
+      "role_scope": "Title/abstract screening and deduplication",
+      "slot": "Member_01",
+      "tasks": [
+        {
+          "deadline": "2027-01-15",
+          "depends_on": [],
+          "dod": "OSF registration DOI recorded in project log",
+          "phase": 1,
+          "substeps": [
+            "Draft eligibility criteria",
+            "Submit OSF registration"
+          ],
+          "suggested_tools": [
+            "OSF",
+            "Zotero"
+          ],
+          "task_id": "T-01",
+          "title": "Register protocol on OSF"
+        },
+        {
+          "deadline": "2027-02-15",
+          "depends_on": [
+            "T-01"
+          ],
+          "dod": "All records screened blind by two reviewers; conflicts resolved",
+          "phase": 2,
+          "substeps": [
+            "Import deduplicated records",
+            "Screen blind",
+            "Resolve conflicts"
+          ],
+          "suggested_tools": [
+            "Rayyan"
+          ],
+          "task_id": "T-02",
+          "title": "Dual independent title/abstract screening"
+        }
+      ]
+    },
+    {
+      "credit_roles": [
+        "Investigation (equal)",
+        "Formal analysis (supporting)"
+      ],
+      "handoff_dependencies": "Depends on Member_01 screening set",
+      "name": "Reza Karimi",
+      "role_scope": "Second screener and data extraction",
+      "slot": "Member_02",
+      "tasks": [
+        {
+          "deadline": "2027-03-15",
+          "depends_on": [
+            "T-02"
+          ],
+          "dod": "Extraction form completed and verified for every included study",
+          "phase": 3,
+          "substeps": [
+            "Pilot extraction form on 3 studies",
+            "Extract and verify"
+          ],
+          "suggested_tools": [
+            "Covidence",
+            "Excel"
+          ],
+          "task_id": "T-03",
+          "title": "Data extraction with dual verification"
+        }
+      ]
+    },
+    {
+      "credit_roles": [
+        "Methodology (lead)",
+        "Writing - review & editing (equal)"
+      ],
+      "handoff_dependencies": "Depends on Member_02 extraction",
+      "name": "Maryam Ahmadi",
+      "report_email": "methods-supervisor@example.edu",
+      "role_scope": "Synthesis and PRISMA reporting",
+      "slot": "Member_03",
+      "tasks": [
+        {
+          "deadline": "2027-04-15",
+          "depends_on": [
+            "T-03"
+          ],
+          "dod": "Every PRISMA 2020 item mapped to a manuscript location",
+          "phase": 4,
+          "substeps": [
+            "Run synthesis",
+            "Map checklist items",
+            "Draw flow diagram"
+          ],
+          "suggested_tools": [
+            "R",
+            "Quarto"
+          ],
+          "task_id": "T-04",
+          "title": "Synthesis and PRISMA 2020 checklist mapping"
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    "Compare dual independent human screening with AI-assisted prioritization",
+    "Measure workload reduction at fixed recall"
+  ],
+  "primary_guideline": "PRISMA 2020",
+  "project_id": "PRJ-2026-001",
+  "project_title": "AI-Assisted Screening in Systematic Reviews: A Methods Study",
+  "report_email": "supervisor@example.edu",
+  "study_type": "systematic_review"
+}
