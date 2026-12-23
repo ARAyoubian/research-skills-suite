@@ -17,3 +17,6 @@ downloads/
 Thumbs.db
 .vscode/
 .idea/
+
+# Local run outputs
+output/
