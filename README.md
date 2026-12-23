@@ -120,4 +120,4 @@ Academic, educational, and non-commercial research use with attribution is permi
 
 ## Citation
 
-If you use this architecture or these skills in your research or teaching, please cite this repository using `CITATION.cff` or the Zenodo DOI once published.
+If you use this architecture or these skills in your research or teaching, please cite this repository using `CITATION.cff` or via Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25521145
