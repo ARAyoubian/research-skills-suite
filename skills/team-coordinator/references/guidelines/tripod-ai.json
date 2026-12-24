@@ -1,0 +1,924 @@
+{
+  "guideline_id": "tripod-ai",
+  "name": "TRIPOD+AI",
+  "version": "2024",
+  "citation": "Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, Ghassemi M, Liu X, Reitsma JB, van Smeden M, Boulesteix AL, Camaradou JC, Celi LA, Denaxas S, Denniston AK, Glocker B, Golub RM, Harvey H, Heinze G, Hoffman MM, Kengne AP, Lam E, Lee N, Loder EW, Maier-Hein L, Mateen BA, McCradden MD, Oakden-Rayner L, Ordish J, Parnell R, Rose S, Singh K, Wynants L, Logullo P. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378",
+  "official_url": "https://www.tripod-statement.org/",
+  "checklist_url": "https://www.tripod-statement.org/wp-content/uploads/2019/12/TRIPODAI_checklist.pdf",
+  "license_note": "BMJ article is open access under Creative Commons Attribution (CC BY 4.0), permitting distribution, remix, adaptation and building upon the work, including commercial use, provided the original work is properly cited (http://creativecommons.org/licenses/by/4.0/). Requirement texts here are faithful paraphrases attributed to Collins et al., BMJ 2024;385:e078378; checklist PDF version 11 January 2024 via tripod-statement.org.",
+  "declared_item_count": 27,
+  "declared_subitem_count": 35,
+  "items": [
+    {
+      "id": "TRIPODAI-1",
+      "item": "1",
+      "section": "Title",
+      "requirement": "Title signals model development or performance evaluation, names the target population, and states the outcome predicted.",
+      "phase": "reporting",
+      "task_title": "Draft and lock a TRIPOD+AI-compliant title naming study type, population and outcome",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Title contains all three elements and matches the registered objective; no causal or impact claim is implied.",
+      "evidence": "Final title page plus completed checklist item 1 with page/line location.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Vague 'AI predicts disease' title omitting population, horizon or whether the model is new or being validated.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "TRIPODAI-2",
+      "item": "2",
+      "section": "Abstract",
+      "requirement": "Abstract follows the separate 13-item TRIPOD+AI for Abstracts checklist.",
+      "phase": "reporting",
+      "task_title": "Write structured abstract against the TRIPOD+AI for Abstracts checklist and cross-check every element",
+      "credit_roles": [
+        "Writing - original draft",
+        "Writing - review & editing"
+      ],
+      "definition_of_done": "All applicable abstract items are present, including design, data source, participants/events, model type, performance with uncertainty, interpretation and registration.",
+      "evidence": "Abstract plus completed TRIPOD+AI for Abstracts checklist with locations.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Reporting only AUC/accuracy in the abstract, without calibration, sample/events, setting or validation type.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "TRIPODAI-3a",
+      "item": "3a",
+      "section": "Introduction - Background",
+      "requirement": "Explain diagnostic or prognostic healthcare context and why a model is needed, citing existing models.",
+      "phase": "framing",
+      "task_title": "Write background brief: clinical decision, current pathway, existing models and the gap this study fills",
+      "credit_roles": [
+        "Conceptualization",
+        "Investigation",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Context, decision point and prior models are described with references; the unmet need is explicit rather than assumed.",
+      "evidence": "Introduction background paragraphs with cited prior-model comparison.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Claiming novelty without reviewing existing models, or confusing association/aetiology with prediction.",
+      "curriculum_module": "mod-question-protocol"
+    },
+    {
+      "id": "TRIPODAI-3b",
+      "item": "3b",
+      "section": "Introduction - Background",
+      "requirement": "State target population, intended purpose in the care pathway, and intended users.",
+      "phase": "framing",
+      "task_title": "Define intended-use statement: who is scored, when, by whom, and what action the output informs",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology"
+      ],
+      "definition_of_done": "Population, timing in pathway, user group and decision consequence are each stated in one auditable intended-use statement.",
+      "evidence": "Intended-use statement in protocol and introduction.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Building a model with no defined user or action, so thresholds and acceptable error rates cannot be judged.",
+      "curriculum_module": "mod-question-protocol"
+    },
+    {
+      "id": "TRIPODAI-3c",
+      "item": "3c",
+      "section": "Introduction - Background",
+      "requirement": "Describe known health inequalities between sociodemographic groups relevant to the outcome or care pathway.",
+      "phase": "framing",
+      "task_title": "Summarise known sociodemographic inequalities in outcome, access, measurement and prior model performance",
+      "credit_roles": [
+        "Conceptualization",
+        "Investigation"
+      ],
+      "definition_of_done": "Relevant groups and known inequalities are named with sources, or an explicit evidence search found none reported.",
+      "evidence": "Background fairness paragraph with references and list of prespecified subgroups.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Treating fairness as a post hoc subgroup table while ignoring known disparities in access, labelling or measurement.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-4",
+      "item": "4",
+      "section": "Introduction - Objectives",
+      "requirement": "State objectives and whether the study develops, validates/evaluates, or does both.",
+      "phase": "framing",
+      "task_title": "Lock primary objective classifying the study as development, evaluation, updating, or a combination",
+      "credit_roles": [
+        "Conceptualization",
+        "Project administration"
+      ],
+      "definition_of_done": "Objective uses development/evaluation terminology consistently with design and analysis; updating, if any, is named separately.",
+      "evidence": "Protocol objective and introduction final paragraph agree verbatim in scope.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Calling a random split-sample 'external validation', or hiding model updating inside a validation claim.",
+      "curriculum_module": "mod-question-protocol"
+    },
+    {
+      "id": "TRIPODAI-5a",
+      "item": "5a",
+      "section": "Methods - Data",
+      "requirement": "Describe each development and evaluation data source, why it was chosen, and how representative it is.",
+      "phase": "data",
+      "task_title": "Document data provenance and representativeness separately for every development and evaluation dataset",
+      "credit_roles": [
+        "Data curation",
+        "Methodology",
+        "Investigation"
+      ],
+      "definition_of_done": "Each dataset's source/design, rationale, coverage and representativeness versus the target population are described; differences are flagged.",
+      "evidence": "Data-source table per dataset in methods/protocol with representativeness assessment.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Pooling development and validation data in one description, or assuming a convenient EHR sample represents the deployment population.",
+      "curriculum_module": "mod-observational-design"
+    },
+    {
+      "id": "TRIPODAI-5b",
+      "item": "5b",
+      "section": "Methods - Data",
+      "requirement": "Give dates of participant data, accrual start/end and, where relevant, end of follow-up.",
+      "phase": "data",
+      "task_title": "Record accrual, predictor-measurement, outcome and follow-up date windows for each dataset",
+      "credit_roles": [
+        "Data curation",
+        "Project administration"
+      ],
+      "definition_of_done": "Start/end accrual and follow-up dates are given per dataset and are consistent with the prediction horizon.",
+      "evidence": "Dated cohort timeline/figure and methods text.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Omitting dates, hiding temporal drift, or allowing predictors recorded after the outcome (leakage).",
+      "curriculum_module": "mod-observational-design"
+    },
+    {
+      "id": "TRIPODAI-6a",
+      "item": "6a",
+      "section": "Methods - Participants",
+      "requirement": "Describe study setting, including number and location of centres.",
+      "phase": "protocol",
+      "task_title": "Specify setting(s), centre count/locations and care level for each dataset",
+      "credit_roles": [
+        "Methodology",
+        "Investigation"
+      ],
+      "definition_of_done": "Setting type, number and location of centres are stated per dataset; single- versus multi-centre status is unambiguous.",
+      "evidence": "Setting description in protocol and methods; centre list where applicable.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Saying 'hospital patients' without care level or centre count, preventing transportability judgement.",
+      "curriculum_module": "mod-observational-design"
+    },
+    {
+      "id": "TRIPODAI-6b",
+      "item": "6b",
+      "section": "Methods - Participants",
+      "requirement": "Describe participant eligibility criteria.",
+      "phase": "protocol",
+      "task_title": "Write reproducible inclusion/exclusion criteria aligned to the intended-use population",
+      "credit_roles": [
+        "Methodology",
+        "Conceptualization"
+      ],
+      "definition_of_done": "Criteria define who would and would not receive the model in practice, with timing of eligibility assessment.",
+      "evidence": "Eligibility list in protocol, flow diagram and methods.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Excluding hard-to-predict, comorbid or missing-data patients, creating spectrum bias versus deployment.",
+      "curriculum_module": "mod-observational-design"
+    },
+    {
+      "id": "TRIPODAI-6c",
+      "item": "6c",
+      "section": "Methods - Participants",
+      "requirement": "Detail treatments received and how they were handled in development/evaluation, if relevant.",
+      "phase": "protocol",
+      "task_title": "Define treatment variables, their timing relative to prediction, and handling in analysis",
+      "credit_roles": [
+        "Methodology",
+        "Data curation"
+      ],
+      "definition_of_done": "Treatments before/after prediction time are distinguished and their handling (predictor, exclusion, censoring, stratification) is justified.",
+      "evidence": "Treatment-handling note in protocol/SAP and methods.",
+      "applicability": "Always (development and evaluation) when treatments can affect predictors, outcome or follow-up; otherwise state not relevant with reason.",
+      "common_error": "Using post-baseline treatment as a predictor (leakage) or ignoring treatment that changes outcome risk.",
+      "curriculum_module": "mod-observational-design"
+    },
+    {
+      "id": "TRIPODAI-7",
+      "item": "7",
+      "section": "Methods - Data preparation",
+      "requirement": "Describe preprocessing and quality checking, including similarity across sociodemographic groups.",
+      "phase": "data",
+      "task_title": "Implement and log data cleaning, harmonisation, range/logic checks and group-wise quality checks",
+      "credit_roles": [
+        "Data curation",
+        "Software",
+        "Validation"
+      ],
+      "definition_of_done": "Every preprocessing step is reproducible from code, applied without outcome leakage, and data quality is compared across relevant groups.",
+      "evidence": "Versioned preprocessing pipeline, data-quality report by subgroup, and methods summary.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Fitting imputation/scaling/feature selection on the full dataset before splitting (leakage), or cleaning groups unequally without checking.",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "TRIPODAI-8a",
+      "item": "8a",
+      "section": "Methods - Outcome",
+      "requirement": "Define predicted outcome and time horizon, how/when assessed, why chosen, and consistency of assessment across groups.",
+      "phase": "protocol",
+      "task_title": "Define outcome, horizon, ascertainment window/method and cross-group consistency checks",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology",
+        "Data curation"
+      ],
+      "definition_of_done": "Outcome definition is operational and reproducible, horizon matches the clinical decision, and ascertainment consistency by group is addressed.",
+      "evidence": "Outcome definition in protocol/data dictionary with code lists and horizon diagram.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Using a proxy label (e.g. billing code or treatment received) as if it were the clinical outcome, or an undefined horizon.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-8b",
+      "item": "8b",
+      "section": "Methods - Outcome",
+      "requirement": "If outcome assessment is subjective, describe assessors' qualifications and demographic characteristics.",
+      "phase": "protocol",
+      "task_title": "Document outcome assessor qualifications, demographics, training and adjudication process",
+      "credit_roles": [
+        "Investigation",
+        "Methodology"
+      ],
+      "definition_of_done": "Assessor profile and adjudication are reported, or outcome is shown to be objective so the item is not applicable.",
+      "evidence": "Assessor log/adjudication SOP referenced in methods.",
+      "applicability": "Always (development and evaluation) when outcome requires subjective interpretation; otherwise state objective ascertainment.",
+      "common_error": "Untrained single-reader labels with no inter-rater reliability, or assessor demographics that could bias labelling left unexamined.",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "TRIPODAI-8c",
+      "item": "8c",
+      "section": "Methods - Outcome",
+      "requirement": "Report actions taken to blind outcome assessment.",
+      "phase": "protocol",
+      "task_title": "Implement and document blinding of outcome assessors to predictors and model output",
+      "credit_roles": [
+        "Methodology",
+        "Validation"
+      ],
+      "definition_of_done": "Blinding procedure (or its impossibility and mitigation) is stated; assessors had no access to predictor/model information that could bias labels.",
+      "evidence": "Blinding SOP and methods statement with deviations logged.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Outcome assessors aware of predictor values or model score, causing review/incorporation bias.",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "TRIPODAI-9a",
+      "item": "9a",
+      "section": "Methods - Predictors",
+      "requirement": "Explain choice of initial candidate predictors and any preselection before model building.",
+      "phase": "protocol",
+      "task_title": "Prespecify candidate predictor set with source (literature, prior model, clinical knowledge, availability) and preselection rules",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology"
+      ],
+      "definition_of_done": "Candidate list and preselection are fixed before outcome-driven modelling; data-driven screening, if used, is declared and inside validation.",
+      "evidence": "Candidate predictor table in protocol/SAP with rationale per predictor.",
+      "applicability": "Development only",
+      "common_error": "Univariable p-value screening or selecting predictors using the full data then validating as if prespecified (optimism/leakage).",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-9b",
+      "item": "9b",
+      "section": "Methods - Predictors",
+      "requirement": "Define every predictor, how/when measured, and blinding of predictor assessment to outcome/other predictors.",
+      "phase": "protocol",
+      "task_title": "Build predictor data dictionary: definition, timing, unit, measurement method and blinding for each predictor",
+      "credit_roles": [
+        "Data curation",
+        "Methodology"
+      ],
+      "definition_of_done": "Each predictor is measurable at the intended prediction time, with timing before outcome and blinding addressed.",
+      "evidence": "Predictor data dictionary plus methods summary; timing diagram.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Including predictors unavailable at deployment time or recorded after outcome onset (leakage), or undefined feature engineering.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-9c",
+      "item": "9c",
+      "section": "Methods - Predictors",
+      "requirement": "If predictor measurement is subjective, describe assessor qualifications and demographic characteristics.",
+      "phase": "protocol",
+      "task_title": "Document predictor assessor qualifications, demographics, training and reliability assessment",
+      "credit_roles": [
+        "Investigation",
+        "Methodology"
+      ],
+      "definition_of_done": "Assessor profile/reliability reported for subjective predictors, or predictors shown to be objective.",
+      "evidence": "Assessor log and reliability results referenced in methods.",
+      "applicability": "Always (development and evaluation) when predictor measurement requires subjective interpretation; otherwise state objective measurement.",
+      "common_error": "Imaging/text features labelled by one unblinded reader with no reliability check, then treated as ground truth.",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "TRIPODAI-10",
+      "item": "10",
+      "section": "Methods - Sample size",
+      "requirement": "Explain how study size was determined separately for development and evaluation and justify sufficiency, including calculations.",
+      "phase": "protocol",
+      "task_title": "Calculate sample size for development and for evaluation using prediction-model criteria (not events-per-variable alone)",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis"
+      ],
+      "definition_of_done": "Calculations address overfitting/shrinkage and precise calibration/discrimination (development) or precise performance estimation (evaluation), with assumptions stated.",
+      "evidence": "Sample-size calculation report in protocol/SAP, separately per dataset.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Using '10 events per variable' as sole justification, or powering for a hypothesis test instead of prediction accuracy/calibration precision.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "TRIPODAI-11",
+      "item": "11",
+      "section": "Methods - Missing data",
+      "requirement": "Describe missing-data handling and reasons for omitting any data.",
+      "phase": "analysis",
+      "task_title": "Prespecify and implement missing-data mechanism assessment, imputation/omission strategy and deployment-time handling",
+      "credit_roles": [
+        "Formal analysis",
+        "Data curation",
+        "Methodology"
+      ],
+      "definition_of_done": "Missingness amount/pattern/mechanism are examined; method is justified, fitted within training data only, and omissions are enumerated with reasons.",
+      "evidence": "Missing-data report, imputation code, and sensitivity analysis; participant flow reconciles omissions.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Complete-case analysis by default, imputing using outcome/validation data (leakage), or no plan for missing predictors at deployment.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "TRIPODAI-12a",
+      "item": "12a",
+      "section": "Methods - Analytical methods",
+      "requirement": "Describe how data were used for development and performance evaluation, including partitioning and sample-size considerations.",
+      "phase": "analysis",
+      "task_title": "Define data-use plan: training, tuning, internal validation and external evaluation partitions with leakage controls",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis",
+        "Software"
+      ],
+      "definition_of_done": "Every observation's role is defined; splits respect patient/cluster/time structure; test data remain untouched until final evaluation.",
+      "evidence": "Data-partition diagram, split code with seeds, and locked test-set log.",
+      "applicability": "Development only",
+      "common_error": "Random row splits with repeated measures/images from the same patient in train and test (leakage), or repeatedly peeking at the test set.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-12b",
+      "item": "12b",
+      "section": "Methods - Analytical methods",
+      "requirement": "Describe predictor handling: functional form, rescaling, transformation or standardisation, as appropriate to model type.",
+      "phase": "analysis",
+      "task_title": "Specify predictor encoding, functional forms, transformations and standardisation fitted within training folds",
+      "credit_roles": [
+        "Formal analysis",
+        "Software",
+        "Methodology"
+      ],
+      "definition_of_done": "Handling is stated per predictor type; non-linearity/interactions are addressed; all fitted transformations are learned from training data only.",
+      "evidence": "Preprocessing/model specification in SAP and pipeline code.",
+      "applicability": "Development only",
+      "common_error": "Dichotomising continuous predictors, assuming linearity untested, or standardising using full-data statistics before splitting.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-12c",
+      "item": "12c",
+      "section": "Methods - Analytical methods",
+      "requirement": "State model type and rationale, all model-building steps including hyperparameter tuning, and internal-validation method, separately per approach.",
+      "phase": "analysis",
+      "task_title": "Build models under a locked pipeline: algorithm rationale, tuning search, selection rule and internal validation repeating all steps",
+      "credit_roles": [
+        "Formal analysis",
+        "Software",
+        "Validation"
+      ],
+      "definition_of_done": "Each candidate approach is fully reproducible; tuning is nested inside internal validation; optimism-corrected performance is reported.",
+      "evidence": "Model-building log, hyperparameter search record, internal-validation results and code.",
+      "applicability": "Development only",
+      "common_error": "Tuning hyperparameters on the test set, reporting apparent performance, or bootstrap validation that omits variable/feature selection steps.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-12d",
+      "item": "12d",
+      "section": "Methods - Analytical methods",
+      "requirement": "Describe how heterogeneity in parameter estimates and performance across clusters was handled and quantified.",
+      "phase": "analysis",
+      "task_title": "Plan cluster-aware analysis: clustering structure, random effects/stratification and heterogeneity quantification (see TRIPOD-Cluster)",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "definition_of_done": "Clusters (e.g. hospitals/countries) are identified; handling and heterogeneity measures are prespecified, or absence of clustering is justified.",
+      "evidence": "Cluster analysis plan and heterogeneity results (e.g. centre-specific performance with intervals).",
+      "applicability": "Always (development and evaluation) when data are clustered; otherwise state no clustering and why.",
+      "common_error": "Ignoring centre clustering, so standard errors are too small and centre-level performance variation is hidden.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "TRIPODAI-12e",
+      "item": "12e",
+      "section": "Methods - Analytical methods",
+      "requirement": "Specify all performance measures/plots and rationale (discrimination, calibration, clinical utility), including model comparison.",
+      "phase": "protocol",
+      "task_title": "Prespecify performance battery: discrimination, calibration (plot, intercept/slope), overall accuracy and clinical utility, with comparison rules",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis",
+        "Validation"
+      ],
+      "definition_of_done": "Measures cover discrimination AND calibration (and utility where decisions/thresholds matter); plots and interval methods are named before results are seen.",
+      "evidence": "Performance-analysis plan in SAP with measure definitions and plot shells.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Reporting AUC/accuracy alone with no calibration assessment, or choosing the 'best' model on test performance.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-12f",
+      "item": "12f",
+      "section": "Methods - Analytical methods",
+      "requirement": "Describe model updating arising from evaluation, overall or for particular groups/settings.",
+      "phase": "analysis",
+      "task_title": "Define updating strategy (e.g. recalibration, revision, extension) and the data/validation needed for the updated model",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology",
+        "Validation"
+      ],
+      "definition_of_done": "Updating approach, data used and validation of the updated model are prespecified; pre- and post-update performance are kept separate.",
+      "evidence": "Updating methods section with before/after specification; results cross-referenced to item 24.",
+      "applicability": "Evaluation only (including external validation; updating where stated) when updating is performed or contemplated from evaluation findings; otherwise state no updating.",
+      "common_error": "Recalibrating on the evaluation data and reporting performance on the same data as if externally validated.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-12g",
+      "item": "12g",
+      "section": "Methods - Analytical methods",
+      "requirement": "For evaluation, describe how model predictions were calculated (formula, code, object or API).",
+      "phase": "analysis",
+      "task_title": "Freeze and document the exact prediction computation used in evaluation, with version and worked example",
+      "credit_roles": [
+        "Software",
+        "Validation",
+        "Data curation"
+      ],
+      "definition_of_done": "An independent analyst can reproduce every prediction from the stated formula/code/object/API version without refitting.",
+      "evidence": "Frozen model artefact/version identifier, prediction code and reproduction check on sample records.",
+      "applicability": "Evaluation only (including external validation; updating where stated)",
+      "common_error": "Refitting or silently modifying the model during 'validation', or using a different preprocessing pipeline than the original.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-13",
+      "item": "13",
+      "section": "Methods - Class imbalance",
+      "requirement": "If imbalance methods were used, state why/how and any subsequent recalibration of model or predictions.",
+      "phase": "analysis",
+      "task_title": "Justify any class-imbalance handling and recalibrate predicted probabilities to the target prevalence",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "definition_of_done": "Rationale, method and recalibration are reported, or explicit statement that no imbalance method was used; calibration is checked after any resampling/weighting.",
+      "evidence": "Imbalance-handling log and pre/post-recalibration calibration results.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "SMOTE/oversampling before splitting (leakage) or balancing classes then reporting miscalibrated probabilities as real risks.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-14",
+      "item": "14",
+      "section": "Methods - Fairness",
+      "requirement": "Describe approaches used to address model fairness and their rationale.",
+      "phase": "protocol",
+      "task_title": "Prespecify fairness approach: groups, metrics, mitigation stage (data, modelling, threshold) and trade-off rationale",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology",
+        "Formal analysis"
+      ],
+      "definition_of_done": "Fairness goals/metrics are defined before modelling, linked to item 3c inequalities, with rationale and acknowledged trade-offs; 'no approach' is stated explicitly if so.",
+      "evidence": "Fairness plan in protocol/SAP and subgroup performance reporting plan.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Claiming fairness from overall AUC, removing a protected attribute while leaving proxies, or choosing a fairness metric post hoc.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-15",
+      "item": "15",
+      "section": "Methods - Model output",
+      "requirement": "Specify model output (e.g. probabilities or classification) and rationale/details for any classification thresholds.",
+      "phase": "protocol",
+      "task_title": "Define output type and, if categorised, derive thresholds from clinical consequences and prespecify them",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology",
+        "Formal analysis"
+      ],
+      "definition_of_done": "Output is unambiguous; thresholds are justified by benefit/harm or utility analysis, not data-driven optimisation on evaluation data.",
+      "evidence": "Output/threshold specification in protocol with decision-analytic rationale.",
+      "applicability": "Development only",
+      "common_error": "Dichotomising risk at 0.5 or the Youden index on the test set, discarding calibration and clinical consequences.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-16",
+      "item": "16",
+      "section": "Methods - Training versus evaluation",
+      "requirement": "Identify differences between development and evaluation data in setting, eligibility, outcome and predictors.",
+      "phase": "data",
+      "task_title": "Compare development vs evaluation datasets on setting, eligibility, outcome and predictor definitions/distributions",
+      "credit_roles": [
+        "Data curation",
+        "Formal analysis",
+        "Validation"
+      ],
+      "definition_of_done": "All material differences are tabulated and their expected effect on transportability is discussed; identical elements are confirmed.",
+      "evidence": "Development-versus-evaluation comparison table (see also item 20c).",
+      "applicability": "Always (development and evaluation) when both development and evaluation data exist; in evaluation-only studies compare with original development data as far as known.",
+      "common_error": "Assuming validation data are 'the same' while case-mix, measurement or outcome definition has shifted (dataset shift).",
+      "curriculum_module": "mod-observational-design"
+    },
+    {
+      "id": "TRIPODAI-17",
+      "item": "17",
+      "section": "Methods - Ethical approval",
+      "requirement": "Name approving ethics body/IRB and describe consent or waiver.",
+      "phase": "protocol",
+      "task_title": "Obtain and document ethics approval, consent/waiver, and data-governance permissions before data access",
+      "credit_roles": [
+        "Project administration",
+        "Investigation"
+      ],
+      "definition_of_done": "Approving body is named with approval/waiver status; consent model matches data use and sharing plans.",
+      "evidence": "Ethics approval letter/waiver and methods statement.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Starting analysis before approval, or reporting 'ethics not required' without naming who determined that.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-18a",
+      "item": "18a",
+      "section": "Open science - Funding",
+      "requirement": "Give funding source and funders' role in the study.",
+      "phase": "reporting",
+      "task_title": "Record funding sources and funder role in design, analysis, interpretation and publication decisions",
+      "credit_roles": [
+        "Funding acquisition",
+        "Project administration"
+      ],
+      "definition_of_done": "Each funder and its role (or no role/no funding) is stated and matches grant records.",
+      "evidence": "Funding statement in manuscript and protocol.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Omitting commercial funder involvement in model design or threshold choice.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-18b",
+      "item": "18b",
+      "section": "Open science - Conflicts of interest",
+      "requirement": "Declare conflicts of interest and financial disclosures for all authors.",
+      "phase": "reporting",
+      "task_title": "Collect and verify conflict-of-interest/financial disclosures from every author",
+      "credit_roles": [
+        "Project administration",
+        "Supervision"
+      ],
+      "definition_of_done": "Signed disclosures from all authors are on file and summarised in the manuscript, including model/IP interests.",
+      "evidence": "Disclosure forms and manuscript conflicts statement.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Declaring only the corresponding author's interests, or hiding equity/IP in the model being evaluated.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-18c",
+      "item": "18c",
+      "section": "Open science - Protocol",
+      "requirement": "Indicate where the study protocol can be accessed, or state none was prepared.",
+      "phase": "protocol",
+      "task_title": "Write, date and deposit the study protocol (with SAP) in an accessible repository before analysis",
+      "credit_roles": [
+        "Methodology",
+        "Project administration",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Protocol is publicly accessible with persistent link/version history, or absence is stated explicitly; deviations are logged.",
+      "evidence": "Protocol DOI/link, version history and deviation log.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Writing the protocol after seeing results (HARKing) or linking an inaccessible/internal document.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-18d",
+      "item": "18d",
+      "section": "Open science - Registration",
+      "requirement": "Provide registration information (register and number) or state the study was not registered.",
+      "phase": "protocol",
+      "task_title": "Register the study prospectively in an appropriate registry/repository and record the identifier",
+      "credit_roles": [
+        "Project administration",
+        "Methodology"
+      ],
+      "definition_of_done": "Register name and number are reported and timestamp precedes analysis, or non-registration is stated explicitly.",
+      "evidence": "Registration record with identifier and date in protocol/manuscript.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Registering retrospectively after model selection, or registering objectives that differ from the reported study.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-18e",
+      "item": "18e",
+      "section": "Open science - Data sharing",
+      "requirement": "Provide details of study-data availability.",
+      "phase": "sharing",
+      "task_title": "Prepare data-sharing statement and, where lawful, de-identified dataset or controlled-access route with data dictionary",
+      "credit_roles": [
+        "Data curation",
+        "Project administration"
+      ],
+      "definition_of_done": "Availability, access conditions, restrictions and repository/route are stated precisely; 'available on request' alone is justified if used.",
+      "evidence": "Data availability statement, repository record/DOI or access procedure.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Promising open data that consent/privacy law forbids, or vague availability with no route, dictionary or conditions.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-18f",
+      "item": "18f",
+      "section": "Open science - Code sharing",
+      "requirement": "Provide details of analytical-code availability (cleaning, feature engineering, model building, evaluation).",
+      "phase": "sharing",
+      "task_title": "Package, document and deposit analysis code with environment, seeds and run instructions",
+      "credit_roles": [
+        "Software",
+        "Data curation",
+        "Validation"
+      ],
+      "definition_of_done": "Code runs end-to-end on sample/synthetic data; versions, dependencies and seeds are recorded; restrictions are stated.",
+      "evidence": "Code repository DOI/link, README, environment file and reproducibility check.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Sharing only final model code without preprocessing/tuning, or code that depends on unstated local files/versions.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-19",
+      "item": "19",
+      "section": "Patient and public involvement",
+      "requirement": "Detail patient/public involvement in design, conduct, reporting, interpretation or dissemination, or state none.",
+      "phase": "protocol",
+      "task_title": "Plan and document patient/public involvement across study stages with roles and impact on decisions",
+      "credit_roles": [
+        "Conceptualization",
+        "Project administration",
+        "Investigation"
+      ],
+      "definition_of_done": "Who was involved, at which stages, and what changed as a result are reported, or no involvement is stated explicitly.",
+      "evidence": "PPI log/report and manuscript involvement statement.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Tokenistic involvement after the model is built, or claiming involvement with no recorded influence on outcomes/thresholds/usability.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "TRIPODAI-20a",
+      "item": "20a",
+      "section": "Results - Participants",
+      "requirement": "Describe participant flow, numbers with/without outcome, and follow-up summary where applicable; diagram may help.",
+      "phase": "reporting",
+      "task_title": "Produce participant flow diagram reconciling eligibility, exclusions, analysis sets and outcome counts",
+      "credit_roles": [
+        "Data curation",
+        "Formal analysis",
+        "Visualization"
+      ],
+      "definition_of_done": "Flow numbers reconcile exactly with analysis datasets; outcome counts and follow-up summary are given per dataset.",
+      "evidence": "Flow diagram and results text with reconciled counts.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Flow numbers that do not sum, or silently dropping excluded/missing-outcome participants.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "TRIPODAI-20b",
+      "item": "20b",
+      "section": "Results - Participants",
+      "requirement": "Report characteristics overall and per data source/setting: dates, predictors/demographics, treatments, sample size, events, follow-up, missing data; note differences across key demographic groups.",
+      "phase": "reporting",
+      "task_title": "Build baseline/characteristics table per dataset with demographics, predictors, events, follow-up, missingness and group differences",
+      "credit_roles": [
+        "Formal analysis",
+        "Data curation",
+        "Visualization"
+      ],
+      "definition_of_done": "Table covers every listed element per dataset; demographic-group differences relevant to fairness are shown, not only overall means.",
+      "evidence": "Characteristics table (Table 1) with missing-data counts and subgroup breakdown.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Reporting only overall characteristics, hiding case-mix or missingness differences between development and validation cohorts.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "TRIPODAI-20c",
+      "item": "20c",
+      "section": "Results - Participants",
+      "requirement": "For evaluation, compare distribution of important predictors (demographics, predictors, outcome) with development data.",
+      "phase": "reporting",
+      "task_title": "Tabulate predictor/demographic/outcome distributions in evaluation versus development data and interpret shift",
+      "credit_roles": [
+        "Formal analysis",
+        "Validation"
+      ],
+      "definition_of_done": "Comparison is shown for important variables with standardised differences or equivalent; implications for performance are discussed.",
+      "evidence": "Development-vs-evaluation distribution table linked to item 16.",
+      "applicability": "Evaluation only (including external validation; updating where stated)",
+      "common_error": "Validating in a shifted population and attributing performance change to the model alone without showing case-mix shift.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-21",
+      "item": "21",
+      "section": "Results - Model development",
+      "requirement": "Specify participants and outcome events in each analysis (development, tuning, evaluation).",
+      "phase": "reporting",
+      "task_title": "Report N and events for every analysis set, including tuning and each evaluation",
+      "credit_roles": [
+        "Formal analysis",
+        "Data curation"
+      ],
+      "definition_of_done": "Each analysis (development, hyperparameter tuning, internal/external evaluation, subgroups) lists participants and events; totals reconcile with item 20a.",
+      "evidence": "Analysis-set table with N/events per analysis.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Reporting total N only, hiding that tuning or a subgroup analysis rested on very few events.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "TRIPODAI-22",
+      "item": "22",
+      "section": "Results - Model specification",
+      "requirement": "Provide full model details (formula, code, object or API) enabling predictions in new individuals and third-party evaluation/implementation, including access/reuse restrictions.",
+      "phase": "sharing",
+      "task_title": "Release complete model specification/artefact with preprocessing, coefficients or object, worked example and licence/restrictions",
+      "credit_roles": [
+        "Software",
+        "Formal analysis",
+        "Validation"
+      ],
+      "definition_of_done": "An independent user can generate a prediction for a new individual exactly as evaluated; access/reuse restrictions are explicit.",
+      "evidence": "Model artefact/formula with worked example, version, licence and access statement.",
+      "applicability": "Development only (and for an updated model, the updated specification)",
+      "common_error": "Publishing only variable names/AUC or a nomogram image with no intercept/coefficients, so no one can compute a risk.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-23a",
+      "item": "23a",
+      "section": "Results - Model performance",
+      "requirement": "Report performance estimates with confidence intervals, including key subgroups; consider plots.",
+      "phase": "analysis",
+      "task_title": "Estimate discrimination, calibration and utility with confidence intervals overall and in prespecified subgroups, with calibration plot",
+      "credit_roles": [
+        "Formal analysis",
+        "Validation",
+        "Visualization"
+      ],
+      "definition_of_done": "Estimates match the prespecified battery (item 12e), include uncertainty and subgroup results, and calibration is plotted, not only summarised.",
+      "evidence": "Performance table with CIs, calibration plot(s) and subgroup results.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Cherry-picking the best metric/subgroup, reporting point estimates without CIs, or no calibration plot.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-23b",
+      "item": "23b",
+      "section": "Results - Model performance",
+      "requirement": "If examined, report heterogeneity of performance across clusters.",
+      "phase": "analysis",
+      "task_title": "Estimate cluster-specific performance and heterogeneity (e.g. random-effects summary, prediction interval) across centres/settings",
+      "credit_roles": [
+        "Formal analysis",
+        "Validation"
+      ],
+      "definition_of_done": "Cluster-level performance and heterogeneity are quantified with uncertainty, or non-examination is stated with reason.",
+      "evidence": "Centre/cluster performance table/forest plot and heterogeneity summary.",
+      "applicability": "Always (development and evaluation) when clustering exists and heterogeneity was examined; otherwise state not examined.",
+      "common_error": "Pooling multi-centre performance into one number while some centres are badly miscalibrated.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "TRIPODAI-24",
+      "item": "24",
+      "section": "Results - Model updating",
+      "requirement": "Report results of any model updating, including updated model and subsequent performance.",
+      "phase": "analysis",
+      "task_title": "Report updating method, updated model specification and its performance assessed without reusing updating data optimistically",
+      "credit_roles": [
+        "Formal analysis",
+        "Validation",
+        "Software"
+      ],
+      "definition_of_done": "Updated model is fully specified (as item 22) and subsequent performance uses internal validation or new data, clearly separated from pre-update results.",
+      "evidence": "Updating report with before/after performance and updated model artefact.",
+      "applicability": "Evaluation only (including external validation; updating where stated) when updating was performed; otherwise state no updating was done.",
+      "common_error": "Recalibrating and re-reporting performance on the same data, presenting apparent performance as validation.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-25",
+      "item": "25",
+      "section": "Discussion - Interpretation",
+      "requirement": "Give overall interpretation of main results, including fairness, against objectives and previous studies.",
+      "phase": "reporting",
+      "task_title": "Interpret performance, fairness and added value versus existing models/pathway in light of objectives",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft",
+        "Writing - review & editing"
+      ],
+      "definition_of_done": "Interpretation addresses discrimination, calibration, utility and fairness together, compares with prior models, and avoids implementation claims beyond the evidence.",
+      "evidence": "Discussion interpretation section tied to items 3-4 objectives.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Spinning a higher AUC as clinical readiness without calibration, utility, fairness or external validation.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "TRIPODAI-26",
+      "item": "26",
+      "section": "Discussion - Limitations",
+      "requirement": "Discuss limitations (representativeness, sample size, overfitting, missing data) and effects on bias, uncertainty and generalisability.",
+      "phase": "reporting",
+      "task_title": "Write limitations analysis linking each limitation to direction/magnitude of bias, uncertainty and generalisability",
+      "credit_roles": [
+        "Methodology",
+        "Writing - original draft",
+        "Validation"
+      ],
+      "definition_of_done": "Limitations are specific and consequential (not boilerplate), covering sample, overfitting, missing data, measurement and transportability.",
+      "evidence": "Limitations section cross-referenced to methods/results evidence.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Generic 'small sample, retrospective' limitations with no discussion of overfitting, leakage risk or who the model may harm.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "TRIPODAI-27a",
+      "item": "27a",
+      "section": "Discussion - Usability in current care",
+      "requirement": "Describe how poor-quality or unavailable input data should be assessed and handled when implementing the model.",
+      "phase": "sharing",
+      "task_title": "Specify deployment input-quality checks, missing/out-of-range handling and fallback behaviour with user guidance",
+      "credit_roles": [
+        "Software",
+        "Methodology",
+        "Validation"
+      ],
+      "definition_of_done": "Implementation guidance states detection thresholds, handling (e.g. imputation, abstention, referral) and monitoring for input drift.",
+      "evidence": "Implementation/user guide section and input-validation specification.",
+      "applicability": "Development only",
+      "common_error": "Assuming deployment inputs will be complete and clean as in curated training data; no abstention/fallback path.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-27b",
+      "item": "27b",
+      "section": "Discussion - Usability in current care",
+      "requirement": "Specify whether users must interact in handling input data or using the model, and expertise required.",
+      "phase": "sharing",
+      "task_title": "Define user workflow, interaction points, expertise/training required and human-oversight responsibilities",
+      "credit_roles": [
+        "Conceptualization",
+        "Project administration",
+        "Methodology"
+      ],
+      "definition_of_done": "Intended user tasks, expertise level and override/oversight responsibilities are stated and consistent with item 3b users.",
+      "evidence": "User workflow specification in implementation guide/discussion.",
+      "applicability": "Development only",
+      "common_error": "Deploying to users without the expertise the model assumes, or automation bias with no human oversight design.",
+      "curriculum_module": "mod-prediction-ai"
+    },
+    {
+      "id": "TRIPODAI-27c",
+      "item": "27c",
+      "section": "Discussion - Usability in current care",
+      "requirement": "Discuss next steps for future research, especially applicability and generalisability.",
+      "phase": "reporting",
+      "task_title": "Set out next-step research plan: external/temporal validation, updating, impact and implementation studies as needed",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Next steps are specific, sequenced and tied to identified generalisability/applicability gaps; no premature deployment claim.",
+      "evidence": "Future-research paragraph/plan in discussion.",
+      "applicability": "Always (development and evaluation)",
+      "common_error": "Concluding 'ready for clinical use' after internal validation only, with no external validation or impact evaluation planned.",
+      "curriculum_module": "mod-reporting-writing"
+    }
+  ]
+}

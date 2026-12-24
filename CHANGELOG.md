@@ -4,6 +4,48 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+Scientific-depth release in preparation: the core becomes scientifically
+deep before it becomes broader (see `ROADMAP.md`).
+
+### Added
+
+- Item-by-item guideline packs for **PRISMA 2020** (27 items, 21
+  subitems, 42 records), **TRIPOD+AI** (27 items, 35 subitems, 52
+  records), **STROBE** (22 items, 18 subitems, 34 records),
+  **CLAIM 2024** (44 items, 44 records) and **CONSORT 2025** (30
+  items, 22 subitems, 42 records), plus a **QUADAS-3 appraisal pack**
+  (34 records covering its 6 phases, 4 risk-of-bias domains, 20
+  signaling questions, applicability and overall judgments, each with
+  official judgment options and a rationale requirement; QUADAS-2 is
+  superseded/legacy and has no separate pack): every
+  checklist item/subitem mapped to phase, task, CRediT role(s),
+  definition of done, evidence, applicability, common novice error and
+  curriculum module. Requirement texts are paraphrases; official
+  checklists are linked and authoritative (attribution in
+  `skills/team-coordinator/references/guidelines/README.md`).
+- `guideline_pack.py` coverage validator (100% item/subitem coverage,
+  unique IDs, complete fields, valid references) wired into the test
+  suite; `checklist` command renders per-project item status.
+- Team plans may set `guideline_id` and claim items per task via
+  `guideline_items`; the master plan then includes the per-project
+  guideline checklist. Plans without `guideline_id` are unchanged, and
+  Handoff Spec v1.0/v1.1 reading is unaffected.
+- Randomised-trial-conduct curriculum module (English core + Persian
+  overlay), linked from CONSORT 2025 items.
+- Curriculum modules (`modules.json`, English core) linked from
+  guideline items, each with objective, prerequisite, explanation,
+  exercise with concrete output, common error, pass criterion and
+  official sources; Persian overlay (`modules.fa.json`) for title,
+  objective and explanation.
+- Tool catalog verification: official URL, corrected cost tier,
+  cost/license note, free alternative and `last_verified` (2026-12-24)
+  for all 50 tools; `check_tool_links.py` for offline structure/
+  freshness checks and live link checking; `lookup-tool` surfaces the
+  verification fields.
+- `ROADMAP.md`: core-only development direction.
+
 ## [1.1.0] - 2026-12-24
 
 Hardening release: data safety, contract completeness, and claims that match

@@ -1,0 +1,833 @@
+{
+  "guideline_id": "quadas-3",
+  "name": "QUADAS-3",
+  "version": "2026",
+  "citation": "Whiting PF, Tomlinson E, Rutjes AWS, Davenport CF, Yang B, Westwood ME, Takwoingi Y, Reitsma JB, Hyde C, Bossuyt PMM, Deeks JJ, Leeflang MMG, Mallett S. QUADAS-3: a revised tool for the quality assessment of diagnostic test accuracy studies. Ann Intern Med. 2026;179(4):548-555. doi:10.7326/ANNALS-25-02104. Explanation and elaboration: Davenport CF, et al. Ann Intern Med. 2026;179:e2504943. doi:10.7326/ANNALS-25-04943",
+  "official_url": "https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-3/quadas-3-tool",
+  "checklist_url": "https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-3/resources/",
+  "license_note": "No open licence for the QUADAS-3 tool was stated on the University of Bristol QUADAS-3 tool/resources pages retrieved for this pack, and the Annals article is copyright American College of Physicians; do not assume CC terms. This file is a paraphrased appraisal mapping for workflow use, not the official tool; cite Whiting et al. 2026 (doi:10.7326/ANNALS-25-02104), use the official Bristol tool (latest version 1.2 at retrieval) and Explanation & Elaboration as authoritative, and seek permission before reproducing official wording/forms. QUADAS-3 is the current recommended version; QUADAS-2 (2011) is superseded/legacy per the Bristol QUADAS site.",
+  "pack_type": "appraisal",
+  "declared_item_count": 34,
+  "declared_subitem_count": 0,
+  "items": [
+    {
+      "id": "QUADAS3-1",
+      "item": "1",
+      "section": "Phase 1: Synthesis question(s)",
+      "requirement": "State each systematic review synthesis question once per review (population, index test(s), target condition), pre-specified in the protocol; use QUADAS-C additionally for comparative accuracy.",
+      "phase": "framing",
+      "task_title": "Define and number every synthesis question the appraisal will be judged against",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology"
+      ],
+      "definition_of_done": "Each synthesis question is numbered and specifies population, index test(s) and target condition, matching the protocol.",
+      "evidence": "Protocol synthesis-question table (tool Table 2).",
+      "applicability": "Always, once per review.",
+      "common_error": "Appraising against a vague review aim, so applicability judgments have no fixed referent.",
+      "curriculum_module": "mod-question-protocol",
+      "judgment_options": [
+        "Done",
+        "Not done"
+      ],
+      "rationale_requirement": "Record the exact question wording and any protocol amendment with date/reason."
+    },
+    {
+      "id": "QUADAS3-2",
+      "item": "2",
+      "section": "Phase 2: Ideal test accuracy trial",
+      "requirement": "For each synthesis question, define once per review the ideal test accuracy trial (objective/role in pathway, participants, index test, target-condition definition/reference standard, analysis) as the unbiased, maximally applicable benchmark.",
+      "phase": "protocol",
+      "task_title": "Specify the ideal trial per synthesis question before appraising studies",
+      "credit_roles": [
+        "Methodology",
+        "Validation"
+      ],
+      "definition_of_done": "A completed ideal-trial specification exists per question covering objective, participants, index test, target condition and analysis.",
+      "evidence": "Ideal-trial table (tool Table 4) in protocol, informed by the framework table (Table 3).",
+      "applicability": "Always, once per review, per synthesis question.",
+      "common_error": "Defining the ideal trial after seeing included studies, so deviations are rationalised away.",
+      "curriculum_module": "mod-question-protocol",
+      "judgment_options": [
+        "Done",
+        "Not done"
+      ],
+      "rationale_requirement": "Justify each component (e.g. intended-use population, threshold, reference standard, unit of analysis) from the synthesis question."
+    },
+    {
+      "id": "QUADAS3-3",
+      "item": "3",
+      "section": "Phase 3: Flow diagram",
+      "requirement": "Draw, once per study, a flow diagram of participants and test results underlying the accuracy estimates (separate diagrams per synthesis question if needed).",
+      "phase": "data",
+      "task_title": "Diagram participant/test-result flow for each included study",
+      "credit_roles": [
+        "Investigation",
+        "Data curation",
+        "Visualization"
+      ],
+      "definition_of_done": "Diagram traces enrolled participants through index test, reference standard and analysis, with numbers reconciling to the report.",
+      "evidence": "Flow diagram (tool Box 1) per study with study reference.",
+      "applicability": "Always, once per study.",
+      "common_error": "Copying the paper's flow diagram without checking exclusions between testing and analysis.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "Done",
+        "Not done"
+      ],
+      "rationale_requirement": "Quote/record numbers at each stage and note where the report does not account for participants."
+    },
+    {
+      "id": "QUADAS3-4",
+      "item": "4",
+      "section": "Phase 4: Estimates to assess",
+      "requirement": "Identify, once per study, the numerical accuracy estimate(s) relevant to a synthesis question that will enter the synthesis (question, sensitivity/specificity, participants, index test and threshold, target condition, reference standard, unit of analysis, analysis, domains to assess); assess only included estimates, at estimate level not study level.",
+      "phase": "data",
+      "task_title": "Enumerate and specify each accuracy estimate selected for appraisal",
+      "credit_roles": [
+        "Data curation",
+        "Investigation",
+        "Methodology"
+      ],
+      "definition_of_done": "Every assessed estimate is uniquely specified in the identification table; after the first estimate, only domains differing between estimates are re-assessed.",
+      "evidence": "Estimate-identification table (tool Table 5) linked to extracted 2x2 data.",
+      "applicability": "Always, once per study; repeated per selected estimate.",
+      "common_error": "One study-level judgment covering estimates with different thresholds, subgroups or reference standards.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "Done",
+        "Not done"
+      ],
+      "rationale_requirement": "Record why each estimate was selected/excluded and which domains differ between estimates of the same study."
+    },
+    {
+      "id": "QUADAS3-5",
+      "item": "5",
+      "section": "Phase 5: Risk of bias and applicability",
+      "requirement": "Assess, for each selected estimate, risk of bias across Participants, Index Test, Target Condition and Analysis using signaling questions, plus applicability concerns for the first three domains, after reading the Explanation & Elaboration and setting any review-specific signaling guidance.",
+      "phase": "analysis",
+      "task_title": "Set up estimate-level domain assessment with review-specific guidance",
+      "credit_roles": [
+        "Methodology",
+        "Validation"
+      ],
+      "definition_of_done": "Assessors calibrated on the Explanation & Elaboration; review-specific guidance for signaling questions documented before assessment.",
+      "evidence": "Calibration/guidance note and blank domain forms per estimate.",
+      "applicability": "Always, for each selected estimate.",
+      "common_error": "Treating signaling answers as a numeric score instead of informing domain judgments.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "Done",
+        "Not done"
+      ],
+      "rationale_requirement": "Record review-specific interpretation rules agreed before assessment and any later changes."
+    },
+    {
+      "id": "QUADAS3-6",
+      "item": "6",
+      "section": "Domain 1: Participants",
+      "requirement": "Answer the signaling question for this estimate: assess whether a single-gate design was used (diagnosis not yet known at enrolment, possibly across sites) rather than multi-gate/case-control sampling of known cases.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: single-gate versus multi-gate enrolment",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for single-gate versus multi-gate enrolment, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Calling a case-control sample 'cohort' because cases and controls came from one hospital.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-7",
+      "item": "7",
+      "section": "Domain 1: Participants",
+      "requirement": "Answer the signaling question for this estimate: assess whether participants were prospectively enrolled.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: prospective versus retrospective enrolment",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for prospective versus retrospective enrolment, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Assuming prospective enrolment from consecutive sampling alone.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-8",
+      "item": "8",
+      "section": "Domain 1: Participants",
+      "requirement": "Answer the signaling question for this estimate: assess whether a consecutive or random sample of eligible participants was included.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: consecutive/random sampling",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for consecutive/random sampling, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Accepting 'all patients' wording when records were selected by data availability.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-9",
+      "item": "9",
+      "section": "Domain 1: Participants",
+      "requirement": "Answer the signaling question for this estimate: assess whether the study group is a representative sample of the intended-use population.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: representativeness for the intended-use population",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for representativeness for the intended-use population, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Judging representativeness against the general population instead of the intended-use population.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-10",
+      "item": "10",
+      "section": "Domain 1: Participants",
+      "requirement": "Judge whether selection of participants has introduced bias for this estimate, based on the signaling answers: low if all yes/probably yes; any no/probably no flags potential bias requiring judgment on likely influence (low remains possible); insufficient information only when reporting does not permit judgment.",
+      "phase": "analysis",
+      "task_title": "Make Participants risk-of-bias judgment",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Domain risk-of-bias judgment (low/high/insufficient information) recorded per estimate with rationale.",
+      "evidence": "Completed domain form: descriptive information, signaling answers, judgment and rationale.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Mechanically converting any 'no' signaling answer to high risk, or using insufficient information as a default for poor reporting that still permits judgment.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "low",
+        "high",
+        "insufficient information (II)"
+      ],
+      "rationale_requirement": "Rationale must explain how signaling answers were weighed and whether flagged issues likely influenced the accuracy estimates, with quotes."
+    },
+    {
+      "id": "QUADAS3-11",
+      "item": "11",
+      "section": "Domain 1: Participants",
+      "requirement": "Judge concern that included participants do not match the ideal trial (presentation, prior testing, setting, intended use), relative to the synthesis question and ideal trial defined in Phase 2.",
+      "phase": "analysis",
+      "task_title": "Make Participants applicability judgment",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Applicability concern (low/high/insufficient information) recorded per estimate with rationale.",
+      "evidence": "Completed applicability section comparing study features with the Phase 2 ideal trial.",
+      "applicability": "For each selected estimate (first three domains only; Analysis has no applicability judgment).",
+      "common_error": "Confusing applicability with risk of bias, or judging against the review topic generally instead of the defined ideal trial.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "low",
+        "high",
+        "insufficient information (II)"
+      ],
+      "rationale_requirement": "Rationale must name the specific differences from the ideal trial and why they do or do not raise concern, with supporting quotes."
+    },
+    {
+      "id": "QUADAS3-12",
+      "item": "12",
+      "section": "Domain 2: Index Test",
+      "requirement": "Answer the signaling question for this estimate: assess whether the index test was conducted and interpreted according to recommended instructions (manufacturer/protocol/standard methods).",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: conduct/interpretation per recommended instructions",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for conduct/interpretation per recommended instructions, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Assuming standard conduct when assay version, operator or procedure is unreported.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-13",
+      "item": "13",
+      "section": "Domain 2: Index Test",
+      "requirement": "Answer the signaling question for this estimate: assess whether index test results were interpreted without knowledge of the reference standard results.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: blinding to reference standard",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for blinding to reference standard, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Inferring blinding from test order alone for a subjective test read after the reference standard.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-14",
+      "item": "14",
+      "section": "Domain 2: Index Test",
+      "requirement": "Answer the signaling question for this estimate: assess whether index test results were interpreted with the same information as would be available when the test is used in practice.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: information available at interpretation matches practice",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for information available at interpretation matches practice, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Ignoring extra clinical/other-test information unavailable in the intended pathway.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-15",
+      "item": "15",
+      "section": "Domain 2: Index Test",
+      "requirement": "Answer the signaling question for this estimate: assess if a threshold was used, whether it was standard or pre-specified rather than derived from the data.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: standard/pre-specified threshold",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for standard/pre-specified threshold, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate; threshold questions only when a threshold was used.",
+      "common_error": "Accepting a data-derived 'optimal' cut-off as pre-specified, inflating accuracy.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-16",
+      "item": "16",
+      "section": "Domain 2: Index Test",
+      "requirement": "Judge whether conduct or interpretation of the index test has introduced bias for this estimate, based on the signaling answers: low if all yes/probably yes; any no/probably no flags potential bias requiring judgment on likely influence (low remains possible); insufficient information only when reporting does not permit judgment.",
+      "phase": "analysis",
+      "task_title": "Make Index Test risk-of-bias judgment",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Domain risk-of-bias judgment (low/high/insufficient information) recorded per estimate with rationale.",
+      "evidence": "Completed domain form: descriptive information, signaling answers, judgment and rationale.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Mechanically converting any 'no' signaling answer to high risk, or using insufficient information as a default for poor reporting that still permits judgment.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "low",
+        "high",
+        "insufficient information (II)"
+      ],
+      "rationale_requirement": "Rationale must explain how signaling answers were weighed and whether flagged issues likely influenced the accuracy estimates, with quotes."
+    },
+    {
+      "id": "QUADAS3-17",
+      "item": "17",
+      "section": "Domain 2: Index Test",
+      "requirement": "Judge concern that index test, its conduct or interpretation does not match the ideal trial (setting, who conducted/interpreted it), relative to the synthesis question and ideal trial defined in Phase 2.",
+      "phase": "analysis",
+      "task_title": "Make Index Test applicability judgment",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Applicability concern (low/high/insufficient information) recorded per estimate with rationale.",
+      "evidence": "Completed applicability section comparing study features with the Phase 2 ideal trial.",
+      "applicability": "For each selected estimate (first three domains only; Analysis has no applicability judgment).",
+      "common_error": "Confusing applicability with risk of bias, or judging against the review topic generally instead of the defined ideal trial.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "low",
+        "high",
+        "insufficient information (II)"
+      ],
+      "rationale_requirement": "Rationale must name the specific differences from the ideal trial and why they do or do not raise concern, with supporting quotes."
+    },
+    {
+      "id": "QUADAS3-18",
+      "item": "18",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Answer the signaling question for this estimate: assess whether the reference standard adequately identifies those with and without the target condition.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: reference standard adequacy",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for reference standard adequacy, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Treating any comparator as a valid reference standard without checking misclassification.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-19",
+      "item": "19",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Answer the signaling question for this estimate: assess whether the target condition was assessed in all participants.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: reference standard applied to all",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for reference standard applied to all, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Overlooking partial verification when only test-positives received the reference standard.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-20",
+      "item": "20",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Answer the signaling question for this estimate: assess whether the target condition was assessed in the same way in all participants.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: same reference standard for all",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for same reference standard for all, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Missing differential verification (different reference standards by index result).",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-21",
+      "item": "21",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Answer the signaling question for this estimate: assess whether the reference standard avoided incorporating the index test.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: no incorporation of index test",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for no incorporation of index test, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Missing incorporation when the index test forms part of a composite reference standard.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-22",
+      "item": "22",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Answer the signaling question for this estimate: assess whether the reference standard was conducted and interpreted according to recommended instructions.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: reference standard per recommended instructions",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for reference standard per recommended instructions, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Assuming standard reference-standard conduct from its name alone.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-23",
+      "item": "23",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Answer the signaling question for this estimate: assess whether reference standard results were interpreted without knowledge of the index test results.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: blinding to index test",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for blinding to index test, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Assuming blinding for subjective reference standards (e.g. histology/imaging reads).",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-24",
+      "item": "24",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Answer the signaling question for this estimate: assess if a reference standard threshold was used, whether it was standard or pre-specified.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: standard/pre-specified reference threshold",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for standard/pre-specified reference threshold, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate; threshold questions only when a threshold was used.",
+      "common_error": "Accepting a post hoc disease-definition threshold that reclassifies borderline cases.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-25",
+      "item": "25",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Answer the signaling question for this estimate: assess whether there was an appropriate time interval between index test and reference standard (disease status unlikely to have changed).",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: appropriate index-to-reference interval",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for appropriate index-to-reference interval, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Ignoring treatment or disease progression between tests that changes target-condition status.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-26",
+      "item": "26",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Judge whether assessment of the target condition has introduced bias for this estimate, based on the signaling answers: low if all yes/probably yes; any no/probably no flags potential bias requiring judgment on likely influence (low remains possible); insufficient information only when reporting does not permit judgment.",
+      "phase": "analysis",
+      "task_title": "Make Target Condition risk-of-bias judgment",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Domain risk-of-bias judgment (low/high/insufficient information) recorded per estimate with rationale.",
+      "evidence": "Completed domain form: descriptive information, signaling answers, judgment and rationale.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Mechanically converting any 'no' signaling answer to high risk, or using insufficient information as a default for poor reporting that still permits judgment.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "low",
+        "high",
+        "insufficient information (II)"
+      ],
+      "rationale_requirement": "Rationale must explain how signaling answers were weighed and whether flagged issues likely influenced the accuracy estimates, with quotes."
+    },
+    {
+      "id": "QUADAS3-27",
+      "item": "27",
+      "section": "Domain 3: Target Condition",
+      "requirement": "Judge concern that target condition as defined by the reference standard does not match the ideal trial, relative to the synthesis question and ideal trial defined in Phase 2.",
+      "phase": "analysis",
+      "task_title": "Make Target Condition applicability judgment",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Applicability concern (low/high/insufficient information) recorded per estimate with rationale.",
+      "evidence": "Completed applicability section comparing study features with the Phase 2 ideal trial.",
+      "applicability": "For each selected estimate (first three domains only; Analysis has no applicability judgment).",
+      "common_error": "Confusing applicability with risk of bias, or judging against the review topic generally instead of the defined ideal trial.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "low",
+        "high",
+        "insufficient information (II)"
+      ],
+      "rationale_requirement": "Rationale must name the specific differences from the ideal trial and why they do or do not raise concern, with supporting quotes."
+    },
+    {
+      "id": "QUADAS3-28",
+      "item": "28",
+      "section": "Domain 4: Analysis",
+      "requirement": "Answer the signaling question for this estimate: assess whether all participants were included in the analysis (enrolled participants not excluded from the 2x2 table without justification).",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: all participants analysed",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for all participants analysed, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Excluding uninterpretable/missing results silently from the 2x2 table.",
+      "curriculum_module": "mod-statistics-synthesis",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-29",
+      "item": "29",
+      "section": "Domain 4: Analysis",
+      "requirement": "Answer the signaling question for this estimate: assess whether missing data, including missing reference-standard data, were handled appropriately.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: appropriate missing-data handling",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for appropriate missing-data handling, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Complete-case analysis presented as unbiased despite large missing proportions.",
+      "curriculum_module": "mod-statistics-synthesis",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-30",
+      "item": "30",
+      "section": "Domain 4: Analysis",
+      "requirement": "Answer the signaling question for this estimate: assess whether the unit of analysis (participant, lesion, sample, etc.) matches the ideal test accuracy trial.",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: unit of analysis matches ideal trial",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for unit of analysis matches ideal trial, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Analysing lesions/samples as independent when the question is per participant.",
+      "curriculum_module": "mod-statistics-synthesis",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-31",
+      "item": "31",
+      "section": "Domain 4: Analysis",
+      "requirement": "Answer the signaling question for this estimate: assess whether sensitivity and specificity estimates were calculated appropriately (including any non-standard analyses by authors or reviewers).",
+      "phase": "analysis",
+      "task_title": "Judge signaling question: appropriate accuracy calculation",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Signaling answer recorded for appropriate accuracy calculation, supported by study evidence, for this specific estimate.",
+      "evidence": "Verbatim quote(s)/location in the study report plus the descriptive domain information recorded in the tool.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Recomputing accuracy with methods that ignore clustering, verification or paired design.",
+      "curriculum_module": "mod-statistics-synthesis",
+      "judgment_options": [
+        "yes (Y)",
+        "probably yes (PY)",
+        "probably no (PN)",
+        "no (N)",
+        "no information (NI)"
+      ],
+      "rationale_requirement": "Record supporting quote/location; use 'no information' only when the report genuinely lacks the information, and note inferences behind probably yes/no."
+    },
+    {
+      "id": "QUADAS3-32",
+      "item": "32",
+      "section": "Domain 4: Analysis",
+      "requirement": "Judge whether the analysis has introduced bias for this estimate, based on the signaling answers: low if all yes/probably yes; any no/probably no flags potential bias requiring judgment on likely influence (low remains possible); insufficient information only when reporting does not permit judgment.",
+      "phase": "analysis",
+      "task_title": "Make Analysis risk-of-bias judgment",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Domain risk-of-bias judgment (low/high/insufficient information) recorded per estimate with rationale.",
+      "evidence": "Completed domain form: descriptive information, signaling answers, judgment and rationale.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Mechanically converting any 'no' signaling answer to high risk, or using insufficient information as a default for poor reporting that still permits judgment.",
+      "curriculum_module": "mod-data-extraction-bias",
+      "judgment_options": [
+        "low",
+        "high",
+        "insufficient information (II)"
+      ],
+      "rationale_requirement": "Rationale must explain how signaling answers were weighed and whether flagged issues likely influenced the accuracy estimates, with quotes."
+    },
+    {
+      "id": "QUADAS3-33",
+      "item": "33",
+      "section": "Phase 6: Overall judgment",
+      "requirement": "Make the overall risk-of-bias judgment per selected estimate from domain judgments: high if any domain high; low if all domains low; insufficient information if any domain insufficient information and none high.",
+      "phase": "reporting",
+      "task_title": "Derive overall risk-of-bias judgment per estimate",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Overall risk-of-bias judgment recorded per estimate, consistent with the four domain judgments.",
+      "evidence": "Overall summary table (tool Phase 6A) with domain judgments and rationales.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Averaging domains or letting one low domain offset a high-risk domain.",
+      "curriculum_module": "mod-reporting-writing",
+      "judgment_options": [
+        "low",
+        "high",
+        "insufficient information (II)"
+      ],
+      "rationale_requirement": "Overall rationale highlighting the major limitations driving the judgment, traceable to domain rationales."
+    },
+    {
+      "id": "QUADAS3-34",
+      "item": "34",
+      "section": "Phase 6: Overall judgment",
+      "requirement": "Make the overall applicability judgment per selected estimate from the Participants, Index Test and Target Condition applicability judgments, applying the same logic as overall risk of bias, separately from risk of bias.",
+      "phase": "reporting",
+      "task_title": "Derive overall applicability judgment per estimate",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Overall applicability concern recorded per estimate, consistent with the three domain applicability judgments.",
+      "evidence": "Overall summary table (tool Phase 6B) with domain judgments and rationales.",
+      "applicability": "For each selected estimate.",
+      "common_error": "Merging applicability into the overall risk-of-bias judgment as a single quality score.",
+      "curriculum_module": "mod-reporting-writing",
+      "judgment_options": [
+        "low",
+        "high",
+        "insufficient information (II)"
+      ],
+      "rationale_requirement": "Overall rationale highlighting the main mismatches with the ideal trial/synthesis question driving the judgment."
+    }
+  ]
+}

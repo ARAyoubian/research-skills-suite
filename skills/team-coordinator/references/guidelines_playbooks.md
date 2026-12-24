@@ -2,13 +2,20 @@
 
 Use these cached playbooks to structure any research project from zero to submission. If the project falls outside these study types, query the fallback authoritative portals listed at the bottom.
 
+PRISMA 2020, TRIPOD+AI, STROBE, CLAIM 2024 and CONSORT 2025 have
+item-by-item packs in `guidelines/`, and QUADAS-3 has an appraisal pack
+(see `guidelines/README.md`): build those WBSs from the pack, set
+`guideline_id` in the plan, and claim items via `guideline_items` so
+the master plan renders the per-project checklist. QUADAS-3 supersedes
+QUADAS-2 (legacy; no separate pack).
+
 ## 1. Systematic Review & Meta-Analysis
 - **Standards:** [PRISMA 2020](https://www.prisma-statement.org/prisma-2020), [PRISMA 2020 Checklist](https://www.prisma-statement.org/prisma-2020-checklist), [Cochrane Handbook](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current).
 - **Standard WBS Phases:**
   1. Question framing (PICO/PEO + FINER) & Protocol registration (PROSPERO / [OSF](https://help.osf.io/article/330-welcome-to-registrations)).
   2. Multi-database search strategy & deduplication (Zotero / EndNote).
   3. Dual independent Title/Abstract & Full-Text screening + conflict resolution (Rayyan / Covidence / ASReview).
-  4. Data extraction & Risk of Bias assessment (dual verification).
+  4. Data extraction & Risk of Bias assessment (dual verification; for diagnostic-accuracy reviews use the QUADAS-3 appraisal pack, `guideline_id: quadas-3`, judged per estimate with recorded rationale — QUADAS-2 is superseded/legacy).
   5. Quantitative synthesis / Meta-analysis (RevMan / R `metafor`) or narrative synthesis.
   6. IMRaD manuscript + PRISMA flow diagram + Cover letter & submission.
 
@@ -22,7 +29,7 @@ Use these cached playbooks to structure any research project from zero to submis
   5. STROBE checklist mapping, IMRaD manuscript drafting & submission.
 
 ## 3. Randomized Controlled Trial / Experimental Intervention
-- **Standards:** [SPIRIT statement via EQUATOR](https://equator-network.org/reporting-guidelines/) (use the current SPIRIT update listed there), [CONSORT 2025](https://equator-network.org/reporting-guidelines/consort/).
+- **Standards:** [SPIRIT statement via EQUATOR](https://equator-network.org/reporting-guidelines/) (use the current SPIRIT update listed there), [CONSORT 2025](https://www.consort-spirit.org/) (item pack: `guidelines/consort-2025.json`, `guideline_id: consort-2025`).
 - **Standard WBS Phases:**
   1. Protocol design (per current SPIRIT checklist), power calculation, randomization/blinding plan.
   2. Ethics/IRB approval & public trial registration (hard gate before enrollment).
@@ -31,7 +38,7 @@ Use these cached playbooks to structure any research project from zero to submis
   5. Manuscript preparation, data sharing plan & submission.
 
 ## 4. Machine Learning, Prediction Modeling & Data-Driven Research
-- **Standards:** [TRIPOD+AI 2024](https://equator-network.org/reporting-guidelines/tripod-statement/), [CLAIM 2024](https://pubs.rsna.org/page/ai/claim) (medical imaging), [FAIR Principles](https://www.gofair.foundation/fair-principles), [The Turing Way](https://book.the-turing-way.org/reproducible-research/vcs/).
+- **Standards:** [TRIPOD+AI 2024](https://equator-network.org/reporting-guidelines/tripod-statement/), [CLAIM 2024](https://pubs.rsna.org/page/ai/claim) (medical imaging; item pack: `guidelines/claim-2024.json`, `guideline_id: claim-2024`), [FAIR Principles](https://www.gofair.foundation/fair-principles), [The Turing Way](https://book.the-turing-way.org/reproducible-research/vcs/).
 - **Standard WBS Phases:**
   1. Problem framing, dataset governance/IRB check, OSF preregistration & Git repo setup.
   2. Exploratory data analysis, leakage-free train/val/test split, data dictionary & missingness audit.

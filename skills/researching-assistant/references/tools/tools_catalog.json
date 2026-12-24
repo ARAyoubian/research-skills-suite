@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "total_tools": 50,
   "total_tutorials": 100,
   "tools": [
@@ -30,7 +30,12 @@
           "format": "quick_start",
           "summary_fa": "راهنمای گام‌به‌گام آکادمیک برای شروع مرور نظام‌مند، غربالگری عنوان/چکیده و متن کامل و آشنایی با نقاط قوت و محدودیت‌ها."
         }
-      ]
+      ],
+      "official_url": "https://www.rayyan.ai/",
+      "cost_license_note_en": "Free plan covers up to 3 active reviews with 2 reviewers, and paid plans add reviews, reviewers and advanced features.",
+      "free_alternative_en": "ASReview LAB",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "covidence",
@@ -62,7 +67,12 @@
           "format": "full_course",
           "summary_fa": "کارگاه کتابخانه علوم پزشکی درباره جایگاه Covidence در کل چرخه مرور نظام‌مند، غربالگری، ثبت تصمیم‌ها و استخراج داده."
         }
-      ]
+      ],
+      "official_url": "https://www.covidence.org/",
+      "cost_license_note_en": "Paid per-review or institutional subscription with a limited free trial, and free only for registered Cochrane reviews.",
+      "free_alternative_en": "ASReview LAB",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "asreview_lab",
@@ -91,7 +101,12 @@
           "format": "quick_start",
           "summary_fa": "راهنمای عملی نصب لوکال ASReview، بارگذاری دیتاست رفرنس‌ها و شروع سریع غربالگری هوشمند مقالات."
         }
-      ]
+      ],
+      "official_url": "https://asreview.nl/",
+      "cost_license_note_en": "Open source under the Apache License 2.0 and free for all use.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "vosviewer",
@@ -120,7 +135,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش سریع و شفاف برای مبتدیان جهت ورود رکوردها و رسم شبکه هم‌رخدادی کلیدواژه‌ها."
         }
-      ]
+      ],
+      "official_url": "https://www.vosviewer.com/",
+      "cost_license_note_en": "Desktop version is free for any purpose without a licence key, although it is not open source.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "biblioshiny_bibliometrix_r",
@@ -149,7 +169,12 @@
           "format": "full_course",
           "summary_fa": "اجرای عملی روی ۵۴۵ مقاله شامل ادغام پایگاه‌ها، نمودار سه‌فیلدی (Three-Field Plot)، قانون لوتکا و خوشه‌بندی موضوعی."
         }
-      ]
+      ],
+      "official_url": "https://www.bibliometrix.org/",
+      "cost_license_note_en": "Open-source R package under GPL-3 and free for all use.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "connected_papers_researchrabbit",
@@ -178,7 +203,12 @@
           "format": "full_course",
           "summary_fa": "آموزش رسمی ResearchRabbit شامل ساخت کالکشن، انتخاب مقالات بذر، گراف استنادی، اتصال به Zotero و فیلتر دسترسی آزاد."
         }
-      ]
+      ],
+      "official_url": "https://www.connectedpapers.com/",
+      "cost_license_note_en": "Both have free tiers with usage limits, such as capped monthly graphs in Connected Papers, and paid plans raise those limits.",
+      "free_alternative_en": "Semantic Scholar",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "zotero",
@@ -207,7 +237,12 @@
           "format": "full_course",
           "summary_fa": "کارگاه دانشگاهی به‌روز ۲۰۲۶ برای تسلط بر قابلیت‌ها و جریان کار نسخه‌های جدید Zotero 7 و Zotero 8."
         }
-      ]
+      ],
+      "official_url": "https://www.zotero.org/",
+      "cost_license_note_en": "Free and open source with 300 MB of free file storage, and only extra cloud storage is paid.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "endnote",
@@ -238,7 +273,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش فصل‌بندی‌شده از صفر تا صد شامل حذف تکراری‌ها، گروه‌بندی، اتصال به Word و تغییر سبک رفرنس‌دهی."
         }
-      ]
+      ],
+      "official_url": "https://endnote.com/",
+      "cost_license_note_en": "Commercial licence with student and institutional pricing and a free trial, plus a limited free Basic version.",
+      "free_alternative_en": "Zotero",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "mendeley_reference_manager",
@@ -267,7 +307,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش کامل مبتدی شامل برچسب‌گذاری، فیلتر کردن، گروه‌های خصوصی، Notebook و دسترسی ابری."
         }
-      ]
+      ],
+      "official_url": "https://www.mendeley.com/",
+      "cost_license_note_en": "Core reference manager is free with 2 GB of storage, while AI features are sold through a paid Elsevier subscription.",
+      "free_alternative_en": "Zotero",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "obsidian_zotero",
@@ -296,7 +341,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش پژوهشگر علوم اعصاب برای پیاده‌سازی سیستم زتلکاستن و اتصال Zotero به Obsidian با Better BibTeX."
         }
-      ]
+      ],
+      "official_url": "https://obsidian.md/",
+      "cost_license_note_en": "App is free for personal, academic and commercial use but is not open source, and Sync and Publish are optional paid services.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "g_power",
@@ -325,7 +375,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش سریع و کاربردی محاسبه حجم نمونه کارآزمایی بالینی تصادفی‌شده (RCT) شامل تنظیم آلفا، توان، اندازه اثر و ریزش نمونه."
         }
-      ]
+      ],
+      "official_url": "https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower",
+      "cost_license_note_en": "Free for everyone including commercial environments, although commercial redistribution is prohibited.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "redcap",
@@ -354,7 +409,12 @@
           "format": "full_course",
           "summary_fa": "وبینار دانشگاه واشنگتن درباره ساخت فرم‌های ثبت داده، فیلدهای محاسباتی، فعال‌سازی پرسشنامه آنلاین و تست ابزار."
         }
-      ]
+      ],
+      "official_url": "https://projectredcap.org/",
+      "cost_license_note_en": "Licence and software are free only to non-profit organizations that self-host it, so individual researchers need an institutional installation.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "openclinica",
@@ -362,7 +422,7 @@
       "category_id": "cat-3",
       "category_fa": "۳. طراحی مطالعه، محاسبه حجم نمونه و گردآوری داده",
       "track": "biomed",
-      "cost_tier": "commercial",
+      "cost_tier": "freemium",
       "license_note_fa": "متن‌باز / تجاری",
       "free_alternatives": [],
       "description_fa": "سیستم‌های تخصصی مدیریت داده‌های کارآزمایی بالینی (Clinical Trial EDC) با ثبت دقیق تاریخچه تغییرات (Audit Trail) برای مطالعات چندمرکزی و رگولاتوری.",
@@ -383,7 +443,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش کارآزمایی بالینی دانشگاه آکسفورد درباره ناوبری و ورود استاندارد داده‌های بالینی در OpenClinica."
         }
-      ]
+      ],
+      "official_url": "https://www.openclinica.com/",
+      "cost_license_note_en": "Free open-source Community Edition under LGPL for self-hosting without vendor support, while the hosted platform is a paid per-study subscription.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "qualtrics",
@@ -414,7 +479,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش سریع و به‌روز شامل ساخت پروژه، افزودن سوالات، شخصی‌سازی ظاهر، انتشار و مشاهده نتایج."
         }
-      ]
+      ],
+      "official_url": "https://www.qualtrics.com/",
+      "cost_license_note_en": "Free account is limited to 3 active surveys and 500 responses, and full research features require a paid licence.",
+      "free_alternative_en": "LimeSurvey",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "limesurvey",
@@ -422,7 +492,7 @@
       "category_id": "cat-3",
       "category_fa": "۳. طراحی مطالعه، محاسبه حجم نمونه و گردآوری داده",
       "track": "universal",
-      "cost_tier": "freemium",
+      "cost_tier": "free",
       "license_note_fa": "متن‌باز / Freemium",
       "free_alternatives": [],
       "description_fa": "پلتفرم‌های طراحی پرسشنامه حرفه‌ای با منطق شرطی، آزمون‌های پیش‌آزمون/پس‌آزمون، مطالعات دلفی و ارزیابی برنامه درسی (پرس‌لاین برای پیمایش‌های فارسی و دانشگاه‌های ایران بسیار کاربردی است).",
@@ -443,7 +513,12 @@
           "format": "quick_start",
           "summary_fa": "ویدیوی رسمی برای ساخت نخستین پرسشنامه، گروه‌بندی سوالات و فعال‌سازی نظرسنجی."
         }
-      ]
+      ],
+      "official_url": "https://www.limesurvey.org/",
+      "cost_license_note_en": "Open source under GPL with a fully usable free self-hosted Community Edition, and paid plans only add hosted cloud service.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "epi_info",
@@ -472,7 +547,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش ساده و کاربردی مدیریت داده و تحلیل‌های پایه اپیدمیولوژیک در نسخه ویندوز Epi Info."
         }
-      ]
+      ],
+      "official_url": "https://github.com/Epi-Info",
+      "cost_license_note_en": "Free open-source software from CDC, but CDC support and product development ended in September 2025.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "benchling",
@@ -501,7 +581,12 @@
           "format": "full_course",
           "summary_fa": "کارگاه زیست‌شناسی سنتتیک دانشگاه واشنگتن شامل حاشیه‌نویسی DNA، کلونینگ Gibson/Golden Gate و طراحی gRNA."
         }
-      ]
+      ],
+      "official_url": "https://www.benchling.com/",
+      "cost_license_note_en": "Free for academics for Notebook and Molecular Biology, while Registry, Inventory and industry use require a paid plan.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "ibm_spss_statistics",
@@ -534,7 +619,12 @@
           "format": "full_course",
           "summary_fa": "آموزش اختصاصی آمار زیستی و پژوهش پزشکی شامل آزمون نرمالیتی، آزمون t، ANOVA، کای‌اسکوئر، همبستگی و رگرسیون لجستیک."
         }
-      ]
+      ],
+      "official_url": "https://www.ibm.com/products/spss-statistics",
+      "cost_license_note_en": "Commercial subscription with paid add-on modules and a free trial, and institutional licences are common.",
+      "free_alternative_en": "jamovi",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "r_rstudio",
@@ -542,7 +632,7 @@
       "category_id": "cat-4",
       "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
       "track": "universal",
-      "cost_tier": "freemium",
+      "cost_tier": "free",
       "license_note_fa": "رایگان (نسخه پایه) / تجاری",
       "free_alternatives": [],
       "description_fa": "پلتفرم وب و موبایل برای غربالگری کور دوگانه (Title/Abstract Screening)، حذف خودکار تکراری‌ها و برچسب‌گذاری معیارهای ورود و خروج در مرورهای نظام‌مند.",
@@ -563,7 +653,12 @@
           "format": "full_course",
           "summary_fa": "کارگاه رسمی کنفرانس R/Medicine ویژه تحلیل داده‌های بالینی و پزشکی در R و RStudio."
         }
-      ]
+      ],
+      "official_url": "https://posit.co/products/open-source/rstudio/",
+      "cost_license_note_en": "R is free software under GPL and RStudio Desktop Open Source Edition is free under AGPLv3, with optional paid Pro and commercial licences.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "python_pandas_statsmodels_scikit_learn",
@@ -592,7 +687,12 @@
           "format": "full_course",
           "summary_fa": "اجرای عملی روی دیتاست پزشکی حمله قلبی با Pandas، SciPy و Statsmodels برای EDA، آزمون t، کای‌اسکوئر و ANOVA."
         }
-      ]
+      ],
+      "official_url": "https://www.python.org/",
+      "cost_license_note_en": "Free and open source, with Python under the PSF licence and pandas, statsmodels and scikit-learn under BSD-3-Clause.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "graphpad_prism",
@@ -600,7 +700,7 @@
       "category_id": "cat-4",
       "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
       "track": "biomed",
-      "cost_tier": "free",
+      "cost_tier": "commercial",
       "license_note_fa": "رایگان و متن‌باز",
       "free_alternatives": [
         "R & RStudio",
@@ -625,7 +725,12 @@
           "format": "full_course",
           "summary_fa": "دوره کامل چندقسمتی نسخه ۱۱ شامل انواع جداول (Column، Grouped، XY)، آزمون‌های آماری و خروجی فیگور."
         }
-      ]
+      ],
+      "official_url": "https://www.graphpad.com/",
+      "cost_license_note_en": "Commercial subscription with academic and student pricing and a 30-day free trial, and no free plan.",
+      "free_alternative_en": "jamovi",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "jasp",
@@ -654,7 +759,12 @@
           "format": "full_course",
           "summary_fa": "مجموعه آموزش‌های دانشگاهی برای اجرای آزمون‌ها، بررسی پیش‌فرض‌ها و تفسیر دقیق خروجی‌های JASP."
         }
-      ]
+      ],
+      "official_url": "https://jasp-stats.org/",
+      "cost_license_note_en": "Free and open source under AGPLv3 and GPLv2 components.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "jamovi",
@@ -683,7 +793,12 @@
           "format": "full_course",
           "summary_fa": "آموزش سریع و کاربردی بهداشت عمومی شامل نرمالیتی شاپیرو-ویلک، کای‌اسکوئر، آزمون t، ANOVA و نحوه تفسیر نتایج."
         }
-      ]
+      ],
+      "official_url": "https://www.jamovi.org/",
+      "cost_license_note_en": "Free and open source desktop app under AGPL3, with optional paid cloud capacity.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "stata",
@@ -715,7 +830,12 @@
           "format": "full_course",
           "summary_fa": "دوره کامل مقدماتی شامل ساختار دستورات، ورود داده از Excel/SPSS، نوشتن Do-file، ساخت متغیر و آمار توصیفی."
         }
-      ]
+      ],
+      "official_url": "https://www.stata.com/",
+      "cost_license_note_en": "Commercial annual or perpetual licence with student and academic pricing and no free edition.",
+      "free_alternative_en": "R",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "medcalc",
@@ -747,7 +867,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش گام‌به‌گام اجرا، رسم و تفسیر نمودار توافق Bland-Altman برای مقایسه دو روش اندازه‌گیری بالینی."
         }
-      ]
+      ],
+      "official_url": "https://www.medcalc.org/",
+      "cost_license_note_en": "Commercial subscription or perpetual licence after a 15-day free trial.",
+      "free_alternative_en": "R",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "revman_cochrane_review_manager",
@@ -755,7 +880,7 @@
       "category_id": "cat-4",
       "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
       "track": "biomed",
-      "cost_tier": "free",
+      "cost_tier": "commercial",
       "license_note_fa": "رایگان و متن‌باز",
       "free_alternatives": [],
       "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
@@ -776,7 +901,12 @@
           "format": "full_course",
           "summary_fa": "آموزش عملی بالینی شامل ورود داده‌های مطالعات، اجرای متاآنالیز و ساخت و دانلود Forest Plot در RevMan Web."
         }
-      ]
+      ],
+      "official_url": "https://revman.cochrane.org/",
+      "cost_license_note_en": "Free only while writing a Cochrane review or in Research4Life countries, and other users need a paid annual subscription.",
+      "free_alternative_en": "R (metafor)",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "smartpls",
@@ -784,7 +914,7 @@
       "category_id": "cat-4",
       "category_fa": "۴. تحلیل آماری، اپیدمیولوژی، روان‌سنجی و متاآنالیز",
       "track": "universal",
-      "cost_tier": "free",
+      "cost_tier": "freemium",
       "license_note_fa": "رایگان و متن‌باز",
       "free_alternatives": [
         "R & RStudio (lavaan/seminr)",
@@ -808,7 +938,12 @@
           "format": "full_course",
           "summary_fa": "دوره کوتاه و به‌روز SmartPLS 4 شامل بوت‌استرپینگ، ضرایب مسیر، R² و نحوه گزارش‌دهی نتایج در مقاله و پایان‌نامه."
         }
-      ]
+      ],
+      "official_url": "https://smartpls.com/",
+      "cost_license_note_en": "Free student licence is permanent but limited to basics, 100 records and non-commercial use, and full use requires a paid licence with academic discounts.",
+      "free_alternative_en": "R (seminr)",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "maxqda",
@@ -840,7 +975,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش تخصصی پژوهش‌های روش ترکیبی (Mixed Methods) برای تلفیق یافته‌های کمی و کیفی درون MAXQDA."
         }
-      ]
+      ],
+      "official_url": "https://www.maxqda.com/",
+      "cost_license_note_en": "Commercial licence with student, academic and non-profit pricing and a 14-day free trial, and no free plan.",
+      "free_alternative_en": "QualCoder",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "nvivo",
@@ -872,7 +1012,12 @@
           "format": "full_course",
           "summary_fa": "راهنمای گام‌به‌گام مبتدی شامل تفاوت تحلیل محتوا و تحلیل مضمون و سازمان‌دهی کدها بر اساس سوالات پژوهش."
         }
-      ]
+      ],
+      "official_url": "https://lumivero.com/products/nvivo/",
+      "cost_license_note_en": "Commercial subscription or perpetual licence with student and academic pricing and a 14-day free trial, and no free plan.",
+      "free_alternative_en": "QualCoder",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "atlas_ti",
@@ -904,7 +1049,12 @@
           "format": "full_course",
           "summary_fa": "آموزش کامل نسخه وب ATLAS.ti شامل اتصال داده‌های دموگرافیک، کدگذاری مضمونی، گزارش‌های بصری و کدگذاری با هوش مصنوعی."
         }
-      ]
+      ],
+      "official_url": "https://atlasti.com/",
+      "cost_license_note_en": "Commercial licence with student and educational pricing and a short free trial, and no free plan.",
+      "free_alternative_en": "QualCoder",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "dedoose",
@@ -912,7 +1062,7 @@
       "category_id": "cat-5",
       "category_fa": "۵. تحلیل کیفی و روش‌های ترکیبی (ویژه آموزش پزشکی)",
       "track": "universal",
-      "cost_tier": "freemium",
+      "cost_tier": "commercial",
       "license_note_fa": "اشتراکی / رایگان متن‌باز",
       "free_alternatives": [
         "Taguette",
@@ -936,7 +1086,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش رسمی هم‌بنیان‌گذار Dedoose درباره تلفیق داده‌های کمی و کیفی و استفاده از نمودارهای تعاملی."
         }
-      ]
+      ],
+      "official_url": "https://www.dedoose.com/",
+      "cost_license_note_en": "Paid monthly subscription per active user with student pricing and a 30-day free trial, and no free-forever plan.",
+      "free_alternative_en": "QualCoder",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "imagej_fiji",
@@ -965,7 +1120,12 @@
           "format": "quick_start",
           "summary_fa": "کاربردهای کلیدی زیست‌پزشکی شامل شمارش سلولی، کمّی‌سازی باند وسترن بلات، شدت فلورسانس و پردازش گروهی با ماکرو."
         }
-      ]
+      ],
+      "official_url": "https://imagej.net/",
+      "cost_license_note_en": "Free and open source, with ImageJ in the public domain and Fiji under GPL.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "qupath",
@@ -994,7 +1154,12 @@
           "format": "full_course",
           "summary_fa": "کارگاه کامل سازنده اصلی QuPath درباره جریان کار پاتولوژی دیجیتال و ترکیب QuPath با ImageJ/Fiji."
         }
-      ]
+      ],
+      "official_url": "https://qupath.github.io/",
+      "cost_license_note_en": "Open source under GPLv3 and free for research use, but not for clinical or diagnostic use.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "cellprofiler",
@@ -1023,7 +1188,12 @@
           "format": "full_course",
           "summary_fa": "کارگاه کامل رسمی COBA درباره اصول آنالیز تصاویر زیستی و طراحی پایپ‌لاین‌های تکرارپذیر."
         }
-      ]
+      ],
+      "official_url": "https://cellprofiler.org/",
+      "cost_license_note_en": "Free and open source under the BSD 3-Clause licence.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "snapgene",
@@ -1055,7 +1225,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش رسمی طراحی پرایمرهای Forward/Reverse، افزودن جایگاه برش و شبیه‌سازی واکنش PCR."
         }
-      ]
+      ],
+      "official_url": "https://www.snapgene.com/",
+      "cost_license_note_en": "Free Viewer mode covers viewing and annotating, while editing and simulation require a paid student, academic or corporate subscription.",
+      "free_alternative_en": "ApE",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "flowjo",
@@ -1063,7 +1238,7 @@
       "category_id": "cat-6",
       "category_fa": "۶. نرم‌افزارهای تخصصی علوم پایه پزشکی و آزمایشگاهی",
       "track": "biomed",
-      "cost_tier": "freemium",
+      "cost_tier": "commercial",
       "license_note_fa": "تجاری / رایگان وب",
       "free_alternatives": [
         "Floreada.io"
@@ -1086,7 +1261,12 @@
           "format": "full_course",
           "summary_fa": "جلسه آموزشی کامل تحلیل داده‌های فلوسایتومتری در FlowJo شامل کنترل کیفیت، مقیاس‌بندی و انتخاب نواحی گیت."
         }
-      ]
+      ],
+      "official_url": "https://www.flowjo.com/",
+      "cost_license_note_en": "Commercial licence or subscription sold by quote after a 30-day free trial, with no free plan.",
+      "free_alternative_en": "Floreada.io",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "pymol",
@@ -1115,7 +1295,12 @@
           "format": "quick_start",
           "summary_fa": "کارگاه کاربردی دریافت ساختار از PDB، شخصی‌سازی نماهای مولکولی و خروجی فیگور باکیفیت چاپ."
         }
-      ]
+      ],
+      "official_url": "https://pymol.org/",
+      "cost_license_note_en": "Open-source build is free under a BSD-like licence for any purpose, while official Schrödinger installers and support require a paid subscription.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "ucsf_chimerax_autodock_vina",
@@ -1144,7 +1329,12 @@
           "format": "full_course",
           "summary_fa": "جریان کار کامل داکینگ مولکولی با AutoDock Vina از آماده‌سازی فایل‌های PDBQT تا اجرا و مصورسازی برهم‌کنش‌ها."
         }
-      ]
+      ],
+      "official_url": "https://www.rbvi.ucsf.edu/chimerax/",
+      "cost_license_note_en": "ChimeraX is free for academic and other non-commercial research with commercial use separately licensed, and AutoDock Vina is open source under Apache 2.0.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "galaxy",
@@ -1173,7 +1363,12 @@
           "format": "full_course",
           "summary_fa": "آموزش مرحله‌به‌مرحله اجرای کامل جریان کار RNA-seq روی سرور وب Galaxy بدون نیاز به برنامه‌نویسی."
         }
-      ]
+      ],
+      "official_url": "https://galaxyproject.org/",
+      "cost_license_note_en": "Open-source platform under the MIT licence with free public servers available.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "cytoscape",
@@ -1202,7 +1397,12 @@
           "format": "full_course",
           "summary_fa": "آموزش دقیق ساخت شبکه تعامل ژنی از STRING و شناسایی ژن‌های کلیدی (Hub Genes) با افزونه CytoHubba."
         }
-      ]
+      ],
+      "official_url": "https://cytoscape.org/",
+      "cost_license_note_en": "Open source under LGPL 2.1 and free for all use.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "3d_slicer",
@@ -1231,7 +1431,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش به‌روز ۲۰۲۶ سگمنتیشن تومور مغزی در MRI، محاسبه دقیق حجم تومور و خروجی سه‌بعدی."
         }
-      ]
+      ],
+      "official_url": "https://www.slicer.org/",
+      "cost_license_note_en": "Free and open source under a BSD-style licence with no restrictions on academic or commercial use, but not approved for clinical use.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "biorender",
@@ -1239,7 +1444,7 @@
       "category_id": "cat-7",
       "category_fa": "۷. رسم نمودار علمی، تصویرسازی پزشکی و طراحی فیگور",
       "track": "biomed",
-      "cost_tier": "free",
+      "cost_tier": "freemium",
       "license_note_fa": "رایگان و متن‌باز",
       "free_alternatives": [
         "Inkscape (جایگزین رایگان برداری)",
@@ -1263,7 +1468,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش گام‌به‌گام استفاده از قالب‌ها، سفارشی‌سازی آیکون‌های زیستی و خروجی با رزولوشن بالا برای مقاله و پایان‌نامه."
         }
-      ]
+      ],
+      "official_url": "https://www.biorender.com/",
+      "cost_license_note_en": "Free plan allows up to 3 figures but prohibits publication and commercial use, so publishing requires a paid academic or industry subscription.",
+      "free_alternative_en": "Inkscape",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "adobe_illustrator",
@@ -1271,7 +1481,7 @@
       "category_id": "cat-7",
       "category_fa": "۷. رسم نمودار علمی، تصویرسازی پزشکی و طراحی فیگور",
       "track": "universal",
-      "cost_tier": "free",
+      "cost_tier": "commercial",
       "license_note_fa": "رایگان و متن‌باز",
       "free_alternatives": [
         "Inkscape (جایگزین رایگان برداری)"
@@ -1294,7 +1504,12 @@
           "format": "quick_start",
           "summary_fa": "راهنمای عملی ساخت فیگورهای ترکیبی چندپنلی (Multi-panel) مطابق استاندارد مجلات علمی همراه با فایل تمرینی."
         }
-      ]
+      ],
+      "official_url": "https://www.adobe.com/products/illustrator.html",
+      "cost_license_note_en": "Commercial Creative Cloud subscription with student and teacher discounts and a 7-day free trial.",
+      "free_alternative_en": "Inkscape",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "inkscape",
@@ -1302,7 +1517,7 @@
       "category_id": "cat-7",
       "category_fa": "۷. رسم نمودار علمی، تصویرسازی پزشکی و طراحی فیگور",
       "track": "universal",
-      "cost_tier": "freemium",
+      "cost_tier": "free",
       "license_note_fa": "تجاری / رایگان (Inkscape)",
       "free_alternatives": [],
       "description_fa": "نرم‌افزارهای گرافیک برداری (Vector) برای چیدمان نهایی پنل‌های چندبخشی فیگور (A, B, C)، تنظیم رزولوشن 300–600 DPI و خروجی TIFF/EPS مطابق دستورالعمل ژورنال‌ها (Inkscape کاملا رایگان است).",
@@ -1323,7 +1538,12 @@
           "format": "quick_start",
           "summary_fa": "آموزش روان مبتدی از نصب تا رسم دیاگرام علمی، مدیریت لایه‌ها، تئوری رنگ و خروجی برای مقاله."
         }
-      ]
+      ],
+      "official_url": "https://inkscape.org/",
+      "cost_license_note_en": "Free and open source under GPL-2.0-or-later for personal and commercial use.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "ggplot2_r_matplotlib_seaborn_python",
@@ -1352,7 +1572,12 @@
           "format": "quick_start",
           "summary_fa": "ترکیب Matplotlib و Seaborn برای تولید نمودارهای علمی سبک GraphPad با میله خطا، نقاط داده و تایپوگرافی سفارشی."
         }
-      ]
+      ],
+      "official_url": "https://ggplot2.tidyverse.org/",
+      "cost_license_note_en": "All free and open source, with ggplot2 under MIT, Matplotlib under a PSF-based licence and Seaborn under BSD-3-Clause.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "draw_io_diagrams_net",
@@ -1381,7 +1606,12 @@
           "format": "quick_start",
           "summary_fa": "نکات تخصصی پژوهشگران برای رسم فلوچارت روش‌شناسی (PRISMA/CONSORT) و مدل‌های مفهومی آماده چاپ."
         }
-      ]
+      ],
+      "official_url": "https://www.drawio.com/",
+      "cost_license_note_en": "Free web and desktop editor with source code open under Apache 2.0 and no sign-up required.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "overleaf_latex",
@@ -1389,7 +1619,7 @@
       "category_id": "cat-8",
       "category_fa": "۸. نگارش علمی، حروف‌چینی و دستیارهای هوش مصنوعی",
       "track": "universal",
-      "cost_tier": "free",
+      "cost_tier": "freemium",
       "license_note_fa": "رایگان و متن‌باز",
       "free_alternatives": [],
       "description_fa": "قدرتمندترین محیط رایگان و استاندارد طلایی آمار زیستی، متاآنالیز (پکیج‌های meta، metafor)، تحلیل بقا (survival)، روان‌سنجی و IRT در آموزش پزشکی (mirt، psych، lavaan) و بیوانفورماتیک (Bioconductor).",
@@ -1410,7 +1640,12 @@
           "format": "quick_start",
           "summary_fa": "راهنمای گام‌به‌گام صفحه‌آرایی حرفه‌ای مقاله پژوهشی و تنظیم سبک‌های استناددهی مانند ونکوور و APA."
         }
-      ]
+      ],
+      "official_url": "https://www.overleaf.com/",
+      "cost_license_note_en": "LaTeX itself is free and Overleaf has a free hosted plan, but more collaborators, longer compile time and full history require a paid plan.",
+      "free_alternative_en": "TeX Live (local LaTeX)",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "quarto",
@@ -1439,7 +1674,12 @@
           "format": "full_course",
           "summary_fa": "کارگاه عملی دانشگاه دوک درباره انتشار علمی تکرارپذیر در R و Python برای مقالات، کتاب‌ها و وب‌سایت‌های پژوهشی."
         }
-      ]
+      ],
+      "official_url": "https://quarto.org/",
+      "cost_license_note_en": "Free and open source, with the Quarto CLI under the MIT licence from version 1.4.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "elicit_consensus",
@@ -1468,7 +1708,12 @@
           "format": "quick_start",
           "summary_fa": "راهنمای گام‌به‌گام Consensus AI برای جستجوی شواهدبنیاد، فیلتر رتبه مجله، کشف شکاف پژوهشی و مرور متون."
         }
-      ]
+      ],
+      "official_url": "https://elicit.com/",
+      "cost_license_note_en": "Both have free plans with limited AI and extraction usage, and paid academic or individual plans raise limits and unlock exports and systematic-review features.",
+      "free_alternative_en": "Semantic Scholar",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     },
     {
       "id": "notebooklm",
@@ -1497,7 +1742,13 @@
           "format": "quick_start",
           "summary_fa": "آموزش فشرده و کاربردی همگام‌سازی فایل‌ها، ساخت جداول مرور متون با رفرنس دقیق، نقشه ذهنی و خلاصه صوتی."
         }
-      ]
+      ],
+      "official_url": "https://notebook.google/",
+      "cost_license_note_en": "Free with a Google account under its new Gemini Notebook name, and higher notebook, source and usage limits require a paid Google AI or Workspace plan.",
+      "free_alternative_en": "",
+      "last_verified": "2026-12-24",
+      "verification_status": "verified"
     }
-  ]
+  ],
+  "verification_note": "official_url, cost_tier, cost_license_note_en and free_alternative_en verified against official sources on 2026-12-24. Re-verify periodically with scripts/check_tool_links.py (--live for link checks); entries older than 90 days are stale."
 }

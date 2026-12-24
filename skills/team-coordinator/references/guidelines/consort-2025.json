@@ -1,0 +1,751 @@
+{
+  "checklist_url": "https://doi.org/10.1371/journal.pmed.1004587.t001",
+  "citation": "Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ. 2025;388:e081123. doi:10.1136/bmj-2024-081123. Published simultaneously in five journals with identical content, including PLoS Med. 2025;22(4):e1004587. doi:10.1371/journal.pmed.1004587.",
+  "declared_item_count": 30,
+  "declared_subitem_count": 22,
+  "guideline_id": "consort-2025",
+  "items": [
+    {
+      "applicability": "Always",
+      "common_error": "Calling the study only a 'prospective', 'controlled' or 'interventional' study so indexing and readers miss that allocation was randomised.",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Title contains 'randomised/randomized trial' (or the specific randomised design) matching the registered design, checked against the registry record.",
+      "evidence": "Final title text cross-checked with trial registration and protocol design fields.",
+      "id": "CONSORT-1a",
+      "item": "1a",
+      "phase": "reporting",
+      "requirement": "Identify the study as a randomised trial (in the title).",
+      "section": "Title and abstract — Title and structured abstract",
+      "task_title": "Verify the title explicitly identifies a randomised trial"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Spin: abstract reports only favourable or significant secondary outcomes and omits the primary outcome result, harms or numbers randomised/analysed.",
+      "credit_roles": [
+        "Writing - original draft",
+        "Validation"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Abstract states design, participants, interventions, primary outcome result with effect estimate and precision, harms, conclusions and registration, and every number traces to the manuscript body.",
+      "evidence": "Abstract-to-results reconciliation sheet signed by a second author.",
+      "id": "CONSORT-1b",
+      "item": "1b",
+      "phase": "reporting",
+      "requirement": "Provide a structured summary of the trial design, methods, results and conclusions in the abstract.",
+      "section": "Title and abstract — Title and structured abstract",
+      "task_title": "Draft structured abstract reconciled line-by-line with the results"
+    },
+    {
+      "applicability": "Always; if unregistered, state so explicitly rather than omitting",
+      "common_error": "Giving only the registration number without registry name or date, hiding that registration was retrospective or after results were known.",
+      "credit_roles": [
+        "Project administration",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-ethics-transparency",
+      "definition_of_done": "Registry name, identifier, resolvable URL and registration date are stated, and prospective vs retrospective registration relative to first enrolment is transparent.",
+      "evidence": "Registry record export/printout with dates, reconciled with first-participant-enrolled date.",
+      "id": "CONSORT-2",
+      "item": "2",
+      "phase": "sharing",
+      "requirement": "Give the name of the trial registry, the identifying number with its URL, and the date of registration.",
+      "section": "Open science — Trial registration",
+      "task_title": "Record registry name, identifier, URL and registration date; verify timing vs enrolment"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Linking only the protocol and omitting the SAP, or linking a later amended version without dates so prespecification cannot be judged.",
+      "credit_roles": [
+        "Methodology",
+        "Project administration"
+      ],
+      "curriculum_module": "mod-ethics-transparency",
+      "definition_of_done": "A reader can retrieve the protocol and SAP versions that governed the trial (with dates/versions), or the report states plainly that they are not publicly accessible and why.",
+      "evidence": "Persistent links/DOIs or supplementary files for protocol and SAP, with version history.",
+      "id": "CONSORT-3",
+      "item": "3",
+      "phase": "sharing",
+      "requirement": "State where the trial protocol and the statistical analysis plan can be accessed.",
+      "section": "Open science — Protocol and statistical analysis plan",
+      "task_title": "Deposit/link the protocol and SAP with version dates and access route"
+    },
+    {
+      "applicability": "Always; content shared may be constrained by consent, law or ethics approval, which must then be stated",
+      "common_error": "'Data available on reasonable request' with no repository, contact route, conditions or timeframe, which in practice means unavailable.",
+      "credit_roles": [
+        "Data curation",
+        "Software",
+        "Project administration"
+      ],
+      "curriculum_module": "mod-ethics-transparency",
+      "definition_of_done": "Statement covers de-identified participant-level data, data dictionary, statistical code and other materials, naming repository/access mechanism, eligibility or approval conditions, and availability timing — or states what will not be shared and why.",
+      "evidence": "Repository record/DOI or data-access procedure document, plus data dictionary and code archive inventory.",
+      "id": "CONSORT-4",
+      "item": "4",
+      "phase": "sharing",
+      "requirement": "State where and how the individual de-identified participant data (including the data dictionary), statistical code and any other materials can be accessed.",
+      "section": "Open science — Data sharing",
+      "task_title": "Write data/code/materials sharing statement with repository, conditions and timing"
+    },
+    {
+      "applicability": "Always; state explicitly if there was no funding or support",
+      "common_error": "Naming the funder but omitting its role in analysis or publication decisions, or omitting free drug/device supply by the manufacturer.",
+      "credit_roles": [
+        "Funding acquisition",
+        "Project administration"
+      ],
+      "curriculum_module": "mod-ethics-transparency",
+      "definition_of_done": "Each funding/support source is named with grant number where applicable, and the funder's role (or absence of role) in design, conduct, data collection/management, analysis, interpretation and reporting is stated separately.",
+      "evidence": "Funding statement verified against grant agreements and support/supply contracts.",
+      "id": "CONSORT-5a",
+      "item": "5a",
+      "phase": "sharing",
+      "requirement": "Give sources of funding and other support (for example supply of drugs) and the role of funders in the design, conduct, analysis and reporting of the trial.",
+      "section": "Open science — Funding and conflicts of interest",
+      "task_title": "Disclose funders, in-kind support, grant numbers and funder role per trial stage"
+    },
+    {
+      "applicability": "Always, for every manuscript author",
+      "common_error": "A single blanket 'the authors declare no conflicts' while some authors hold consultancy, equity or advisory roles with the intervention's manufacturer.",
+      "credit_roles": [
+        "Project administration",
+        "Writing - review & editing"
+      ],
+      "curriculum_module": "mod-ethics-transparency",
+      "definition_of_done": "Every author has a current declaration covering financial and non-financial interests relevant to the trial, or an explicit 'no conflicts' statement, consistent with journal disclosure forms.",
+      "evidence": "Signed disclosure forms for all authors, reconciled with the published declaration.",
+      "id": "CONSORT-5b",
+      "item": "5b",
+      "phase": "sharing",
+      "requirement": "Declare the financial and other conflicts of interest of the manuscript authors.",
+      "section": "Open science — Funding and conflicts of interest",
+      "task_title": "Collect and publish per-author conflict-of-interest declarations"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Citing only favourable prior studies, or presenting the trial as needed while ignoring an existing systematic review that already answers the question.",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "Introduction summarises prior evidence (ideally a systematic review), the remaining uncertainty the trial addresses, and why randomisation was needed, with verifiable citations.",
+      "evidence": "Introduction draft with citation verification log and, where available, the preceding systematic review reference.",
+      "id": "CONSORT-6",
+      "item": "6",
+      "phase": "framing",
+      "requirement": "Explain the scientific background and rationale for the trial.",
+      "section": "Introduction — Background and rationale",
+      "task_title": "Write evidence-based rationale with uncertainty statement and key citations"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Stating only efficacy objectives and treating harms as an afterthought, or rewriting objectives after seeing which outcomes were significant.",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "Objectives are specific, cover benefits and harms, and each maps to a prespecified outcome and analysis; any hypothesis and framework (e.g. superiority/non-inferiority) are explicit.",
+      "evidence": "Dated protocol objectives section and objective-to-outcome-to-analysis mapping table.",
+      "id": "CONSORT-7",
+      "item": "7",
+      "phase": "framing",
+      "requirement": "State the specific objectives relating to both benefits and harms.",
+      "section": "Introduction — Objectives",
+      "task_title": "Freeze benefit and harm objectives mapped to outcomes and analyses"
+    },
+    {
+      "applicability": "Always; an explicit statement of no involvement satisfies the item if true",
+      "common_error": "Tokenistic claim of involvement ('patients were consulted') with no detail on stage, method or impact, or silence when there was none.",
+      "credit_roles": [
+        "Conceptualization",
+        "Project administration",
+        "Investigation"
+      ],
+      "curriculum_module": "mod-ethics-transparency",
+      "definition_of_done": "Report states whether and how patients/public were involved in design, conduct and reporting (who, how recruited, what they influenced), or states explicitly that there was no such involvement.",
+      "evidence": "PPI log/minutes and protocol sections showing decisions influenced by involvement.",
+      "id": "CONSORT-8",
+      "item": "8",
+      "phase": "protocol",
+      "requirement": "Give details of patient or public involvement in the design, conduct and reporting of the trial.",
+      "section": "Methods — Patient and public involvement",
+      "task_title": "Document who was involved, at which stages, and what changed as a result"
+    },
+    {
+      "applicability": "Always; use the relevant CONSORT extension additionally for cluster, crossover, factorial, multi-arm or other special designs",
+      "common_error": "Labelling a trial 'non-inferiority' only after a superiority test failed, with a margin chosen post hoc.",
+      "credit_roles": [
+        "Methodology",
+        "Conceptualization"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "Design type, number of arms, allocation ratio and framework are stated consistently in registry, protocol, SAP and report; for non-inferiority/equivalence the margin and its justification are prespecified.",
+      "evidence": "Protocol design section and registry design fields, cross-checked for consistency.",
+      "id": "CONSORT-9",
+      "item": "9",
+      "phase": "protocol",
+      "requirement": "Describe the trial design, including type of trial (for example parallel group or crossover), allocation ratio, and framework (for example superiority, equivalence, non-inferiority or exploratory).",
+      "section": "Methods — Trial design",
+      "task_title": "Specify design type, allocation ratio and inferential framework in protocol and report"
+    },
+    {
+      "applicability": "Always; state explicitly if there were no important changes",
+      "common_error": "Silently switching or dropping the primary outcome, or adding analyses after unblinding without disclosing they were not prespecified.",
+      "credit_roles": [
+        "Project administration",
+        "Methodology",
+        "Validation"
+      ],
+      "curriculum_module": "mod-ethics-transparency",
+      "definition_of_done": "Every important change to eligibility, interventions, outcomes, sample size or analyses after commencement is listed with date, reason, and whether it was made before unblinded data were seen; non-prespecified outcomes/analyses are labelled as such.",
+      "evidence": "Protocol amendment log, registry history of changes, and SAP version history reconciled with the report.",
+      "id": "CONSORT-10",
+      "item": "10",
+      "phase": "protocol",
+      "requirement": "Report important changes to the trial after it commenced, including any outcomes or analyses that were not prespecified, with reasons.",
+      "section": "Methods — Changes to trial protocol",
+      "task_title": "Maintain dated amendment/deviation log and report all important changes with reasons"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "'Multicentre trial' with no countries, setting type or site count, preventing judgement of generalisability and care context.",
+      "credit_roles": [
+        "Investigation",
+        "Project administration"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "Settings and locations are described at a level that lets readers judge applicability, including number/type of sites and countries; site-level recruitment is available.",
+      "evidence": "Site list with setting type, country and enrolment counts from the trial master file.",
+      "id": "CONSORT-11",
+      "item": "11",
+      "phase": "protocol",
+      "requirement": "Describe the settings (for example community or hospital) and locations (for example countries and sites) where the trial was conducted.",
+      "section": "Methods — Trial setting",
+      "task_title": "Document settings, countries and sites with recruitment contribution per site"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Vague criteria ('adults with hypertension') without thresholds or measurement conditions, so the sampled population cannot be reproduced.",
+      "credit_roles": [
+        "Methodology",
+        "Investigation"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "Inclusion and exclusion criteria are complete and operational (thresholds, timing, measurement methods) and match the protocol/registry, with any mid-trial changes cross-referred to item 10.",
+      "evidence": "Protocol eligibility section and screening log showing criteria as applied.",
+      "id": "CONSORT-12a",
+      "item": "12a",
+      "phase": "protocol",
+      "requirement": "Give the eligibility criteria for participants.",
+      "section": "Methods — Eligibility criteria",
+      "task_title": "Define participant inclusion/exclusion criteria reproducibly, as applied"
+    },
+    {
+      "applicability": "If applicable — chiefly non-pharmacological, surgical, behavioural or provider-dependent interventions",
+      "common_error": "Reporting participant eligibility in detail while omitting that only high-volume expert surgeons delivered the intervention, overstating expected real-world effects.",
+      "credit_roles": [
+        "Methodology",
+        "Investigation",
+        "Supervision"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "Site/provider criteria (qualifications, experience, case volume, accreditation, training) are stated where they could affect outcomes, or non-applicability is justified.",
+      "evidence": "Site/provider selection criteria in protocol and credentialing/training records summary.",
+      "id": "CONSORT-12b",
+      "item": "12b",
+      "phase": "protocol",
+      "requirement": "If applicable, give eligibility criteria for sites and for individuals delivering the interventions (for example surgeons or physiotherapists).",
+      "section": "Methods — Eligibility criteria",
+      "task_title": "Specify site and intervention-provider eligibility, qualifications and volume criteria"
+    },
+    {
+      "applicability": "Always; materials access 'if relevant'",
+      "common_error": "Naming the intervention ('usual care', 'counselling', a drug without dose/duration) so neither replication nor applicability judgement is possible.",
+      "credit_roles": [
+        "Methodology",
+        "Investigation",
+        "Resources"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "For each arm: content, dose/intensity, schedule, delivery mode, provider, tailoring and co-interventions are specified enough for replication (TIDieR-level detail), with access route to manuals/materials where relevant.",
+      "evidence": "Intervention manual/protocol section and materials repository link, checked against TIDieR elements.",
+      "id": "CONSORT-13",
+      "item": "13",
+      "phase": "protocol",
+      "requirement": "Describe the intervention and comparator in sufficient detail to allow replication; if relevant, state where additional materials describing them (for example an intervention manual) can be accessed.",
+      "section": "Methods — Intervention and comparator",
+      "task_title": "Write replicable intervention/comparator descriptions and deposit manuals/materials"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Naming an outcome domain ('pain', 'quality of life') without instrument, time point or metric, allowing selective choice among many measured variants.",
+      "credit_roles": [
+        "Methodology",
+        "Conceptualization",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "Every primary/secondary outcome (benefits and harms) is defined by measurement variable and instrument, analysis metric, aggregation method and time point, matching registry/protocol/SAP; changes are cross-referred to item 10.",
+      "evidence": "Outcome specification table reconciled across registry, protocol, SAP and report.",
+      "id": "CONSORT-14",
+      "item": "14",
+      "phase": "protocol",
+      "requirement": "Define the prespecified primary and secondary outcomes, including for each the specific measurement variable (for example systolic blood pressure), analysis metric (for example change from baseline, final value or time to event), method of aggregation (for example median or proportion) and time point.",
+      "section": "Methods — Outcomes",
+      "task_title": "Fully specify each outcome: variable, metric, aggregation, time point, primary vs secondary"
+    },
+    {
+      "applicability": "Always, including trials expecting few harms",
+      "common_error": "Collecting harms only by spontaneous report in an unblinded trial and then claiming 'no adverse effects', when ascertainment was insensitive and potentially differential.",
+      "credit_roles": [
+        "Methodology",
+        "Investigation",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "Harms definitions, systematic vs non-systematic (spontaneous) assessment, collection windows, severity grading, attribution, coding dictionary and who assessed them are stated for each arm.",
+      "evidence": "Harms SOP/case report forms and coding dictionary version in protocol/SAP.",
+      "id": "CONSORT-15",
+      "item": "15",
+      "phase": "data",
+      "requirement": "Explain how harms were defined and assessed, for example systematically or non-systematically.",
+      "section": "Methods — Harms",
+      "task_title": "Define harms, ascertainment method, timing, severity/attribution rules and coding"
+    },
+    {
+      "applicability": "Always; for pilot/feasibility trials state the precision/feasibility basis instead of a power calculation",
+      "common_error": "Reporting only the final N or a post-hoc power based on the observed effect, with unrealistic assumed effects and no attrition allowance.",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Target difference/effect, variability or control event rate, alpha, power, allocation ratio, attrition allowance and resulting N per arm are stated with sources for assumptions, and any re-estimation is disclosed under item 10.",
+      "evidence": "Sample-size calculation file/code with inputs, sources and dates, matching protocol and registry target.",
+      "id": "CONSORT-16a",
+      "item": "16a",
+      "phase": "protocol",
+      "requirement": "Explain how the sample size was determined, including all assumptions supporting the calculation.",
+      "section": "Methods — Sample size",
+      "task_title": "Prespecify and reproduce sample-size calculation with every assumption sourced"
+    },
+    {
+      "applicability": "Always to address; detailed content applies when interim analyses or stopping guidelines existed",
+      "common_error": "Stopping early for apparent benefit at an unplanned look without disclosing the interim analyses, inflating the effect estimate.",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis",
+        "Supervision"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Number/timing/purpose of interim analyses, stopping guidelines for benefit/harm/futility, alpha-spending or other error control, and who saw interim data/decided are stated — or absence of interim analyses is stated.",
+      "evidence": "SAP/DMC charter sections on interim analyses and stopping rules, with DMC recommendation log summary.",
+      "id": "CONSORT-16b",
+      "item": "16b",
+      "phase": "protocol",
+      "requirement": "Explain any interim analyses and stopping guidelines.",
+      "section": "Methods — Sample size",
+      "task_title": "Prespecify interim analyses, stopping rules and data monitoring arrangements"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "'Patients were randomly assigned' with no method, or sequence generated by the enrolling clinician using alternation or birth date (quasi-randomisation).",
+      "credit_roles": [
+        "Methodology",
+        "Software",
+        "Validation"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "The person/system generating the sequence, their independence from enrolment/assignment, and the method (e.g. computer random-number generator) are stated; the sequence itself remains concealed.",
+      "evidence": "Randomisation SOP/system audit trail showing generator role and method, without disclosing the sequence.",
+      "id": "CONSORT-17a",
+      "item": "17a",
+      "phase": "protocol",
+      "requirement": "State who generated the random allocation sequence and the method used.",
+      "section": "Methods — Randomisation: Sequence generation",
+      "task_title": "Document sequence generator independence and generation method"
+    },
+    {
+      "applicability": "Always; restriction details apply when restriction was used",
+      "common_error": "Fixed small block sizes known to site staff in an unblinded trial, making upcoming allocations predictable, or stratifying in design but ignoring strata in analysis.",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "Simple/stratified/blocked/minimisation (etc.) scheme, stratification variables, block sizes (or that they were varied/concealed) and allocation ratio implementation are stated and reflected in the analysis where required.",
+      "evidence": "Randomisation specification in protocol/SAP and system configuration summary.",
+      "id": "CONSORT-17b",
+      "item": "17b",
+      "phase": "protocol",
+      "requirement": "Describe the type of randomisation and details of any restriction, for example stratification, blocking and block size.",
+      "section": "Methods — Randomisation: Sequence generation",
+      "task_title": "Specify randomisation type, stratification factors, blocking and block-size concealment"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Confusing sequence generation with concealment, or using non-opaque/un-numbered envelopes held by enrolling staff.",
+      "credit_roles": [
+        "Methodology",
+        "Project administration",
+        "Validation"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "Implementation mechanism and concealment safeguards (central allocation, or container opacity/sequential numbering/audit) are described so readers can judge whether foreknowledge of assignment was prevented.",
+      "evidence": "Allocation system SOP/audit log or envelope preparation and reconciliation records.",
+      "id": "CONSORT-18",
+      "item": "18",
+      "phase": "protocol",
+      "requirement": "Describe the mechanism used to implement the random allocation sequence (for example central computer/telephone allocation or sequentially numbered, opaque, sealed containers), including steps taken to conceal the sequence until interventions were assigned.",
+      "section": "Methods — Allocation concealment",
+      "task_title": "Implement and describe allocation concealment mechanism end-to-end"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Enrolling clinicians also holding the allocation list, so they could steer sicker or healthier patients to a preferred arm.",
+      "credit_roles": [
+        "Investigation",
+        "Project administration",
+        "Supervision"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "Roles for enrolment and assignment are identified and their access to the allocation sequence is stated explicitly; any access that could permit selection bias is acknowledged as a limitation.",
+      "evidence": "Delegation log and randomisation system access-permission records.",
+      "id": "CONSORT-19",
+      "item": "19",
+      "phase": "data",
+      "requirement": "State whether the personnel who enrolled participants and those who assigned participants to the interventions had access to the random allocation sequence.",
+      "section": "Methods — Implementation",
+      "task_title": "Record enrolment/assignment roles and their access (or no access) to the sequence"
+    },
+    {
+      "applicability": "Always; if no one was blinded, state the trial was open-label and who knew assignments",
+      "common_error": "Using 'double-blind' without saying which parties were blinded, when in fact outcome assessors or analysts were unblinded.",
+      "credit_roles": [
+        "Methodology",
+        "Investigation"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "Blinding is stated per role (participants, care providers, outcome assessors, data analysts) rather than by ambiguous labels such as 'double-blind', including who was not blinded.",
+      "evidence": "Protocol blinding section and unblinding log summary.",
+      "id": "CONSORT-20a",
+      "item": "20a",
+      "phase": "protocol",
+      "requirement": "State who was blinded after assignment to interventions, for example participants, care providers, outcome assessors or data analysts.",
+      "section": "Methods — Blinding",
+      "task_title": "Specify blinding status separately for participants, providers, assessors and analysts"
+    },
+    {
+      "applicability": "If any party was blinded; otherwise state not applicable because the trial was open-label",
+      "common_error": "Claiming blinding while interventions differ obviously in appearance, taste or side-effect profile, with no similarity description.",
+      "credit_roles": [
+        "Methodology",
+        "Resources",
+        "Investigation"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "Matching/placebo/sham construction, packaging/labelling, similarity in appearance/administration, maintenance of blinding and emergency unblinding procedure are described; breaches are reported.",
+      "evidence": "Blinding SOP, placebo/sham specification and unblinding/breach log.",
+      "id": "CONSORT-20b",
+      "item": "20b",
+      "phase": "protocol",
+      "requirement": "If blinded, explain how blinding was achieved and describe the similarity of the interventions.",
+      "section": "Methods — Blinding",
+      "task_title": "Describe blinding method, intervention similarity and emergency unblinding procedure"
+    },
+    {
+      "applicability": "Always, including harms outcomes",
+      "common_error": "Naming only software, or choosing models/covariates after seeing unblinded results and presenting them as prespecified.",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology",
+        "Software"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "For each outcome type: estimand/analysis population link, model or test, effect measure, covariate adjustment (including stratification factors), assumption checks, multiplicity handling and harms comparison methods are prespecified in a dated SAP.",
+      "evidence": "Versioned SAP and analysis code repository with run log, finalised before unblinding where feasible.",
+      "id": "CONSORT-21a",
+      "item": "21a",
+      "phase": "analysis",
+      "requirement": "Describe the statistical methods used to compare groups for primary and secondary outcomes, including harms.",
+      "section": "Methods — Statistical methods",
+      "task_title": "Write SAP: models/estimands, covariates, assumptions and harms analysis methods"
+    },
+    {
+      "applicability": "Always, for primary, secondary and harms analyses",
+      "common_error": "Calling an analysis 'intention-to-treat' while excluding randomised participants who did not start treatment or had no outcome data.",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Each analysis population (e.g. intention-to-treat/all randomised, modified ITT, per-protocol, safety) is defined with inclusion rules and whether participants are analysed in their randomised group; exclusions from each are countable in item 22/26.",
+      "evidence": "SAP analysis-population definitions and population derivation code/output.",
+      "id": "CONSORT-21b",
+      "item": "21b",
+      "phase": "analysis",
+      "requirement": "Define who is included in each analysis (for example all randomised participants) and in which group.",
+      "section": "Methods — Statistical methods",
+      "task_title": "Define analysis populations and group attribution for every analysis"
+    },
+    {
+      "applicability": "Always; state explicitly if there were no missing outcome data",
+      "common_error": "Last-observation-carried-forward or complete-case analysis by default, with no examination of differential missingness between arms.",
+      "credit_roles": [
+        "Formal analysis",
+        "Data curation",
+        "Methodology"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Amount/pattern reporting plan, assumed mechanism, primary method (e.g. multiple imputation model details, likelihood-based model, complete-case justification) and sensitivity analyses for departures (e.g. missing-not-at-random) are specified per outcome.",
+      "evidence": "SAP missing-data section, imputation/model code with diagnostics, and missingness report by arm.",
+      "id": "CONSORT-21c",
+      "item": "21c",
+      "phase": "analysis",
+      "requirement": "Explain how missing data were handled in the analysis.",
+      "section": "Methods — Statistical methods",
+      "task_title": "Prespecify missing-data assumptions, primary handling method and sensitivity analyses"
+    },
+    {
+      "applicability": "Always to address; state explicitly if no additional analyses were planned or done",
+      "common_error": "Presenting data-driven subgroups as prespecified, or claiming subgroup effects from within-subgroup significance without an interaction test.",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Subgroups (with rationale, interaction tests and direction hypotheses), sensitivity and adjusted analyses are listed as prespecified with methods, and any post hoc analyses are labelled and separated.",
+      "evidence": "SAP additional-analyses table with prespecified/post hoc status and corresponding code.",
+      "id": "CONSORT-21d",
+      "item": "21d",
+      "phase": "analysis",
+      "requirement": "Describe methods for any additional analyses, for example subgroup and sensitivity analyses, distinguishing prespecified from post hoc analyses.",
+      "section": "Methods — Statistical methods",
+      "task_title": "Prespecify subgroup/sensitivity/adjusted analyses and label post hoc work"
+    },
+    {
+      "applicability": "Always; a flow diagram is strongly recommended",
+      "common_error": "Flow diagram numbers that do not match the tables or analysis N, or omitting how many actually received the allocated intervention.",
+      "credit_roles": [
+        "Data curation",
+        "Investigation",
+        "Visualization"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Per-arm counts randomised, receiving intended intervention and analysed for the primary outcome are given in a flow diagram and text, sum correctly, and match the analysis datasets.",
+      "evidence": "CONSORT flow diagram generated from reconciled counts table tied to dataset row counts.",
+      "id": "CONSORT-22a",
+      "item": "22a",
+      "phase": "data",
+      "requirement": "For each group, report the numbers of participants who were randomly assigned, received the intended intervention, and were analysed for the primary outcome (with a flow diagram).",
+      "section": "Results — Participant flow, including flow diagram",
+      "task_title": "Reconcile randomised/received/analysed counts per arm in text and flow diagram"
+    },
+    {
+      "applicability": "Always; state explicitly if there were no losses or exclusions",
+      "common_error": "Lumping attrition as 'withdrew' with no reasons or arm split, hiding differential dropout that could bias results.",
+      "credit_roles": [
+        "Data curation",
+        "Investigation"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Every post-randomisation loss/exclusion (did not receive, discontinued, lost to follow-up, excluded from analysis) has a reason category by arm; reasons sum to the stage differences in 22a and differential attrition is visible.",
+      "evidence": "Attrition/exclusion log with reason codes, reconciled with flow diagram.",
+      "id": "CONSORT-22b",
+      "item": "22b",
+      "phase": "data",
+      "requirement": "For each group, report losses and exclusions after randomisation, together with reasons.",
+      "section": "Results — Participant flow, including flow diagram",
+      "task_title": "Tabulate post-randomisation losses/exclusions with reasons, by arm and timing"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Giving only the trial start year, so readers cannot tell whether registration preceded recruitment or how long harms were followed.",
+      "credit_roles": [
+        "Investigation",
+        "Data curation",
+        "Project administration"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Start/end dates for recruitment and for follow-up of benefit and harm outcomes are stated (separately if they differ), consistent with registry history and item 2 registration date.",
+      "evidence": "Trial timeline from enrolment/follow-up logs and registry record history.",
+      "id": "CONSORT-23a",
+      "item": "23a",
+      "phase": "data",
+      "requirement": "Give the dates defining the periods of recruitment and follow-up for outcomes of benefits and harms.",
+      "section": "Results — Recruitment",
+      "task_title": "Report recruitment and follow-up date windows for benefit and harm outcomes"
+    },
+    {
+      "applicability": "If relevant — chiefly early stopping or termination; otherwise completion as planned should be clear",
+      "common_error": "A trial recruiting far below target with no explanation, or early stopping for benefit reported without the stopping rule or interim looks.",
+      "credit_roles": [
+        "Project administration",
+        "Supervision",
+        "Investigation"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Whether the trial completed as planned or stopped early (benefit, harm, futility, recruitment, funding or other) is stated with who decided and on what data, cross-referred to item 16b stopping guidelines.",
+      "evidence": "DMC/sponsor stopping recommendation and trial closure documentation summary.",
+      "id": "CONSORT-23b",
+      "item": "23b",
+      "phase": "data",
+      "requirement": "If relevant, explain why the trial ended or was stopped.",
+      "section": "Results — Recruitment",
+      "task_title": "Document trial completion/early stopping reason and decision process"
+    },
+    {
+      "applicability": "Always; detail scales with intervention complexity",
+      "common_error": "Describing only the planned intervention while adherence was poor or delivery differed markedly, so a null result cannot be interpreted.",
+      "credit_roles": [
+        "Investigation",
+        "Data curation",
+        "Validation"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "Actual delivery (provider, dose/sessions received, adherence distribution, fidelity measures, deviations/contamination) is reported per arm and compared with the item 13 plan.",
+      "evidence": "Adherence/fidelity monitoring data and intervention delivery logs summarised by arm.",
+      "id": "CONSORT-24a",
+      "item": "24a",
+      "phase": "data",
+      "requirement": "Describe the intervention and comparator as they were actually administered, for example where appropriate who delivered them, how participants adhered, and whether they were delivered as intended (fidelity).",
+      "section": "Results — Intervention and comparator delivery",
+      "task_title": "Report actual delivery, adherence and fidelity per arm against the planned intervention"
+    },
+    {
+      "applicability": "Always; state explicitly if concomitant care was not recorded or none was received",
+      "common_error": "Ignoring differential co-interventions (e.g. rescue therapy, additional rehabilitation) that could explain or mask the treatment effect, especially in open-label trials.",
+      "credit_roles": [
+        "Investigation",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "Concomitant care and co-interventions (permitted and actually received) are reported per arm, with imbalances that could affect outcomes made visible.",
+      "evidence": "Concomitant medication/care log summarised by arm from the trial database.",
+      "id": "CONSORT-24b",
+      "item": "24b",
+      "phase": "data",
+      "requirement": "Report concomitant care received during the trial for each group.",
+      "section": "Results — Intervention and comparator delivery",
+      "task_title": "Capture and compare concomitant care/co-interventions by arm"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Adding p-values to Table 1 to 'prove' randomisation worked, or omitting the strongest prognostic variables.",
+      "credit_roles": [
+        "Formal analysis",
+        "Data curation",
+        "Visualization"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Table 1 covers key demographic and clinical/prognostic characteristics per randomised group with denominators and appropriate summaries, without significance tests for baseline differences.",
+      "evidence": "Code-generated baseline table with denominator and missing-count audit.",
+      "id": "CONSORT-25",
+      "item": "25",
+      "phase": "analysis",
+      "requirement": "Provide a table showing baseline demographic and clinical characteristics for each group.",
+      "section": "Results — Baseline data",
+      "task_title": "Generate baseline characteristics table by arm with denominators"
+    },
+    {
+      "applicability": "Always, for each primary and secondary outcome; absolute+relative presentation applies to binary outcomes",
+      "common_error": "Reporting only p-values or only relative effects for binary outcomes, and hiding how many participants actually contributed data at each time point.",
+      "credit_roles": [
+        "Formal analysis",
+        "Writing - original draft",
+        "Validation"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Every primary/secondary outcome shows, by group, N included in analysis, N with available data at the time point, group-level result, effect estimate with precision (e.g. 95% CI), and both absolute and relative effects for binary outcomes; numbers reconcile with items 21b/21c/22.",
+      "evidence": "Main results tables generated from analysis code, with denominator reconciliation against flow diagram.",
+      "id": "CONSORT-26",
+      "item": "26",
+      "phase": "analysis",
+      "requirement": "For each primary and secondary outcome, by group, report: the number of participants included in the analysis; the number with available data at the outcome time point; the result for each group with the estimated effect size and its precision (such as a 95% confidence interval); and, for binary outcomes, both absolute and relative effect sizes.",
+      "section": "Results — Numbers analysed, outcomes and estimation",
+      "task_title": "Report per-outcome denominators, group results, effect estimates with precision, absolute+relative for binary"
+    },
+    {
+      "applicability": "Always, including when no harms occurred",
+      "common_error": "Reporting only 'treatment-related' or only serious adverse events, or stating 'well tolerated' with no per-arm harms table.",
+      "credit_roles": [
+        "Formal analysis",
+        "Investigation",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "All harms/unintended events are reported per group with denominators (safety population), counts/percentages, severity and serious events, using the item 15 definitions and ascertainment; zero events are stated as zero, not omitted.",
+      "evidence": "Harms tables generated from the safety database, reconciled with adverse-event listings.",
+      "id": "CONSORT-27",
+      "item": "27",
+      "phase": "analysis",
+      "requirement": "Report all harms or unintended events in each group.",
+      "section": "Results — Harms",
+      "task_title": "Tabulate all harms/unintended events per arm with denominators and severity"
+    },
+    {
+      "applicability": "Always to address; state explicitly if no other analyses were performed",
+      "common_error": "Selectively reporting the one significant subgroup while omitting other prespecified subgroups and sensitivity analyses that contradict it.",
+      "credit_roles": [
+        "Formal analysis",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Every analysis listed under item 21d has a reported result (main text or supplement) with interaction estimates where relevant, including null/unfavourable findings, and post hoc analyses are labelled as exploratory.",
+      "evidence": "Ancillary results tables/supplement cross-checked against the SAP analysis list.",
+      "id": "CONSORT-28",
+      "item": "28",
+      "phase": "analysis",
+      "requirement": "Report any other analyses performed, including subgroup and sensitivity analyses, distinguishing prespecified from post hoc analyses.",
+      "section": "Results — Ancillary analyses",
+      "task_title": "Report all ancillary analysis results with prespecified vs post hoc labelling"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Concluding efficacy from a non-significant primary outcome via secondary/subgroup results, or ignoring harms and contradictory prior trials.",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft",
+        "Writing - review & editing"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Interpretation follows the primary outcome estimate and its precision, weighs benefits against harms, situates findings in the totality of relevant evidence (ideally updated systematic review), and avoids claims beyond the design/framework.",
+      "evidence": "Discussion draft with claim-to-result cross-check by a second author.",
+      "id": "CONSORT-29",
+      "item": "29",
+      "phase": "reporting",
+      "requirement": "Give an interpretation consistent with the results, balancing benefits and harms and considering other relevant evidence.",
+      "section": "Discussion — Interpretation",
+      "task_title": "Draft interpretation balancing benefits/harms against prior evidence and precision"
+    },
+    {
+      "applicability": "Always; multiplicity discussion 'if relevant'",
+      "common_error": "Generic 'small sample, single centre' limitations with no assessment of bias direction, or claiming broad generalisability from a highly selected sample.",
+      "credit_roles": [
+        "Methodology",
+        "Writing - original draft",
+        "Validation"
+      ],
+      "curriculum_module": "mod-trial-conduct",
+      "definition_of_done": "Each major limitation addresses its likely direction/impact: bias sources (randomisation, blinding, attrition, missing data, selective reporting), imprecision, to whom/settings results generalise, and multiplicity where relevant; boilerplate lists are absent.",
+      "evidence": "Limitations section linked to items 10, 19, 20, 21c, 22b and 28 findings.",
+      "id": "CONSORT-30",
+      "item": "30",
+      "phase": "reporting",
+      "requirement": "Discuss trial limitations, addressing sources of potential bias, imprecision, generalisability and, if relevant, multiplicity of analyses.",
+      "section": "Discussion — Limitations",
+      "task_title": "Write limitations analysis: bias, imprecision, generalisability, multiplicity"
+    }
+  ],
+  "license_note": "The CONSORT 2025 statement and checklist are open access: © 2025 Hopewell et al., distributed under the Creative Commons Attribution License (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution and reproduction in any medium provided the original work is properly cited. This file paraphrases the requirements and attributes CONSORT 2025; the official statement, expanded checklist and explanation-and-elaboration document at consort-spirit.org are authoritative, and no endorsement by the SPIRIT-CONSORT group is implied.",
+  "name": "CONSORT 2025",
+  "official_url": "https://www.consort-spirit.org/published-statements",
+  "version": "2025"
+}
