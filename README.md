@@ -219,9 +219,8 @@ Quick Start smoke test above.
 
 ## Limitations & Maturity
 
-This is a **research prototype** (v1.1.0 released; scientific-depth work
-unreleased on top), intended to run under human mentor supervision — not
-an autonomous research manager.
+This is a **research prototype** (v1.2.0 released), intended to run
+under human mentor supervision — not an autonomous research manager.
 
 - PRISMA 2020, TRIPOD+AI, STROBE, CLAIM 2024 and CONSORT 2025 are
   mapped item-by-item, and QUADAS-3 as an appraisal pack (100%
