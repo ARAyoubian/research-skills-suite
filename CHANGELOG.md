@@ -13,7 +13,13 @@ deep before it becomes broader (see `ROADMAP.md`).
 
 - Item-by-item guideline packs for **PRISMA 2020** (27 items, 21
   subitems, 42 records), **TRIPOD+AI** (27 items, 35 subitems, 52
-  records) and **STROBE** (22 items, 18 subitems, 34 records): every
+  records), **STROBE** (22 items, 18 subitems, 34 records),
+  **CLAIM 2024** (44 items, 44 records) and **CONSORT 2025** (30
+  items, 22 subitems, 42 records), plus a **QUADAS-3 appraisal pack**
+  (34 records covering its 6 phases, 4 risk-of-bias domains, 20
+  signaling questions, applicability and overall judgments, each with
+  official judgment options and a rationale requirement; QUADAS-2 is
+  superseded/legacy and has no separate pack): every
   checklist item/subitem mapped to phase, task, CRediT role(s),
   definition of done, evidence, applicability, common novice error and
   curriculum module. Requirement texts are paraphrases; official
@@ -26,6 +32,8 @@ deep before it becomes broader (see `ROADMAP.md`).
   `guideline_items`; the master plan then includes the per-project
   guideline checklist. Plans without `guideline_id` are unchanged, and
   Handoff Spec v1.0/v1.1 reading is unaffected.
+- Randomised-trial-conduct curriculum module (English core + Persian
+  overlay), linked from CONSORT 2025 items.
 - Curriculum modules (`modules.json`, English core) linked from
   guideline items, each with objective, prerequisite, explanation,
   exercise with concrete output, common error, pass criterion and

@@ -3,10 +3,15 @@
 
 Each pack in ``references/guidelines/<guideline_id>.json`` maps every item
 and lettered subitem of an official checklist (PRISMA 2020, TRIPOD+AI,
-STROBE) to a Team Coordinator task, CRediT role(s), definition of done,
-delivery evidence, applicability condition, common novice error and a
-curriculum module. Requirement texts are faithful paraphrases; the
-official checklist (linked in each pack) remains authoritative.
+STROBE, CLAIM 2024, CONSORT 2025) to a Team Coordinator task, CRediT
+role(s), definition of done, delivery evidence, applicability condition,
+common novice error and a curriculum module. Appraisal packs
+(``pack_type: "appraisal"``, currently QUADAS-3) map every phase, domain
+and signaling element of the official tool the same way, plus the
+official ``judgment_options`` and a ``rationale_requirement`` per record,
+because an appraisal judgment without a recorded justification is not
+done. Requirement texts are faithful paraphrases; the official
+checklist/tool (linked in each pack) remains authoritative.
 
 Commands:
   validate   Validate all packs (coverage, unique IDs, complete fields,
@@ -38,9 +43,12 @@ CREDIT_ROLES = {
 CURRICULUM_MODULES = {
     "mod-question-protocol", "mod-search-screening",
     "mod-data-extraction-bias", "mod-observational-design",
-    "mod-prediction-ai", "mod-statistics-synthesis",
-    "mod-reporting-writing", "mod-ethics-transparency",
+    "mod-trial-conduct", "mod-prediction-ai",
+    "mod-statistics-synthesis", "mod-reporting-writing",
+    "mod-ethics-transparency",
 }
+
+PACK_TYPES = {"reporting", "appraisal"}
 
 ITEM_FIELDS = [
     "id", "item", "section", "requirement", "phase", "task_title",
@@ -71,6 +79,9 @@ def validate_pack(pack: dict) -> list:
     """Return a list of validation errors for one pack (empty = valid)."""
     errors = []
     gid = pack.get("guideline_id", "<unknown>")
+    pack_type = pack.get("pack_type", "reporting")
+    if pack_type not in PACK_TYPES:
+        errors.append(f"{gid}: invalid pack_type {pack_type!r}")
     for field in PACK_FIELDS:
         if field not in pack or pack[field] in (None, ""):
             errors.append(f"{gid}: missing or empty pack field: {field}")
@@ -115,6 +126,19 @@ def validate_pack(pack: dict) -> list:
             for role in roles:
                 if role not in CREDIT_ROLES:
                     errors.append(f"{label}: not a CRediT role: {role!r}")
+        if pack_type == "appraisal":
+            options = item.get("judgment_options")
+            if (not isinstance(options, list) or not options
+                    or not all(isinstance(o, str) and o.strip()
+                               for o in options)):
+                errors.append(
+                    f"{label}: judgment_options must be a non-empty "
+                    f"list of strings (appraisal pack)")
+            rationale = item.get("rationale_requirement")
+            if not (isinstance(rationale, str) and rationale.strip()):
+                errors.append(
+                    f"{label}: missing or empty field: "
+                    f"rationale_requirement (appraisal pack)")
 
     declared_items = pack.get("declared_item_count")
     if isinstance(declared_items, int) and len(top_level) != declared_items:
@@ -192,11 +216,16 @@ def render_checklist_markdown(pack: dict, plan: dict) -> str:
         f"## Guideline Checklist: {pack['name']} "
         f"({assigned}/{len(rows)} items assigned)",
         "",
-        f"Item-by-item mapping paraphrased from the official checklist: "
+        f"Item-by-item mapping paraphrased from the official "
+        f"{'appraisal tool' if pack.get('pack_type') == 'appraisal' else 'checklist'}: "
         f"{pack['checklist_url']} — the official text is authoritative. "
         f"Items marked *unassigned* have no owning task yet; assign them "
         f"via `guideline_items` on plan tasks or record why they do not "
-        f"apply (see Applicability).",
+        f"apply (see Applicability)."
+        + (" Each appraisal record also carries its official "
+           "`judgment_options` and `rationale_requirement` in the pack; "
+           "a judgment is done only with its recorded justification."
+           if pack.get("pack_type") == "appraisal" else ""),
         "",
         "| Item | Section | Mapped Task | Status | Owner | Task | Applicability |",
         "| :--- | :--- | :--- | :--- | :--- | :--- | :--- |",

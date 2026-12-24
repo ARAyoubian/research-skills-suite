@@ -21,7 +21,9 @@ serve the core is out of scope.
 The core becomes scientifically deep before it becomes broader:
 
 1. **Item-by-item guideline mapping** — every item and subitem of
-   PRISMA 2020, TRIPOD+AI, and STROBE mapped to a WBS task, CRediT
+   PRISMA 2020, TRIPOD+AI, STROBE, CLAIM 2024 and CONSORT 2025, plus
+   QUADAS-3 as an appraisal pack (QUADAS-2 superseded/legacy), mapped
+   to a WBS task, CRediT
    role(s), definition of done, delivery evidence, applicability
    condition, common novice error, and curriculum module, with a
    coverage validator proving 100% item coverage in CI. Team
@@ -41,8 +43,8 @@ The core becomes scientifically deep before it becomes broader:
 
 - **Field fixes first:** friction observed in real team use outranks
   new features.
-- **More guideline packs** (CLAIM 2024, QUADAS-2/3, SPIRIT, CONSORT)
-  only when a real project needs them, built the same item-by-item way.
+- **More guideline packs** (SPIRIT, COREQ/SRQR, STARD, …) only when a
+  real project needs them, built the same item-by-item way.
 - **Onboarding and wider deployment in 2027**, once the scientific
   core is complete and stable.
 

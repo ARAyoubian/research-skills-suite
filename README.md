@@ -31,9 +31,13 @@ investigators (PIs), and student researchers:
    - `00_Coordinator_Master_Plan.md`
    - Individual per-researcher ZIP archives containing `01_Researcher_Action_Guide.md` and `02_For_Researching_Assistant.md` (**Handoff Spec v1.1**, including optional per-project `report_email`).
    - **Item-by-item guideline packs** for PRISMA 2020 (27 items, 21
-     subitems), TRIPOD+AI (27 items, 35 subitems) and STROBE (22 items,
-     18 subitems): every checklist item/subitem mapped to a task, CRediT
-     role(s), definition of done, evidence, applicability and curriculum
+     subitems), TRIPOD+AI (27 items, 35 subitems), STROBE (22 items,
+     18 subitems), CLAIM 2024 (44 items) and CONSORT 2025 (30 items,
+     22 subitems), plus a **QUADAS-3 appraisal pack** (34 records:
+     phases, domains, signaling elements, judgment options and
+     rationale requirements; QUADAS-2 is superseded/legacy): every
+     checklist item/subitem mapped to a task, CRediT role(s),
+     definition of done, evidence, applicability and curriculum
      module, with 100% coverage validated in CI. Set `guideline_id` in
      the plan and claim items via `guideline_items`; the master plan
      renders a per-project checklist with per-item assignment status.
@@ -113,7 +117,7 @@ investigators (PIs), and student researchers:
     │   ├── SKILL.md
     │   ├── references/
     │   │   ├── credit_role_matrix.md
-    │   │   ├── guidelines/          # PRISMA/TRIPOD+AI/STROBE item packs
+    │   │   ├── guidelines/          # item/appraisal packs (6 guidelines)
     │   │   ├── guidelines_playbooks.md
     │   │   └── handoff_spec_v1.md   # documents Handoff Spec v1.1
     │   └── scripts/
@@ -219,10 +223,11 @@ This is a **research prototype** (v1.1.0 released; scientific-depth work
 unreleased on top), intended to run under human mentor supervision — not
 an autonomous research manager.
 
-- PRISMA 2020, TRIPOD+AI and STROBE are mapped item-by-item (100%
-  checklist coverage, validated in CI); requirement texts are paraphrases
-  and the official checklists remain authoritative. Other playbooks
-  (CONSORT/SPIRIT, CLAIM, COREQ/SRQR) align WBS phases only. The accurate
+- PRISMA 2020, TRIPOD+AI, STROBE, CLAIM 2024 and CONSORT 2025 are
+  mapped item-by-item, and QUADAS-3 as an appraisal pack (100%
+  coverage, validated in CI); requirement texts are paraphrases and
+  the official checklists/tool remain authoritative. Other playbooks
+  (SPIRIT, COREQ/SRQR) align WBS phases only. The accurate
   claims are "guideline-mapped" / "guideline-aligned", not
   "guideline-compliant" — only a finished manuscript can be that.
 - Concept review uses a simple **FSRS-inspired heuristic**, not the FSRS

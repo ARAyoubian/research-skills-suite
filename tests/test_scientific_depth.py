@@ -26,9 +26,23 @@ class TestGuidelinePacks(unittest.TestCase):
     def setUpClass(cls):
         cls.packs = guideline_pack.load_packs()
 
-    def test_three_packs_present(self):
+    def test_six_packs_present(self):
         self.assertEqual(set(self.packs),
-                         {"prisma-2020", "tripod-ai", "strobe"})
+                         {"prisma-2020", "tripod-ai", "strobe",
+                          "claim-2024", "consort-2025", "quadas-3"})
+
+    def test_quadas3_is_appraisal_pack_with_judgments(self):
+        pack = self.packs["quadas-3"]
+        self.assertEqual(pack.get("pack_type"), "appraisal")
+        for item in pack["items"]:
+            self.assertTrue(item["judgment_options"], item["id"])
+            self.assertTrue(item["rationale_requirement"].strip(),
+                            item["id"])
+        broken = json.loads(json.dumps(pack))
+        del broken["items"][0]["judgment_options"]
+        broken["items"][1]["rationale_requirement"] = ""
+        errors = guideline_pack.validate_pack(broken)
+        self.assertEqual(len(errors), 2)
 
     def test_all_packs_valid_full_coverage(self):
         for gid, pack in self.packs.items():
@@ -108,6 +122,23 @@ class TestPlanGuidelineIntegration(unittest.TestCase):
         plan = self._plan(guideline_id="consort-2099")
         with self.assertRaises(ValueError):
             package_team_outputs.validate_plan(plan)
+
+    def test_new_packs_usable_in_plan(self):
+        for gid, item_id, heading in [
+                ("claim-2024", "CLAIM-1", "CLAIM 2024"),
+                ("consort-2025", None, "CONSORT 2025"),
+                ("quadas-3", "QUADAS3-1", "QUADAS-3")]:
+            with self.subTest(guideline=gid):
+                plan = self._plan(guideline_id=gid)
+                pack = guideline_pack.load_packs()[gid]
+                first = item_id or pack["items"][0]["id"]
+                for m in plan["members"]:
+                    for t in m["tasks"]:
+                        t.pop("guideline_items", None)
+                plan["members"][0]["tasks"][0]["guideline_items"] = [first]
+                package_team_outputs.validate_plan(plan)
+                master = package_team_outputs.render_master_plan(plan)
+                self.assertIn(f"Guideline Checklist: {heading}", master)
 
 
 class TestCurriculum(unittest.TestCase):
