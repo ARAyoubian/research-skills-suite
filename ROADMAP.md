@@ -16,7 +16,12 @@ serve the core is out of scope.
   Spec v1.1 (v1.0 still readable), aggregated plan validation, tests
   and CI, honest claims (FSRS-inspired, guideline-aligned).
 
-## In progress: scientific depth (next release)
+- **v1.2.0** (2026-12-24) — Scientific depth: item-by-item guideline
+  packs (PRISMA 2020, TRIPOD+AI, STROBE, CLAIM 2024, CONSORT 2025,
+  QUADAS-3 appraisal), curriculum modules with a Persian overlay, and
+  a verified 50-tool catalog.
+
+## Shipped in v1.2.0: scientific depth
 
 The core becomes scientifically deep before it becomes broader:
 
