@@ -22,9 +22,9 @@ Use these cached playbooks to structure any research project from zero to submis
   5. STROBE checklist mapping, IMRaD manuscript drafting & submission.
 
 ## 3. Randomized Controlled Trial / Experimental Intervention
-- **Standards:** [SPIRIT 2025](https://equator-network.org/reporting-guidelines/spirit-2013-statement-defining-standard-protocol-items-for-clinical-trials/), [CONSORT 2025](https://equator-network.org/reporting-guidelines/consort/).
+- **Standards:** [SPIRIT statement via EQUATOR](https://equator-network.org/reporting-guidelines/) (use the current SPIRIT update listed there), [CONSORT 2025](https://equator-network.org/reporting-guidelines/consort/).
 - **Standard WBS Phases:**
-  1. Protocol design (SPIRIT 34 items), power calculation, randomization/blinding plan.
+  1. Protocol design (per current SPIRIT checklist), power calculation, randomization/blinding plan.
   2. Ethics/IRB approval & public trial registration (hard gate before enrollment).
   3. Enrollment & intervention execution (REDCap / OpenClinica) with milestone gates (25%, 50%, 75%, 100%).
   4. Pre-specified intention-to-treat analysis & CONSORT flow diagram.

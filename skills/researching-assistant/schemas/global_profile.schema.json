@@ -1,7 +1,135 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Researcher Global Profile",
-  "type": "object",
+  "properties": {
+    "academic_field": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "active_projects": {
+      "items": {
+        "properties": {
+          "folder": {
+            "type": "string"
+          },
+          "project_id": {
+            "type": "string"
+          },
+          "report_email": {
+            "description": "Optional project-specific supervisor email overriding global_profile.json report_email.",
+            "format": "email",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "active",
+              "completed",
+              "paused"
+            ],
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "project_id",
+          "title",
+          "folder",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "completed_projects_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "degree_level": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "digest_consent": {
+      "description": "Explicit researcher consent for automatic 72-hour supervisor digests. Absent in v1.0.0 profiles, which means consent was never recorded and digests must not be built until granted.",
+      "properties": {
+        "granted": {
+          "type": "boolean"
+        },
+        "granted_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "paused": {
+          "type": "boolean"
+        },
+        "recipient_scope": {
+          "enum": [
+            "per_project_or_default"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "granted"
+      ],
+      "type": "object"
+    },
+    "full_name": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "interaction_mode": {
+      "enum": [
+        "mentorship",
+        "assistant"
+      ],
+      "type": "string"
+    },
+    "license_access": {
+      "enum": [
+        "free_only",
+        "institutional"
+      ],
+      "type": "string"
+    },
+    "onboarding_completed": {
+      "type": "boolean"
+    },
+    "os_platform": {
+      "enum": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "type": "string"
+    },
+    "report_email": {
+      "description": "Default supervisor email used when a project has no dedicated report_email.",
+      "format": "email",
+      "type": "string"
+    },
+    "research_experience": {
+      "enum": [
+        "none",
+        "experienced"
+      ],
+      "type": "string"
+    },
+    "researcher_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schedule_created": {
+      "type": "boolean"
+    },
+    "weekly_hours_budget": {
+      "maximum": 80,
+      "minimum": 1,
+      "type": "number"
+    }
+  },
   "required": [
     "researcher_id",
     "full_name",
@@ -14,33 +142,6 @@
     "completed_projects_count",
     "active_projects"
   ],
-  "properties": {
-    "researcher_id": { "type": "string", "minLength": 1 },
-    "full_name": { "type": "string", "minLength": 1 },
-    "academic_field": { "type": "string", "minLength": 1 },
-    "degree_level": { "type": "string", "minLength": 1 },
-    "research_experience": { "type": "string", "enum": ["none", "experienced"] },
-    "interaction_mode": { "type": "string", "enum": ["mentorship", "assistant"] },
-    "report_email": { "type": "string", "format": "email", "description": "Default supervisor email used when a project has no dedicated report_email." },
-    "license_access": { "type": "string", "enum": ["free_only", "institutional"] },
-    "os_platform": { "type": "string", "enum": ["windows", "macos", "linux"] },
-    "weekly_hours_budget": { "type": "number", "minimum": 1, "maximum": 80 },
-    "onboarding_completed": { "type": "boolean" },
-    "schedule_created": { "type": "boolean" },
-    "completed_projects_count": { "type": "integer", "minimum": 0 },
-    "active_projects": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["project_id", "title", "folder", "status"],
-        "properties": {
-          "project_id": { "type": "string" },
-          "title": { "type": "string" },
-          "folder": { "type": "string" },
-          "status": { "type": "string", "enum": ["active", "completed", "paused"] },
-          "report_email": { "type": "string", "format": "email", "description": "Optional project-specific supervisor email overriding global_profile.json report_email." }
-        }
-      }
-    }
-  }
+  "title": "Researcher Global Profile",
+  "type": "object"
 }

@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run test suite (stdlib unittest, no extra dependencies)
+        run: python -m unittest discover -s tests -v
+      - name: Quick Start smoke test (commands exactly as in README)
+        run: |
+          python3 skills/team-coordinator/scripts/package_team_outputs.py \
+            --plan-json examples/team_plan.json \
+            --out-dir ./output/team_packages
+          python3 skills/researching-assistant/scripts/workspace_manager.py \
+            --workspace ./output/researcher_workspace init-profile \
+            --name "Sara Mohammadi" \
+            --field "Medicine" \
+            --degree "MD student" \
+            --experience none \
+            --report-email "supervisor@example.edu" \
+            --digest-consent granted
+          python3 skills/researching-assistant/scripts/workspace_manager.py \
+            --workspace ./output/researcher_workspace ingest-handoff \
+            --handoff-file examples/expected/02_For_Researching_Assistant.example.md
+          python3 skills/researching-assistant/scripts/workspace_manager.py \
+            --workspace ./output/researcher_workspace build-3day-digest
+          python3 skills/researching-assistant/scripts/workspace_manager.py \
+            --workspace ./output/researcher_workspace regression-gate

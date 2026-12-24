@@ -5,7 +5,7 @@
 Direct students to the exact guideline matching their study design before they finalize protocols or collect data:
 
 - **Observational Studies (Cohort, Case-Control, Cross-Sectional):** [STROBE Statement](https://equator-network.org/reporting-guidelines/strobe/)
-- **Randomized Controlled Trials (Protocol & Final Report):** [SPIRIT 2025](https://equator-network.org/reporting-guidelines/spirit-2013-statement-defining-standard-protocol-items-for-clinical-trials/) and [CONSORT 2025](https://equator-network.org/reporting-guidelines/consort/)
+- **Randomized Controlled Trials (Protocol & Final Report):** [SPIRIT statement via EQUATOR](https://equator-network.org/reporting-guidelines/) (use the current SPIRIT update listed there) and [CONSORT 2025](https://equator-network.org/reporting-guidelines/consort/)
 - **Prediction Models & Machine Learning / AI:** [TRIPOD+AI 2024](https://equator-network.org/reporting-guidelines/tripod-statement/) and [CLAIM 2024](https://pubs.rsna.org/page/ai/claim)
 - **Diagnostic Accuracy Studies:** [STARD 2015](https://equator-network.org/reporting-guidelines/stard/)
 - **Qualitative Research:** COREQ / SRQR via [EQUATOR Network Library](https://equator-network.org/reporting-guidelines/)
