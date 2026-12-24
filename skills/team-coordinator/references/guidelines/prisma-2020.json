@@ -1,0 +1,744 @@
+{
+  "guideline_id": "prisma-2020",
+  "name": "PRISMA 2020",
+  "version": "2020",
+  "citation": "Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ 2021;372:n71. doi:10.1136/bmj.n71",
+  "official_url": "https://www.prisma-statement.org/prisma-2020-statement",
+  "checklist_url": "https://www.prisma-statement.org/prisma-2020-checklist",
+  "license_note": "PRISMA 2020 checklists are distributed under the Creative Commons Attribution (CC BY 4.0) licence (https://creativecommons.org/licenses/by/4.0/), which permits distribution, remix, adaptation, and commercial use provided the original work is properly cited. This file is an adapted mapping paraphrasing the checklist items; attribution: Page et al., BMJ 2021;372:n71 (doi:10.1136/bmj.n71), via prisma-statement.org. It is not the official checklist and does not imply endorsement by the PRISMA group.",
+  "declared_item_count": 27,
+  "declared_subitem_count": 21,
+  "items": [
+    {
+      "id": "PRISMA-1",
+      "item": "1",
+      "section": "Title",
+      "requirement": "The title must make clear that the report is a systematic review.",
+      "phase": "reporting",
+      "task_title": "Finalise a descriptive title that explicitly labels the work a systematic review (adding meta-analysis only if one was done)",
+      "credit_roles": [
+        "Writing - original draft",
+        "Writing - review & editing"
+      ],
+      "definition_of_done": "Approved final title contains 'systematic review' and accurately names the population/topic without claiming a meta-analysis that was not performed.",
+      "evidence": "Title page of the submitted manuscript and the completed PRISMA 2020 checklist locating item 1.",
+      "applicability": "Always",
+      "common_error": "Calling the work a 'literature review' or adding 'meta-analysis' for prestige when no quantitative pooling was done.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "PRISMA-2",
+      "item": "2",
+      "section": "Abstract",
+      "requirement": "The abstract must follow the separate PRISMA 2020 for Abstracts checklist.",
+      "phase": "reporting",
+      "task_title": "Draft and cross-check the structured abstract against all 12 PRISMA 2020 for Abstracts items",
+      "credit_roles": [
+        "Writing - original draft",
+        "Writing - review & editing"
+      ],
+      "definition_of_done": "Every applicable abstracts-checklist element (objective, eligibility, sources, bias methods, synthesis, included studies, main results, limitations, interpretation, funding, registration) is present within the journal word limit.",
+      "evidence": "Final abstract plus a completed PRISMA 2020 for Abstracts checklist with locations.",
+      "applicability": "Always",
+      "common_error": "Writing the abstract first from the protocol and never updating numbers, results, or registration details to match the final review.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "PRISMA-3",
+      "item": "3",
+      "section": "Introduction",
+      "requirement": "Explain why the review is needed in light of what is already known.",
+      "phase": "framing",
+      "task_title": "Write the rationale: burden/problem, existing evidence, gap or inconsistency, and why a new synthesis is needed now",
+      "credit_roles": [
+        "Conceptualization",
+        "Investigation",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Rationale cites prior reviews/evidence, states the unresolved gap, and gives a specific reason this review adds value rather than duplicating earlier work.",
+      "evidence": "Introduction rationale paragraphs with references to prior evidence and any earlier systematic reviews.",
+      "applicability": "Always",
+      "common_error": "Asserting 'no study has examined this' without checking for existing reviews, or giving disease background with no evidence gap.",
+      "curriculum_module": "mod-question-protocol"
+    },
+    {
+      "id": "PRISMA-4",
+      "item": "4",
+      "section": "Introduction",
+      "requirement": "State the review objective(s) or question(s) explicitly.",
+      "phase": "framing",
+      "task_title": "Lock the primary (and any secondary) review question in PICO/PECO or equivalent framework terms",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology"
+      ],
+      "definition_of_done": "One explicit primary question names population, intervention/exposure or phenomenon, comparator where relevant, and outcomes; secondary questions are distinguished from the primary.",
+      "evidence": "Approved question statement in the protocol and Introduction, identical in scope.",
+      "applicability": "Always",
+      "common_error": "A vague aim such as 'to evaluate X' with no population, comparator, or outcome, allowing scope drift during screening.",
+      "curriculum_module": "mod-question-protocol"
+    },
+    {
+      "id": "PRISMA-5",
+      "item": "5",
+      "section": "Methods",
+      "requirement": "Give the inclusion and exclusion criteria and explain how studies were grouped for each synthesis.",
+      "phase": "protocol",
+      "task_title": "Operationalise eligibility criteria and pre-specify synthesis groupings (by population, intervention/exposure, comparator, outcome, design, setting as relevant)",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology"
+      ],
+      "definition_of_done": "Each eligibility element is testable at title/abstract and full-text stage, exclusions are explicit, and planned synthesis groups are defined before results are known.",
+      "evidence": "Eligibility table in the protocol/manuscript plus screening guidance with worked borderline examples.",
+      "applicability": "Always",
+      "common_error": "Criteria written as topic keywords only, so screeners improvise on study design, language, date, or population boundaries.",
+      "curriculum_module": "mod-question-protocol"
+    },
+    {
+      "id": "PRISMA-6",
+      "item": "6",
+      "section": "Methods",
+      "requirement": "Name every source searched or consulted to find studies and the date each was last searched.",
+      "phase": "data",
+      "task_title": "Build the information-source log and execute searches of bibliographic databases plus registers, websites, organisations, and reference lists as planned",
+      "credit_roles": [
+        "Investigation",
+        "Data curation"
+      ],
+      "definition_of_done": "Source log lists each database/register/website/organisation/reference-list check with platform, coverage, and exact last-searched date; no searched source is omitted.",
+      "evidence": "Dated search log (source, platform, date, records retrieved) archived with raw exports.",
+      "applicability": "Always",
+      "common_error": "Reporting only 'PubMed and Scopus were searched' with no dates, or silently dropping a source that returned inconvenient or zero results.",
+      "curriculum_module": "mod-search-screening"
+    },
+    {
+      "id": "PRISMA-7",
+      "item": "7",
+      "section": "Methods",
+      "requirement": "Reproduce the full search strategy for every database, register, and website, including filters and limits.",
+      "phase": "data",
+      "task_title": "Peer-review, run, and archive the complete line-by-line strategy for each source, translated to its syntax",
+      "credit_roles": [
+        "Methodology",
+        "Investigation",
+        "Data curation"
+      ],
+      "definition_of_done": "An independent searcher could re-run each strategy from the archived text alone, including controlled vocabulary, free text, field tags, limits, and filters.",
+      "evidence": "Supplementary search-strategy appendix with full strategies per source and search dates.",
+      "applicability": "Always",
+      "common_error": "Publishing only keywords or one database's strategy, or applying English/date filters that were never justified in eligibility criteria.",
+      "curriculum_module": "mod-search-screening"
+    },
+    {
+      "id": "PRISMA-8",
+      "item": "8",
+      "section": "Methods",
+      "requirement": "Describe how eligibility decisions were made: reviewers per record/report, independence, disagreement resolution, and any automation.",
+      "phase": "data",
+      "task_title": "Set up dual independent title/abstract and full-text screening with calibration, conflict resolution, and documented automation use",
+      "credit_roles": [
+        "Methodology",
+        "Investigation",
+        "Project administration"
+      ],
+      "definition_of_done": "Screening SOP states reviewer numbers at each stage, independence, piloting/calibration, how disagreements were resolved, and names/versions/roles of any automation or AI tools.",
+      "evidence": "Screening SOP, calibration record, and screening-platform export showing reviewer decisions.",
+      "applicability": "Always",
+      "common_error": "Claiming 'two reviewers screened' when the second only checked inclusions, or using AI screening without disclosing it.",
+      "curriculum_module": "mod-search-screening"
+    },
+    {
+      "id": "PRISMA-9",
+      "item": "9",
+      "section": "Methods",
+      "requirement": "Describe how data were collected from reports: reviewers, independence, author contact for missing/unclear data, and automation.",
+      "phase": "data",
+      "task_title": "Pilot a data-collection form and run independent duplicate extraction with adjudication and an author-contact log",
+      "credit_roles": [
+        "Methodology",
+        "Data curation",
+        "Investigation"
+      ],
+      "definition_of_done": "Extraction SOP covers form piloting, who extracted what independently, verification/adjudication, attempts to obtain or confirm data from investigators, and any automation used.",
+      "evidence": "Versioned extraction form, extraction SOP, completed dataset, and author-contact log.",
+      "applicability": "Always",
+      "common_error": "Single extraction with no verification, then treating transcription errors as study results.",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "PRISMA-10a",
+      "item": "10a",
+      "section": "Methods",
+      "requirement": "List and define every outcome sought, and whether all compatible result variants (measures, time points, analyses) were sought or how choices were made.",
+      "phase": "protocol",
+      "task_title": "Define the outcome set a priori: domain, measure, metric, time points, and rules for selecting among multiple reported results",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology"
+      ],
+      "definition_of_done": "Each outcome has an operational definition and a pre-specified rule for multiple measures/time points/analyses (e.g. adjusted vs unadjusted) that prevents picking the most favourable result.",
+      "evidence": "Outcome definition table in the protocol and extraction form, dated before extraction.",
+      "applicability": "Always",
+      "common_error": "Collecting whichever outcome version is statistically significant in each paper, creating selective-reporting bias inside the review.",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "PRISMA-10b",
+      "item": "10b",
+      "section": "Methods",
+      "requirement": "List and define all other variables sought (e.g. participant/intervention characteristics, funding) and state assumptions for missing or unclear information.",
+      "phase": "protocol",
+      "task_title": "Define all non-outcome variables and coding rules, including handling of missing, unclear, or ambiguous report information",
+      "credit_roles": [
+        "Methodology",
+        "Data curation"
+      ],
+      "definition_of_done": "Variable dictionary defines every extracted characteristic, its allowed values/units, and explicit assumptions or 'not reported' coding for missing/unclear data.",
+      "evidence": "Data dictionary / codebook accompanying the extraction form and dataset.",
+      "applicability": "Always",
+      "common_error": "Inventing values for unreported characteristics, or coding 'not reported' as 'absent/none' (e.g. for funding or adverse events).",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "PRISMA-11",
+      "item": "11",
+      "section": "Methods",
+      "requirement": "State the risk-of-bias assessment methods: tool(s), reviewers per study, independence, and automation.",
+      "phase": "protocol",
+      "task_title": "Choose a design-appropriate risk-of-bias tool, train assessors, and pre-specify independent duplicate assessment",
+      "credit_roles": [
+        "Methodology",
+        "Validation"
+      ],
+      "definition_of_done": "Named tool matches included study designs, domain-level guidance is documented, assessor numbers/independence and disagreement handling are set, and automation use is declared.",
+      "evidence": "Risk-of-bias SOP naming the tool/version, assessor assignments, and calibration examples.",
+      "applicability": "Always",
+      "common_error": "Using a reporting-quality or generic quality score (e.g. a summary star score) as if it were a domain-based risk-of-bias judgement.",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "PRISMA-12",
+      "item": "12",
+      "section": "Methods",
+      "requirement": "State, for each outcome, the effect measure(s) used to synthesise or present results.",
+      "phase": "protocol",
+      "task_title": "Pre-specify the effect measure per outcome (e.g. risk ratio, odds ratio, hazard ratio, mean difference, standardised mean difference) with direction of benefit",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis"
+      ],
+      "definition_of_done": "Every outcome maps to a named effect measure, its direction of benefit is defined, and choices for dichotomous/continuous/time-to-event data are justified before analysis.",
+      "evidence": "Analysis plan table mapping outcome to effect measure and direction.",
+      "applicability": "Always",
+      "common_error": "Mixing odds ratios and risk ratios in one pool, or flipping direction so forest-plot labels favour the wrong group.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-13a",
+      "item": "13a",
+      "section": "Methods",
+      "requirement": "Explain how it was decided which studies entered each synthesis, against the planned groupings.",
+      "phase": "analysis",
+      "task_title": "Apply the pre-specified grouping rules to assign each included study to its synthesis(es) and document borderline decisions",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology",
+        "Validation"
+      ],
+      "definition_of_done": "Each synthesis has an explicit study list traceable to item 5 groupings; any post hoc regrouping is labelled and justified, not hidden.",
+      "evidence": "Synthesis membership table linking studies, groupings, and outcomes.",
+      "applicability": "Always when at least one synthesis is presented; if no synthesis was possible, state why.",
+      "common_error": "Grouping studies after seeing which combination gives a significant pooled effect.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-13b",
+      "item": "13b",
+      "section": "Methods",
+      "requirement": "Describe data preparation for presentation/synthesis, such as handling missing summary statistics and conversions.",
+      "phase": "analysis",
+      "task_title": "Document and apply reproducible rules for missing SDs/SEs, unit conversions, combining groups, and deriving effect estimates",
+      "credit_roles": [
+        "Formal analysis",
+        "Data curation",
+        "Software"
+      ],
+      "definition_of_done": "Every derived or converted value is flagged in the dataset with its formula/source, and imputed values are distinguishable from reported values for sensitivity analysis.",
+      "evidence": "Analysis dataset with derivation flags plus a data-preparation log/script.",
+      "applicability": "Applies when any data required preparation, conversion, or imputation; otherwise state none was needed.",
+      "common_error": "Silently imputing missing standard deviations or converting medians to means without flagging or testing the assumption.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-13c",
+      "item": "13c",
+      "section": "Methods",
+      "requirement": "Describe methods for tabulating or visually displaying individual-study and synthesis results.",
+      "phase": "analysis",
+      "task_title": "Design the results tables and plots (characteristics, individual effects, forest plots) before populating them",
+      "credit_roles": [
+        "Visualization",
+        "Formal analysis"
+      ],
+      "definition_of_done": "Table/figure shells are defined so each outcome shows study-level data, effect and precision, and synthesis results without selective omission.",
+      "evidence": "Approved table/figure shells and final display items in the manuscript/supplement.",
+      "applicability": "Always",
+      "common_error": "Showing only statistically significant outcomes in tables/forest plots and burying the rest in text.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-13d",
+      "item": "13d",
+      "section": "Methods",
+      "requirement": "Describe synthesis methods and their rationale; for meta-analysis give model, heterogeneity identification/extent methods, and software.",
+      "phase": "analysis",
+      "task_title": "Pre-specify and run the synthesis: model choice with rationale, heterogeneity estimator/statistics, and named software with version",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology",
+        "Software"
+      ],
+      "definition_of_done": "Analysis plan states fixed/random-effects rationale, estimator (e.g. REML), heterogeneity measures (e.g. tau-squared, I-squared, prediction interval), and software/package versions; code reproduces results.",
+      "evidence": "Statistical analysis plan plus versioned analysis code and output log.",
+      "applicability": "Applies to any synthesis; meta-analysis details apply when pooling was performed.",
+      "common_error": "Choosing fixed vs random effects based on the I-squared value or significance test after seeing results.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-13e",
+      "item": "13e",
+      "section": "Methods",
+      "requirement": "Describe methods used to explore possible causes of heterogeneity, such as subgroup analysis or meta-regression.",
+      "phase": "analysis",
+      "task_title": "Pre-specify a small number of hypothesis-driven subgroup/meta-regression analyses with direction and credibility safeguards",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "definition_of_done": "Each heterogeneity analysis has an a priori hypothesis, defined subgroups/covariates, a test for interaction, and a minimum-studies rule; post hoc analyses are labelled exploratory.",
+      "evidence": "Analysis plan section on heterogeneity with dated hypotheses.",
+      "applicability": "Applies when heterogeneity was explored; if not explored, state so (and why, if relevant).",
+      "common_error": "Running many subgroups until one is significant and reporting within-group p-values instead of an interaction test.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-13f",
+      "item": "13f",
+      "section": "Methods",
+      "requirement": "Describe sensitivity analyses used to test robustness of synthesised results.",
+      "phase": "analysis",
+      "task_title": "Pre-specify sensitivity analyses (e.g. excluding high risk-of-bias studies, alternative estimators, imputed-data exclusions)",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "definition_of_done": "Each sensitivity analysis targets a named assumption or decision, is defined before results are examined where possible, and has a stated robustness criterion.",
+      "evidence": "Analysis plan sensitivity-analysis list with rationale per analysis.",
+      "applicability": "Applies when sensitivity analyses were conducted; if none, state so.",
+      "common_error": "Adding sensitivity analyses only to rescue a non-significant primary result and reporting only the favourable one.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-14",
+      "item": "14",
+      "section": "Methods",
+      "requirement": "Describe methods for assessing risk of bias from missing results in a synthesis (reporting biases).",
+      "phase": "protocol",
+      "task_title": "Plan reporting-bias assessment per synthesis (e.g. funnel-plot asymmetry tests where appropriate, registry/protocol comparison, selection models)",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis"
+      ],
+      "definition_of_done": "Plan states which syntheses will be assessed, method and its conditions (e.g. minimum studies for funnel-plot tests), and how unpublished/missing results were sought.",
+      "evidence": "Reporting-bias section of the analysis plan with per-synthesis applicability.",
+      "applicability": "Always to state the method or that assessment was not possible; formal tests apply only when conditions (e.g. enough studies) are met.",
+      "common_error": "Running Egger's test on five studies, or declaring 'no publication bias' from a symmetric-looking funnel plot alone.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-15",
+      "item": "15",
+      "section": "Methods",
+      "requirement": "Describe methods for assessing certainty/confidence in the body of evidence for each outcome.",
+      "phase": "protocol",
+      "task_title": "Adopt a certainty framework (e.g. GRADE) and pre-specify rating domains, assessors, and Summary of Findings structure",
+      "credit_roles": [
+        "Methodology",
+        "Validation"
+      ],
+      "definition_of_done": "Certainty method is named, domains and downgrading/upgrading rules are defined, who rated and how disagreements were resolved is set, per outcome.",
+      "evidence": "Certainty-assessment SOP and blank Summary of Findings table shell.",
+      "applicability": "Always to state the method; if certainty was not assessed, state so explicitly.",
+      "common_error": "Equating a small p-value or low risk of bias alone with 'high certainty' evidence.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-16a",
+      "item": "16a",
+      "section": "Results",
+      "requirement": "Report the search and selection results from records identified to studies included, ideally with a flow diagram.",
+      "phase": "data",
+      "task_title": "Reconcile all screening counts and build the PRISMA 2020 flow diagram from identification to inclusion",
+      "credit_roles": [
+        "Data curation",
+        "Investigation",
+        "Visualization"
+      ],
+      "definition_of_done": "Flow counts arithmetically reconcile at every stage (identified, duplicates removed, screened, excluded, reports sought/retrieved/assessed, excluded with reasons, studies/reports included) and match platform exports.",
+      "evidence": "PRISMA 2020 flow diagram plus reconciliation worksheet tied to screening exports.",
+      "applicability": "Always",
+      "common_error": "Counts that do not add up, confusing reports with studies, or hiding automation/other-source records outside the diagram.",
+      "curriculum_module": "mod-search-screening"
+    },
+    {
+      "id": "PRISMA-16b",
+      "item": "16b",
+      "section": "Results",
+      "requirement": "Cite near-miss studies that appear eligible but were excluded, with reasons.",
+      "phase": "data",
+      "task_title": "Compile the excluded-studies table for full-text exclusions that readers might expect to be included, one primary reason each",
+      "credit_roles": [
+        "Investigation",
+        "Data curation"
+      ],
+      "definition_of_done": "Every cited near-miss exclusion has a full reference and a specific, criterion-linked reason; the list matches full-text exclusion records.",
+      "evidence": "Excluded-studies table (manuscript or supplement) with citations and reasons.",
+      "applicability": "Always for studies excluded at full text that might appear to meet criteria; if none, state so.",
+      "common_error": "Excluding a well-known trial with reason 'did not meet criteria' and no specific criterion, inviting suspicion of cherry-picking.",
+      "curriculum_module": "mod-search-screening"
+    },
+    {
+      "id": "PRISMA-17",
+      "item": "17",
+      "section": "Results",
+      "requirement": "Cite every included study and present its characteristics.",
+      "phase": "data",
+      "task_title": "Build the included-studies characteristics table with a citation for each study/report and pre-specified characteristics",
+      "credit_roles": [
+        "Data curation",
+        "Investigation",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Each included study is cited once as a study (linked reports grouped), and characteristics match extracted data with 'not reported' shown honestly.",
+      "evidence": "Characteristics-of-included-studies table and reference list cross-checked against the included set.",
+      "applicability": "Always",
+      "common_error": "Listing reports as separate studies, double-counting one cohort, or copying characteristics from abstracts without checking full texts.",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "PRISMA-18",
+      "item": "18",
+      "section": "Results",
+      "requirement": "Present risk-of-bias assessments for each included study.",
+      "phase": "data",
+      "task_title": "Complete domain-level risk-of-bias assessments for every included study (per outcome where the tool requires) with supporting judgements",
+      "credit_roles": [
+        "Validation",
+        "Investigation"
+      ],
+      "definition_of_done": "Every included study has a judgement per domain plus overall, each supported by a quote or justification, and assessor disagreements are resolved and recorded.",
+      "evidence": "Risk-of-bias summary table/figure plus per-study judgement forms with justifications.",
+      "applicability": "Always",
+      "common_error": "Reporting only an overall score with no domain judgements, so readers cannot see what drives bias concerns.",
+      "curriculum_module": "mod-data-extraction-bias"
+    },
+    {
+      "id": "PRISMA-19",
+      "item": "19",
+      "section": "Results",
+      "requirement": "For each outcome and study, present group summary statistics where appropriate and an effect estimate with precision, ideally in structured tables/plots.",
+      "phase": "analysis",
+      "task_title": "Assemble study-level results tables/plots: per-group data, effect estimate, and confidence/credible interval for every outcome",
+      "credit_roles": [
+        "Formal analysis",
+        "Visualization",
+        "Data curation"
+      ],
+      "definition_of_done": "For every outcome, each contributing study shows the underlying group data (where appropriate) and effect with precision, traceable to extracted/derived values.",
+      "evidence": "Study-level results tables and forest-plot data tables in manuscript/supplement.",
+      "applicability": "Always",
+      "common_error": "Reporting only p-values or 'significant/not significant' per study with no effect size or interval.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-20a",
+      "item": "20a",
+      "section": "Results",
+      "requirement": "For each synthesis, briefly summarise characteristics and risk of bias of contributing studies.",
+      "phase": "analysis",
+      "task_title": "Write a per-synthesis summary of contributing studies' key characteristics and overall risk-of-bias profile",
+      "credit_roles": [
+        "Formal analysis",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Each synthesis is introduced with number/type of studies, participants, key clinical/methodological features, and how many were at high risk of bias.",
+      "evidence": "Results text/table per synthesis linked to characteristics and risk-of-bias tables.",
+      "applicability": "Applies to each synthesis presented; if no synthesis, state why.",
+      "common_error": "Pooling studies in a forest plot with no description of how clinically or methodologically different they are.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-20b",
+      "item": "20b",
+      "section": "Results",
+      "requirement": "Present all statistical synthesis results; for meta-analysis give summary estimate, precision, heterogeneity measures, and direction of effect for group comparisons.",
+      "phase": "analysis",
+      "task_title": "Report every pre-specified statistical synthesis with pooled estimate, interval, heterogeneity statistics, and plain-language direction",
+      "credit_roles": [
+        "Formal analysis",
+        "Visualization",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "No conducted synthesis is omitted; each meta-analysis reports estimate, CI, tau-squared/I-squared (and prediction interval where appropriate), study/participant counts, and which group is favoured.",
+      "evidence": "Forest plots and synthesis results table generated directly from analysis output.",
+      "applicability": "Applies when statistical synthesis/meta-analysis was performed; otherwise report narrative synthesis results and why pooling was not done.",
+      "common_error": "Reporting the pooled estimate without heterogeneity, or describing direction backwards relative to the forest plot.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-20c",
+      "item": "20c",
+      "section": "Results",
+      "requirement": "Present results of all investigations into possible causes of heterogeneity.",
+      "phase": "analysis",
+      "task_title": "Report all subgroup/meta-regression results with interaction tests, including null and exploratory findings",
+      "credit_roles": [
+        "Formal analysis",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Every planned and conducted heterogeneity investigation is reported with subgroup estimates, interaction p-value/effect, and credibility caveats; none is suppressed.",
+      "evidence": "Heterogeneity results table/figure covering all analyses listed under item 13e.",
+      "applicability": "Applies when heterogeneity was investigated; if not, state so.",
+      "common_error": "Claiming a subgroup effect because it is significant in one subgroup and not another, without an interaction test.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-20d",
+      "item": "20d",
+      "section": "Results",
+      "requirement": "Present results of all sensitivity analyses assessing robustness.",
+      "phase": "analysis",
+      "task_title": "Report every sensitivity analysis result alongside the primary result and judge robustness explicitly",
+      "credit_roles": [
+        "Formal analysis",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Each item 13f analysis has a reported result compared with the primary estimate, with a stated conclusion on whether findings are robust.",
+      "evidence": "Sensitivity-analysis results table aligned one-to-one with the planned list.",
+      "applicability": "Applies when sensitivity analyses were conducted; if none, state so.",
+      "common_error": "Stating 'results were robust' with no numbers, or omitting a sensitivity analysis that overturned the conclusion.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-21",
+      "item": "21",
+      "section": "Results",
+      "requirement": "Present assessments of risk of bias from missing results (reporting biases) for each synthesis assessed.",
+      "phase": "analysis",
+      "task_title": "Complete and report per-synthesis reporting-bias assessments, integrating statistical tests with registry/protocol evidence",
+      "credit_roles": [
+        "Formal analysis",
+        "Validation"
+      ],
+      "definition_of_done": "Each assessed synthesis has a judgement with supporting evidence (test result, funnel plot, missing/unpublished study evidence) and syntheses not assessed are identified with reasons.",
+      "evidence": "Reporting-bias results (funnel plots/tests/judgements) per synthesis in manuscript/supplement.",
+      "applicability": "Applies to each synthesis assessed under item 14; state where assessment was not possible.",
+      "common_error": "Treating a non-significant asymmetry test as proof of no reporting bias, especially with few studies.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-22",
+      "item": "22",
+      "section": "Results",
+      "requirement": "Present certainty/confidence assessments for the body of evidence for each outcome assessed.",
+      "phase": "analysis",
+      "task_title": "Rate certainty per outcome with domain-level footnotes and produce the Summary of Findings table",
+      "credit_roles": [
+        "Validation",
+        "Formal analysis",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Every assessed outcome has a certainty rating with explicit downgrading/upgrading reasons per domain, consistent with risk-of-bias, heterogeneity, and reporting-bias results.",
+      "evidence": "Summary of Findings table with certainty ratings and explanatory footnotes.",
+      "applicability": "Applies to each outcome assessed under item 15; if certainty was not assessed, state so.",
+      "common_error": "Rating certainty 'high' while the same review reports high risk of bias and wide confidence intervals.",
+      "curriculum_module": "mod-statistics-synthesis"
+    },
+    {
+      "id": "PRISMA-23a",
+      "item": "23a",
+      "section": "Discussion",
+      "requirement": "Interpret the results generally in the context of other evidence.",
+      "phase": "reporting",
+      "task_title": "Write the principal-findings interpretation, comparing with prior reviews and relevant external evidence",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft",
+        "Writing - review & editing"
+      ],
+      "definition_of_done": "Interpretation states what the evidence shows (with certainty), how it agrees/disagrees with prior syntheses, and avoids claims stronger than the data and certainty allow.",
+      "evidence": "Discussion interpretation paragraphs with citations to comparator evidence.",
+      "applicability": "Always",
+      "common_error": "Restating results as conclusions, or claiming effectiveness from low-certainty evidence without qualification.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "PRISMA-23b",
+      "item": "23b",
+      "section": "Discussion",
+      "requirement": "Discuss limitations of the evidence included in the review.",
+      "phase": "reporting",
+      "task_title": "Assess evidence-level limitations: risk of bias, inconsistency, imprecision, indirectness, and missing results across included studies",
+      "credit_roles": [
+        "Validation",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Limitations are specific to this evidence base (which studies/outcomes, how they affect confidence), not generic boilerplate.",
+      "evidence": "Discussion limitations-of-evidence paragraph(s) tied to items 18, 20b, 21, and 22.",
+      "applicability": "Always",
+      "common_error": "A generic 'studies were heterogeneous' line that never says how limitations change interpretation.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "PRISMA-23c",
+      "item": "23c",
+      "section": "Discussion",
+      "requirement": "Discuss limitations of the review processes used.",
+      "phase": "reporting",
+      "task_title": "Audit and disclose process limitations: search coverage, language/date limits, screening/extraction errors, automation, and deviations",
+      "credit_roles": [
+        "Project administration",
+        "Validation",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Each process limitation names the step, what could have been missed or biased, and any mitigation; undisclosed shortcuts are not left for reviewers to find.",
+      "evidence": "Discussion limitations-of-process paragraph(s) consistent with Methods and amendment log.",
+      "applicability": "Always",
+      "common_error": "Claiming the search was 'comprehensive' while searching one database in English only, with no limitation acknowledged.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "PRISMA-23d",
+      "item": "23d",
+      "section": "Discussion",
+      "requirement": "Discuss implications for practice, policy, and future research.",
+      "phase": "reporting",
+      "task_title": "Derive implications separately for practice, policy, and future research, each proportionate to certainty and applicability",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft",
+        "Supervision"
+      ],
+      "definition_of_done": "Implications distinguish what should change now, what should not change yet, and the specific future studies needed (population, design, outcomes) to resolve uncertainty.",
+      "evidence": "Discussion implications paragraphs plus, where used, a research-recommendations table.",
+      "applicability": "Always",
+      "common_error": "Recommending clinical adoption from very-low-certainty evidence, or ending with only 'more research is needed'.",
+      "curriculum_module": "mod-reporting-writing"
+    },
+    {
+      "id": "PRISMA-24a",
+      "item": "24a",
+      "section": "Other information",
+      "requirement": "Give registration details (register name and number) or state the review was not registered.",
+      "phase": "protocol",
+      "task_title": "Register the review prospectively (e.g. PROSPERO/OSF) before screening/extraction, or record the decision not to register",
+      "credit_roles": [
+        "Project administration",
+        "Methodology"
+      ],
+      "definition_of_done": "Registration record exists with name/number and date preceding key review stages, or the manuscript explicitly states the review was not registered.",
+      "evidence": "Registration record (name, number, date) cited in manuscript; registry printout archived.",
+      "applicability": "Always",
+      "common_error": "Registering after seeing results and presenting it as prospective, or omitting registration status entirely.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "PRISMA-24b",
+      "item": "24b",
+      "section": "Other information",
+      "requirement": "Indicate where the protocol can be accessed, or state that no protocol was prepared.",
+      "phase": "protocol",
+      "task_title": "Publish or deposit the dated protocol in an accessible location and link it from the manuscript",
+      "credit_roles": [
+        "Project administration",
+        "Writing - original draft"
+      ],
+      "definition_of_done": "Protocol is retrievable at the stated location with version/date, or the manuscript states no protocol was prepared.",
+      "evidence": "Protocol DOI/URL or supplementary protocol file with version history.",
+      "applicability": "Always",
+      "common_error": "Saying 'protocol available on request' when no dated protocol exists.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "PRISMA-24c",
+      "item": "24c",
+      "section": "Other information",
+      "requirement": "Describe and explain amendments to registration or protocol information.",
+      "phase": "protocol",
+      "task_title": "Maintain a dated amendment/deviation log from registration to submission and summarise it in the manuscript",
+      "credit_roles": [
+        "Project administration",
+        "Methodology",
+        "Validation"
+      ],
+      "definition_of_done": "Every change to question, eligibility, outcomes, or analyses is logged with date, stage reached, and reason; manuscript summary matches the log and registry history.",
+      "evidence": "Amendment log plus registry version history, summarised in manuscript/supplement.",
+      "applicability": "Always to state whether amendments occurred; detail applies when any were made.",
+      "common_error": "Silently changing the primary outcome or eligibility after screening and reporting only the final version.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "PRISMA-25",
+      "item": "25",
+      "section": "Other information",
+      "requirement": "Describe financial and non-financial support for the review and the role of funders/sponsors.",
+      "phase": "framing",
+      "task_title": "Record all funding and in-kind support at project start and document funder/sponsor roles (or their absence) in design, conduct, and reporting",
+      "credit_roles": [
+        "Funding acquisition",
+        "Project administration"
+      ],
+      "definition_of_done": "Support statement names each source, what it provided, and its role or non-role in the review; 'no funding' is stated explicitly if applicable.",
+      "evidence": "Funding/support statement in manuscript consistent with grant or institutional records.",
+      "applicability": "Always",
+      "common_error": "Omitting non-financial support (e.g. institutional time, free software/AI tools, statistician support) or funder involvement in decisions.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "PRISMA-26",
+      "item": "26",
+      "section": "Other information",
+      "requirement": "Declare competing interests of review authors.",
+      "phase": "framing",
+      "task_title": "Collect competing-interest declarations from every author at project start and refresh them before submission",
+      "credit_roles": [
+        "Project administration",
+        "Supervision"
+      ],
+      "definition_of_done": "Signed/current declarations exist for all authors covering financial and non-financial interests relevant to the topic, and the manuscript statement matches them.",
+      "evidence": "Author declaration forms and competing-interests statement in the manuscript.",
+      "applicability": "Always",
+      "common_error": "Declaring 'no conflicts' for the whole team without asking each author, including intellectual/advocacy interests in the intervention.",
+      "curriculum_module": "mod-ethics-transparency"
+    },
+    {
+      "id": "PRISMA-27",
+      "item": "27",
+      "section": "Other information",
+      "requirement": "State which materials are publicly available and where: data-collection forms, extracted data, analysis data, analytic code, and other materials.",
+      "phase": "sharing",
+      "task_title": "Deposit forms, extracted/analysis datasets, and code in a public repository with a DOI and write the availability statement",
+      "credit_roles": [
+        "Data curation",
+        "Software",
+        "Project administration"
+      ],
+      "definition_of_done": "Availability statement addresses each material type individually with a working location/DOI or an explicit reason it is not public; deposited files open and match reported results.",
+      "evidence": "Repository record (e.g. OSF/Zenodo DOI) containing forms, datasets, and code, linked from the manuscript.",
+      "applicability": "Always",
+      "common_error": "'Data available on request' with no deposit, or sharing a dataset that cannot reproduce the published analyses.",
+      "curriculum_module": "mod-ethics-transparency"
+    }
+  ]
+}

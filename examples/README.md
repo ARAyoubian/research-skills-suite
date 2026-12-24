@@ -2,7 +2,10 @@
 
 `team_plan.json` is a complete, valid input for `team-coordinator`: a
 systematic-review project with three members (one with a Persian name, one
-with a per-member `report_email` override).
+with a per-member `report_email` override). It sets
+`guideline_id: "prisma-2020"` and claims checklist items per task via
+`guideline_items`, so the master plan includes the per-project PRISMA
+2020 checklist with assignment status.
 
 Run it exactly as in the README Quick Start:
 

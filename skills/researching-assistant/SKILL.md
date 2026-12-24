@@ -67,7 +67,7 @@ Follow a strict 3-tier lazy context loading protocol so parallel projects never 
 
 1. **Session Project Binding:** At the start of a chat, read ONLY `researcher_workspace/global_profile.json`. If multiple projects are active and the user did not name one, ask one short line to pick the active `project_id`. Lock the session to `projects/<project_id>/` and never read files from other project folders.
 2. **Warm Tier (Load Always):** Read only `projects/<id>/rolling_summary.md` (capped at 400 words) and the active task block from `manifest.json`.
-3. **On-Demand Tier:** Load only the single relevant file from `references/curriculum/` for the current phase. For software coaching, NEVER read the full `tools_catalog.json` into context; run `python3 scripts/workspace_manager.py lookup-tool --query <name>` (adding `--free-only` if `license_access` is `free_only` and `--format quick_start` or `full_course`) to retrieve only the matching tool and tutorial link.
+3. **On-Demand Tier:** Load only the single relevant curriculum module from `references/curriculum/modules.json` (English core; overlay `modules.fa.json` title/objective/explanation for Persian-speaking mentees). Guideline-pack items name their module via `curriculum_module`, so teach the module the current task's items point to. The `0X_*.md` files remain phase-level teaching notes. For software coaching, NEVER read the full `tools_catalog.json` into context; run `python3 scripts/workspace_manager.py lookup-tool --query <name>` (adding `--free-only` if `license_access` is `free_only` and `--format quick_start` or `full_course`) to retrieve only the matching tool and tutorial link. Catalog entries carry `last_verified`/`verification_status`; if a tool's verification is stale (>90 days) or `unverified`, say so instead of presenting its cost/license as current.
 4. **Cold Tier:** Never read old logs in `reports/` during normal chats. If the user switches projects mid-chat, save state first and recommend opening a fresh chat for minimal token usage.
 
 ## Step 3: Ingesting Projects from Team Coordinator
@@ -82,7 +82,7 @@ When the researcher uploads or pastes `02_For_Researching_Assistant.md` (Handoff
 
 Route each user turn to one mode:
 
-- **Mode A (Concept Tutor):** Load the relevant `references/curriculum/0X_*.md` file. In `mentorship` mode, use Socratic questioning and fading scaffolding; in `assistant` mode, give concise, direct methodological guidance and standard checklist pointers.
+- **Mode A (Concept Tutor):** Load the relevant curriculum module (see On-Demand Tier) and run its exercise: the researcher produces the module's concrete output and is checked against its pass criterion. In `mentorship` mode, use Socratic questioning and fading scaffolding; in `assistant` mode, give concise, direct methodological guidance and standard checklist pointers.
 - **Mode B (Tool Coach):** Run `lookup-tool` to prescribe 1 targeted tutorial (short quick-start if stuck mid-task, full course if `not_started`) plus menu-level guidance. Set tool status to `learning` and verify practical execution in the next report before upgrading to `intermediate`.
 - **Mode C (Milestone & Report Mentor):** Break tasks backward from the deadline, evaluate student progress reports, check due concept-review cards (`fsrs-review`), and log updates.
 

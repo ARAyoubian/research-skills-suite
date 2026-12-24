@@ -1,0 +1,592 @@
+{
+  "checklist_url": "https://equator-network.org/reporting-guidelines/strobe/STROBE_checklist_v4_combined.pdf",
+  "citation": "von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP; STROBE Initiative. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies. PLoS Med. 2007;4(10):e296. doi:10.1371/journal.pmed.0040296. PMID: 17941714. Published simultaneously in eight journals, including Lancet. 2007;370(9596):1453-1457 and Ann Intern Med. 2007;147(8):573-577.",
+  "declared_item_count": 22,
+  "declared_subitem_count": 18,
+  "guideline_id": "strobe",
+  "items": [
+    {
+      "applicability": "Always",
+      "common_error": "Using vague labels such as 'retrospective study' or 'survey' that do not identify the analytical design.",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Title or abstract contains the exact design term matching the protocol, checked against the registered design.",
+      "evidence": "Final title/abstract text plus protocol design field, cross-checked in submission checklist.",
+      "id": "STROBE-1a",
+      "item": "1a",
+      "phase": "reporting",
+      "requirement": "Name the observational design with a standard term (cohort, case-control, or cross-sectional) in the title or abstract.",
+      "section": "Title and abstract",
+      "task_title": "Lock design label and verify it appears in title/abstract"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Spin: reporting only statistically significant or favourable results and omitting the primary estimate or its uncertainty.",
+      "credit_roles": [
+        "Writing - original draft",
+        "Validation"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Every number and conclusion in the abstract traces to a result in the manuscript; design, population, main estimate with precision, and main limitation are present.",
+      "evidence": "Abstract-to-results reconciliation sheet signed by a second author.",
+      "id": "STROBE-1b",
+      "item": "1b",
+      "phase": "reporting",
+      "requirement": "Give a balanced, informative abstract summary of what was done and what was found, including key results, not only favourable findings.",
+      "section": "Title and abstract",
+      "task_title": "Draft structured abstract reconciled line-by-line with results tables"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Generic disease-burden opening with no specific knowledge gap that the study actually fills.",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "Introduction states what is known, what is uncertain, and why this population/design can address the gap, with verifiable citations.",
+      "evidence": "Introduction draft with citation verification log.",
+      "id": "STROBE-2",
+      "item": "2",
+      "phase": "framing",
+      "requirement": "Explain the scientific background and why this investigation was needed.",
+      "section": "Introduction — Background/rationale",
+      "task_title": "Write evidence-based rationale with gap statement and key citations"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Writing objectives after seeing results (HARKing) or stating aims so broadly that any finding fits.",
+      "credit_roles": [
+        "Conceptualization",
+        "Methodology"
+      ],
+      "curriculum_module": "mod-question-protocol",
+      "definition_of_done": "Objectives are numbered, each maps to an outcome and analysis, and prespecified vs exploratory status is explicit.",
+      "evidence": "Dated protocol objectives section and objective-to-analysis mapping table.",
+      "id": "STROBE-3",
+      "item": "3",
+      "phase": "framing",
+      "requirement": "State specific objectives and any hypotheses specified in advance.",
+      "section": "Introduction — Objectives",
+      "task_title": "Freeze primary/secondary objectives and prespecified hypotheses in protocol"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Burying the design in analysis details or mislabelling a cross-sectional analysis of cohort data as a cohort study.",
+      "credit_roles": [
+        "Methodology",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-observational-design",
+      "definition_of_done": "A reader can identify design, directionality, timing, and comparison groups from the first Methods paragraph/figure.",
+      "evidence": "Design paragraph plus timeline/design figure in protocol and manuscript.",
+      "id": "STROBE-4",
+      "item": "4",
+      "phase": "protocol",
+      "requirement": "Present the key elements of the study design early in the paper.",
+      "section": "Methods — Study design",
+      "task_title": "Write early design paragraph with diagram of timing of exposure, outcome and follow-up"
+    },
+    {
+      "applicability": "Always; follow-up dates apply mainly to cohort studies",
+      "common_error": "Giving only the data-extraction date and omitting when exposure and outcome actually occurred.",
+      "credit_roles": [
+        "Investigation",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-observational-design",
+      "definition_of_done": "Setting, locations, and start/end dates for recruitment, exposure, follow-up and data collection are each stated or marked not applicable with reason.",
+      "evidence": "Study timeline table and site log reconciled with data extract dates.",
+      "id": "STROBE-5",
+      "item": "5",
+      "phase": "protocol",
+      "requirement": "Describe setting, locations, and relevant dates, including recruitment, exposure, follow-up, and data-collection periods as applicable.",
+      "section": "Methods — Setting",
+      "task_title": "Document sites, source population, and all study date windows"
+    },
+    {
+      "applicability": "Always, with design-specific variant as stated",
+      "common_error": "Selecting controls from a different source population than cases, or omitting eligibility criteria applied in the database query.",
+      "credit_roles": [
+        "Methodology",
+        "Investigation"
+      ],
+      "curriculum_module": "mod-observational-design",
+      "definition_of_done": "Inclusion/exclusion criteria, sampling frame, selection procedure, and (cohort) follow-up method or (case-control) case/control rationale are fully reproducible.",
+      "evidence": "Eligibility table, sampling/ascertainment SOP, and cohort follow-up or control-selection rationale note.",
+      "id": "STROBE-6a",
+      "item": "6a",
+      "phase": "protocol",
+      "requirement": "Design-specific: cohort — eligibility criteria, sources and selection methods, and follow-up methods; case-control — eligibility, case ascertainment and control selection with rationale for case/control choice; cross-sectional — eligibility, sources and selection methods.",
+      "section": "Methods — Participants",
+      "task_title": "Define eligibility, source population, and selection/ascertainment procedures per design"
+    },
+    {
+      "applicability": "Matched cohort and matched case-control studies only",
+      "common_error": "Matching on a mediator or collider, or matching in design but analysing as if unmatched without justification.",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis"
+      ],
+      "curriculum_module": "mod-observational-design",
+      "definition_of_done": "Matching criteria, ratio, replacement rules, and resulting exposed/unexposed or controls-per-case numbers are stated; unmatched exclusions are counted.",
+      "evidence": "Matching specification and matched-set summary output.",
+      "id": "STROBE-6b",
+      "item": "6b",
+      "phase": "protocol",
+      "requirement": "For matched studies: cohort — matching criteria and numbers of exposed and unexposed; case-control — matching criteria and number of controls per case. No cross-sectional variant is specified.",
+      "section": "Methods — Participants",
+      "task_title": "Specify matching variables, ratio, and matched-set construction"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Defining exposure/outcome only by a code list with no timing window, allowing reverse causation or immortal time bias.",
+      "credit_roles": [
+        "Methodology",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-data-extraction-bias",
+      "definition_of_done": "Each variable has definition, timing, units/categories, source codes, and role (outcome/exposure/confounder/effect modifier) in a versioned dictionary.",
+      "evidence": "Data dictionary with code lists, signed off before analysis.",
+      "id": "STROBE-7",
+      "item": "7",
+      "phase": "protocol",
+      "requirement": "Clearly define every outcome, exposure, predictor, potential confounder, and effect modifier, with diagnostic criteria where applicable.",
+      "section": "Methods — Variables",
+      "task_title": "Build variable dictionary with operational definitions and diagnostic criteria"
+    },
+    {
+      "applicability": "Always; * separate reporting by case/control and, if applicable, exposed/unexposed",
+      "common_error": "Assuming database codes measure the clinical construct equally well in all groups without validation or comparability checks.",
+      "credit_roles": [
+        "Data curation",
+        "Investigation",
+        "Validation"
+      ],
+      "curriculum_module": "mod-data-extraction-bias",
+      "definition_of_done": "Every variable maps to a source and measurement method; any between-group differences in assessment are described and their bias implications noted.",
+      "evidence": "Variable-source matrix and measurement SOPs/instrument references.",
+      "id": "STROBE-8",
+      "item": "8",
+      "phase": "data",
+      "requirement": "For each variable, give data sources and assessment/measurement details; describe comparability of assessment methods across groups if more than one group. Marked *: give information separately for cases/controls and, if applicable, exposed/unexposed groups.",
+      "section": "Methods — Data sources/measurement",
+      "task_title": "Document source and measurement method per variable and group comparability"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Listing bias types in the Discussion only, with no design-stage efforts to prevent them.",
+      "credit_roles": [
+        "Methodology",
+        "Validation"
+      ],
+      "curriculum_module": "mod-data-extraction-bias",
+      "definition_of_done": "Each plausible bias is named with design/analysis mitigation and residual concern; generic 'bias was minimised' statements are absent.",
+      "evidence": "Bias register / DAG and mitigation log in protocol.",
+      "id": "STROBE-9",
+      "item": "9",
+      "phase": "protocol",
+      "requirement": "Describe efforts made to address potential sources of bias.",
+      "section": "Methods — Bias",
+      "task_title": "Create bias register (selection, information, confounding) with mitigation per source"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Post-hoc power calculated from the observed effect, or 'all available data were used' with no precision consideration.",
+      "credit_roles": [
+        "Methodology",
+        "Formal analysis"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Assumptions (effect, variance/event rate, alpha, power or target precision) or the fixed-available-sample rationale are stated with calculations reproducible.",
+      "evidence": "Sample-size/precision calculation file with inputs and sources.",
+      "id": "STROBE-10",
+      "item": "10",
+      "phase": "protocol",
+      "requirement": "Explain how the study size was arrived at.",
+      "section": "Methods — Study size",
+      "task_title": "Justify sample size or precision, including feasibility constraints for fixed datasets"
+    },
+    {
+      "applicability": "Always when quantitative variables are analysed; grouping rationale if categorised",
+      "common_error": "Dichotomising continuous variables at the median or at a 'significant' cut-point, discarding information and inflating effects.",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Continuous handling (linear, spline, transformation) and any cut-points are prespecified, justified, and not chosen from outcome-driven searches without disclosure.",
+      "evidence": "Statistical analysis plan section plus cut-point rationale note.",
+      "id": "STROBE-11",
+      "item": "11",
+      "phase": "analysis",
+      "requirement": "Explain how quantitative variables were handled in analyses; if grouped, describe groupings chosen and why.",
+      "section": "Methods — Quantitative variables",
+      "task_title": "Prespecify functional form and any categorisation cut-points with rationale"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Selecting confounders by stepwise p-values or adjusting for mediators/colliders, and naming software without describing methods.",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Model form, estimand, confounder set with selection rationale (e.g. DAG), assumption checks, and software are specified before unblinded analysis where feasible.",
+      "evidence": "Versioned SAP and analysis code repository with run log.",
+      "id": "STROBE-12a",
+      "item": "12a",
+      "phase": "analysis",
+      "requirement": "Describe all statistical methods, including those used to control for confounding.",
+      "section": "Methods — Statistical methods",
+      "task_title": "Write full statistical analysis plan: models, confounder selection, and assumptions"
+    },
+    {
+      "applicability": "Always; state explicitly if no subgroup/interaction analyses were planned",
+      "common_error": "Claiming effect modification because an effect is significant in one subgroup and not another, without an interaction test.",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Subgroups, interaction scale (additive/multiplicative), tests, and prespecified vs exploratory status are listed before analysis.",
+      "evidence": "SAP subgroup table and interaction analysis code/output.",
+      "id": "STROBE-12b",
+      "item": "12b",
+      "phase": "analysis",
+      "requirement": "Describe methods used to examine subgroups and interactions.",
+      "section": "Methods — Statistical methods",
+      "task_title": "Prespecify subgroup/interaction analyses and multiplicity handling"
+    },
+    {
+      "applicability": "Always; state if there were no missing data",
+      "common_error": "Default complete-case analysis with no examination of who was excluded or whether missingness relates to outcome.",
+      "credit_roles": [
+        "Formal analysis",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Amount/pattern of missingness, assumed mechanism, method (e.g. multiple imputation model details or complete-case justification), and sensitivity approach are specified.",
+      "evidence": "Missingness report and imputation/complete-case code with diagnostics.",
+      "id": "STROBE-12c",
+      "item": "12c",
+      "phase": "analysis",
+      "requirement": "Explain how missing data were addressed.",
+      "section": "Methods — Statistical methods",
+      "task_title": "Define missing-data mechanism assessment and handling method"
+    },
+    {
+      "applicability": "If applicable, with design-specific variant as stated",
+      "common_error": "Ignoring complex sampling (weights/clustering) in cross-sectional surveys, or breaking matching in analysis without accounting for it.",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "The applicable design-specific method is implemented and described, or non-applicability is justified; weights/clustering/strata, matched sets, or censoring rules are explicit.",
+      "evidence": "Analysis code showing censoring, conditional/matched, or survey design specification, with output.",
+      "id": "STROBE-12d",
+      "item": "12d",
+      "phase": "analysis",
+      "requirement": "Design-specific, if applicable: cohort — how loss to follow-up was addressed; case-control — how matching of cases and controls was addressed; cross-sectional — analytical methods accounting for sampling strategy.",
+      "section": "Methods — Statistical methods",
+      "task_title": "Implement design-specific analysis: censoring/loss, matched analysis, or survey-weighted/design-based methods"
+    },
+    {
+      "applicability": "Always; state explicitly if none were done",
+      "common_error": "Running many sensitivity analyses but reporting only those that support the primary conclusion.",
+      "credit_roles": [
+        "Formal analysis",
+        "Validation"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Each sensitivity analysis targets a named assumption (definition, confounding, missingness, model form) and is prespecified or labelled post hoc.",
+      "evidence": "SAP sensitivity-analysis list and corresponding results table.",
+      "id": "STROBE-12e",
+      "item": "12e",
+      "phase": "analysis",
+      "requirement": "Describe any sensitivity analyses.",
+      "section": "Methods — Statistical methods",
+      "task_title": "Prespecify sensitivity analyses for key assumptions and definitions"
+    },
+    {
+      "applicability": "Always; * separate by case/control and, if applicable, exposed/unexposed",
+      "common_error": "Reporting only the final analysed N, hiding exclusions and attrition that could introduce selection bias.",
+      "credit_roles": [
+        "Data curation",
+        "Investigation"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Stage counts sum correctly, are given by comparison group, and match the analysis dataset row counts.",
+      "evidence": "Participant flow counts table generated from code, reconciled with dataset.",
+      "id": "STROBE-13a",
+      "item": "13a",
+      "phase": "data",
+      "requirement": "Report numbers at each study stage (potentially eligible, examined for eligibility, confirmed eligible, included, completing follow-up, analysed). Marked *: separately for cases/controls and, if applicable, exposed/unexposed.",
+      "section": "Results — Participants",
+      "task_title": "Reconcile participant counts at every stage by group"
+    },
+    {
+      "applicability": "Always; * separate by case/control and, if applicable, exposed/unexposed",
+      "common_error": "Lumping all exclusions as 'did not meet criteria' so differential selection cannot be assessed.",
+      "credit_roles": [
+        "Data curation",
+        "Investigation"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Every loss between stages has a reason category; reasons sum to the stage differences in 13a by group.",
+      "evidence": "Exclusion-reason log and flow table with reason counts.",
+      "id": "STROBE-13b",
+      "item": "13b",
+      "phase": "data",
+      "requirement": "Give reasons for non-participation at each stage. Marked * via item 13: separately for cases/controls and, if applicable, exposed/unexposed.",
+      "section": "Results — Participants",
+      "task_title": "Log and tabulate reasons for exclusion/non-participation per stage and group"
+    },
+    {
+      "applicability": "Always to consider; diagram expected unless counts are trivially simple",
+      "common_error": "Hand-drawing a flow diagram whose numbers no longer match the final analysis dataset.",
+      "credit_roles": [
+        "Visualization",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Flow diagram numbers exactly match 13a/13b counts by group, or a documented decision not to use a diagram is recorded.",
+      "evidence": "Flow diagram figure file with source counts table.",
+      "id": "STROBE-13c",
+      "item": "13c",
+      "phase": "reporting",
+      "requirement": "Consider use of a flow diagram. Marked * via item 13: group-separate information where applicable.",
+      "section": "Results — Participants",
+      "task_title": "Produce participant flow diagram from reconciled stage counts"
+    },
+    {
+      "applicability": "Always; * separate by case/control and, if applicable, exposed/unexposed",
+      "common_error": "Adding p-values to Table 1 to 'test' baseline differences instead of describing balance and confounding potential.",
+      "credit_roles": [
+        "Formal analysis",
+        "Visualization"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Table 1 covers demographics, clinical/social characteristics, exposures and confounders by group, with denominators and summary measures appropriate to distribution.",
+      "evidence": "Code-generated Table 1 with denominator audit.",
+      "id": "STROBE-14a",
+      "item": "14a",
+      "phase": "analysis",
+      "requirement": "Give participant characteristics (e.g. demographic, clinical, social) and information on exposures and potential confounders. Marked *: separately for cases/controls and, if applicable, exposed/unexposed.",
+      "section": "Results — Descriptive data",
+      "task_title": "Generate Table 1 characteristics by comparison group"
+    },
+    {
+      "applicability": "Always; * separate by case/control and, if applicable, exposed/unexposed",
+      "common_error": "Reporting a single overall missing percentage that hides differential missingness of key confounders.",
+      "credit_roles": [
+        "Data curation",
+        "Formal analysis"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Missing n (and %) is reported for every analysis variable, by group, and matches the missing-data methods in 12c.",
+      "evidence": "Missingness table generated from analysis dataset.",
+      "id": "STROBE-14b",
+      "item": "14b",
+      "phase": "analysis",
+      "requirement": "Indicate the number of participants with missing data for each variable of interest. Marked * via item 14: separately by group where applicable.",
+      "section": "Results — Descriptive data",
+      "task_title": "Tabulate missing counts per variable and group"
+    },
+    {
+      "applicability": "Cohort studies only; * separate for exposed/unexposed if applicable",
+      "common_error": "Reporting only maximum follow-up, or person-time that includes time before exposure (immortal time).",
+      "credit_roles": [
+        "Formal analysis",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-observational-design",
+      "definition_of_done": "Mean/median and total follow-up (person-time) are reported overall and by exposed/unexposed group, consistent with censoring rules.",
+      "evidence": "Follow-up/person-time output reconciled with event counts.",
+      "id": "STROBE-14c",
+      "item": "14c",
+      "phase": "analysis",
+      "requirement": "Cohort studies: summarise follow-up time (e.g. average and total amount). No case-control or cross-sectional variant is specified. Marked * via item 14.",
+      "section": "Results — Descriptive data",
+      "task_title": "Summarise follow-up duration and person-time by exposure group"
+    },
+    {
+      "applicability": "Always, with design-specific variant as stated; * separate by group",
+      "common_error": "Reporting only adjusted model estimates with no raw event/exposure numbers to judge data sparsity.",
+      "credit_roles": [
+        "Formal analysis",
+        "Data curation"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Raw counts/summaries underlying the main estimates are shown by group (and over time for cohort), so readers can recompute crude effects.",
+      "evidence": "Outcome/exposure counts table generated from analysis dataset.",
+      "id": "STROBE-15",
+      "item": "15",
+      "phase": "analysis",
+      "requirement": "Design-specific: cohort — numbers of outcome events or summary measures over time; case-control — numbers in each exposure category or summary measures of exposure; cross-sectional — numbers of outcome events or summary measures. Marked *: separately for cases/controls and, if applicable, exposed/unexposed.",
+      "section": "Results — Outcome data",
+      "task_title": "Report raw outcome/exposure counts and summary measures by group and time where relevant"
+    },
+    {
+      "applicability": "Always; adjusted estimates if confounding adjustment was applicable",
+      "common_error": "Presenting only the adjusted model, or changing the adjustment set across outcomes without explanation.",
+      "credit_roles": [
+        "Formal analysis",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Primary table shows unadjusted and adjusted estimates with 95% CIs, exact adjustment set, and rationale linked to the DAG/protocol; interpretation uses magnitude and precision, not p-value alone.",
+      "evidence": "Main results table from code plus adjustment rationale note.",
+      "id": "STROBE-16a",
+      "item": "16a",
+      "phase": "analysis",
+      "requirement": "Give unadjusted and, if applicable, confounder-adjusted estimates with precision (e.g. 95% confidence interval); make clear which confounders were adjusted for and why.",
+      "section": "Results — Main results",
+      "task_title": "Report crude and adjusted estimates with CIs and adjustment-set rationale"
+    },
+    {
+      "applicability": "When continuous variables were categorised",
+      "common_error": "Labelling groups 'low/high' or by quartiles without giving the actual boundary values, preventing replication.",
+      "credit_roles": [
+        "Formal analysis",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Every categorised variable shows numeric boundaries, inclusion of endpoints, and reference group, matching the analysis code.",
+      "evidence": "Table footnotes/methods text checked against code cut-points.",
+      "id": "STROBE-16b",
+      "item": "16b",
+      "phase": "reporting",
+      "requirement": "Report category boundaries when continuous variables were categorised.",
+      "section": "Results — Main results",
+      "task_title": "State exact category boundaries and reference category in tables/methods"
+    },
+    {
+      "applicability": "If relevant; typically cohort/cross-sectional with estimable baseline risk",
+      "common_error": "Translating an odds ratio from a case-control study into absolute risk without the source-population incidence.",
+      "credit_roles": [
+        "Formal analysis",
+        "Methodology"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Absolute risk translation states baseline risk source, time period, and uncertainty, or records why it is not relevant/feasible (e.g. case-control without sampling fractions).",
+      "evidence": "Absolute-risk calculation with inputs, or documented non-applicability note.",
+      "id": "STROBE-16c",
+      "item": "16c",
+      "phase": "analysis",
+      "requirement": "If relevant, consider translating relative-risk estimates into absolute risk for a meaningful time period.",
+      "section": "Results — Main results",
+      "task_title": "Compute absolute risks/risk differences over a stated time horizon where relevant"
+    },
+    {
+      "applicability": "Always; state explicitly if no other analyses were done",
+      "common_error": "Selective reporting of subgroups/sensitivity analyses that agree with the primary result.",
+      "credit_roles": [
+        "Formal analysis",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-statistics-synthesis",
+      "definition_of_done": "Every analysis listed in 12b/12e has a reported result (main text or supplement), including null or unfavourable findings, with exploratory labelling.",
+      "evidence": "Other-analyses results table/supplement cross-checked against SAP list.",
+      "id": "STROBE-17",
+      "item": "17",
+      "phase": "analysis",
+      "requirement": "Report other analyses done, such as subgroup, interaction, and sensitivity analyses.",
+      "section": "Results — Other analyses",
+      "task_title": "Report all prespecified subgroup, interaction, and sensitivity results"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Opening the Discussion with literature review or repeating the abstract without tying findings to objectives.",
+      "credit_roles": [
+        "Writing - original draft",
+        "Conceptualization"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Each objective from item 3 is answered in the key-results summary with estimate and precision, without introducing new results.",
+      "evidence": "Discussion draft with objective-to-finding cross-check.",
+      "id": "STROBE-18",
+      "item": "18",
+      "phase": "reporting",
+      "requirement": "Summarise key results with reference to the study objectives.",
+      "section": "Discussion — Key results",
+      "task_title": "Open Discussion with objective-by-objective summary of key findings"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Generic 'retrospective design and residual confounding' with no assessment of how bias would move the estimate.",
+      "credit_roles": [
+        "Methodology",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-data-extraction-bias",
+      "definition_of_done": "Each major limitation states mechanism, likely direction, and plausible magnitude/impact on the estimate; boilerplate limitation lists are absent.",
+      "evidence": "Limitations section linked to bias register (item 9) and sensitivity results.",
+      "id": "STROBE-19",
+      "item": "19",
+      "phase": "reporting",
+      "requirement": "Discuss study limitations, considering potential bias or imprecision, including likely direction and magnitude of any potential bias.",
+      "section": "Discussion — Limitations",
+      "task_title": "Write limitations analysis with direction/magnitude assessment per bias"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Causal claims ('X causes/prevents Y') from a single observational study, ignoring confounding and multiplicity.",
+      "credit_roles": [
+        "Conceptualization",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-reporting-writing",
+      "definition_of_done": "Interpretation avoids causal language beyond what the design supports, accounts for multiplicity and limitations, and situates findings against prior evidence.",
+      "evidence": "Discussion draft with claim-to-evidence check by a second author.",
+      "id": "STROBE-20",
+      "item": "20",
+      "phase": "reporting",
+      "requirement": "Give a cautious overall interpretation considering objectives, limitations, multiplicity of analyses, similar studies, and other relevant evidence.",
+      "section": "Discussion — Interpretation",
+      "task_title": "Draft cautious interpretation calibrated to design, bias, and external evidence"
+    },
+    {
+      "applicability": "Always",
+      "common_error": "Claiming results apply to 'the general population' from a single-centre or highly selected sample.",
+      "credit_roles": [
+        "Methodology",
+        "Writing - original draft"
+      ],
+      "curriculum_module": "mod-observational-design",
+      "definition_of_done": "Discussion identifies who/where/when results plausibly apply to and where they may not, based on participant/setting characteristics and effect modifiers.",
+      "evidence": "Generalisability paragraph linked to Table 1 and setting description.",
+      "id": "STROBE-21",
+      "item": "21",
+      "phase": "reporting",
+      "requirement": "Discuss generalisability (external validity) of the study results.",
+      "section": "Discussion — Generalisability",
+      "task_title": "Assess transportability to target populations, settings, and time periods"
+    },
+    {
+      "applicability": "Always; parent-study funding if applicable",
+      "common_error": "Naming the funder but omitting its role in analysis/publication decisions, or omitting the original study's funding in secondary analyses.",
+      "credit_roles": [
+        "Funding acquisition",
+        "Project administration"
+      ],
+      "curriculum_module": "mod-ethics-transparency",
+      "definition_of_done": "Funding statement names each source and its role (or no role) for this study and any parent study, or states no funding was received.",
+      "evidence": "Funding statement verified against grant records and parent-study documentation.",
+      "id": "STROBE-22",
+      "item": "22",
+      "phase": "sharing",
+      "requirement": "Give the source of funding and the role of funders for the present study and, if applicable, for the original study on which the article is based.",
+      "section": "Other information — Funding",
+      "task_title": "Disclose funders, grant numbers, and funder role in design, conduct, analysis, and reporting"
+    }
+  ],
+  "license_note": "The PLoS Medicine version is open access under the Creative Commons Attribution License (version not specified in the 2007 notice): unrestricted use, distribution and reproduction in any medium provided the original authors and source are credited. The STROBE authors hold copyright; EQUATOR/STROBE ask users to contact the STROBE coordinating group before extensions, translations or republishing STROBE material in additional journals, books or other media, and to cite the guideline however it is used. This file paraphrases requirements and attributes STROBE; it does not reproduce the checklist verbatim.",
+  "name": "STROBE",
+  "official_url": "https://www.strobe-statement.org/checklists/",
+  "version": "2007 (combined checklist)"
+}

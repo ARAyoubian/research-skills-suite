@@ -17,6 +17,9 @@ import zipfile
 from pathlib import Path
 from urllib.parse import urlparse
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import guideline_pack  # noqa: E402
+
 SPEC_VERSION = "1.1"
 
 CREDIT_ROLES = {
@@ -184,7 +187,7 @@ def validate_plan(plan) -> list:
             if "phase" in t and not (_is_nonempty_str(t["phase"])
                                      or isinstance(t["phase"], (int, float))):
                 errors.append(f"{tlabel} phase must be a string or number")
-            for key in ["suggested_tools", "substeps"]:
+            for key in ["suggested_tools", "substeps", "guideline_items"]:
                 if key in t and t[key] is not None:
                     if not isinstance(t[key], list) or not all(
                             isinstance(x, str) for x in t[key]):
@@ -217,6 +220,36 @@ def validate_plan(plan) -> list:
 
     for tid in list(task_deps):
         visit(tid, [])
+
+    guideline_id = plan.get("guideline_id")
+    if guideline_id is not None:
+        if not _is_nonempty_str(guideline_id):
+            errors.append("guideline_id must be a non-empty string")
+        else:
+            try:
+                packs = guideline_pack.load_packs()
+            except (OSError, json.JSONDecodeError, KeyError) as exc:
+                errors.append(f"cannot load guideline packs: {exc}")
+                packs = {}
+            pack = packs.get(guideline_id)
+            if pack is None and packs:
+                errors.append(
+                    f"unknown guideline_id {guideline_id!r}; available: "
+                    f"{sorted(packs)}")
+            elif pack is not None:
+                valid_ids = {item["id"] for item in pack["items"]}
+                for m in members or []:
+                    if not isinstance(m, dict):
+                        continue
+                    for t in m.get("tasks", []) or []:
+                        if not isinstance(t, dict):
+                            continue
+                        for item_id in t.get("guideline_items", []) or []:
+                            if item_id not in valid_ids:
+                                errors.append(
+                                    f"task {t.get('task_id')} guideline_items "
+                                    f"references unknown {pack['name']} "
+                                    f"item: {item_id}")
 
     if errors:
         raise ValueError("Invalid team plan:\n- " + "\n- ".join(errors))
@@ -263,6 +296,12 @@ def render_master_plan(plan: dict) -> str:
                 f"- **{t['task_id']} | {t['title']}** (Phase {t['phase']}, "
                 f"Deadline: {t['deadline']}, Depends On: {deps}) -> DoD: {t['dod']}")
         lines.append("")
+
+    guideline_id = plan.get("guideline_id")
+    if guideline_id:
+        pack = guideline_pack.load_packs().get(guideline_id)
+        if pack is not None:
+            lines.append(guideline_pack.render_checklist_markdown(pack, plan))
     return "\n".join(lines).strip() + "\n"
 
 
@@ -297,6 +336,14 @@ def render_action_guide(plan: dict, m: dict) -> str:
             f"{', '.join(t.get('suggested_tools', [])) or 'N/A'}",
             f"- **معیار اتمام (Definition of Done):** {t['dod']}",
             "",
+        ])
+        if t.get("guideline_items"):
+            lines.extend([
+                f"- **آیتم‌های گایدلاین (Guideline Items):** "
+                f"{', '.join(t['guideline_items'])}",
+                "",
+            ])
+        lines.extend([
             "**گام‌های دقیق اجرایی (Actionable Substeps):**",
             "",
         ])

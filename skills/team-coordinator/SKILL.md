@@ -10,9 +10,17 @@ reporting guidelines, allocates contributor roles fairly across team members,
 and packages tailored Markdown task guides and Handoff Spec v1.1 files into
 individual ZIP archives ready for `researching-assistant`.
 
-Note on scope: the playbooks align the WBS phases with the relevant
-guideline; they do not yet map every checklist item (e.g. all 27 PRISMA 2020
-items) to tasks. Say "guideline-aligned", not "guideline-compliant".
+Note on scope: PRISMA 2020, TRIPOD+AI and STROBE have item-by-item
+guideline packs (`references/guidelines/*.json`): every checklist item and
+subitem is mapped to a task, CRediT role(s), definition of done, evidence,
+applicability and curriculum module, with coverage validated in CI
+(`scripts/guideline_pack.py validate`). For those three, build the WBS
+from the pack and claim items on tasks via `guideline_items`; the master
+plan then renders a per-project checklist with assignment status. Other
+playbooks (CONSORT/SPIRIT, CLAIM, COREQ/SRQR) remain phase-level
+alignment only. Say "guideline-mapped" for the three packed guidelines
+and "guideline-aligned" for the rest — never "guideline-compliant",
+which only the finished manuscript can be.
 
 ## When to Use
 
@@ -31,7 +39,7 @@ If not already provided in the user prompt, ask concisely in one turn for:
 
 ## Step 2: Select Authoritative Guideline & Build WBS
 
-1. Read `references/guidelines_playbooks.md` and select the cached playbook matching the study type (`PRISMA 2020`, `STROBE`, `CONSORT/SPIRIT`, `TRIPOD+AI 2024`, `CLAIM`, `COREQ/SRQR`, or `OSF/FAIR`).
+1. Read `references/guidelines_playbooks.md` and select the cached playbook matching the study type (`PRISMA 2020`, `STROBE`, `CONSORT/SPIRIT`, `TRIPOD+AI 2024`, `CLAIM`, `COREQ/SRQR`, or `OSF/FAIR`). For PRISMA 2020 / TRIPOD+AI / STROBE also load the item pack (`references/guidelines/prisma-2020.json`, `tripod-ai.json`, `strobe.json`) and set `guideline_id` in the plan JSON.
 2. If the study design is outside the cached playbooks (such as `ARRIVE`, `CHEERS`, `SQUIRE`, or domain-specific engineering standards), search and cite the canonical guideline from the [EQUATOR Network Library](https://equator-network.org/reporting-guidelines/) or official methodology portals before building the WBS.
 3. Enforce real research dependencies (ethics/IRB approval before data collection, protocol registration before final analysis, dual independent screening in systematic reviews with 2+ members).
 
@@ -43,6 +51,7 @@ If not already provided in the user prompt, ask concisely in one turn for:
    - Explicit actionable substeps so the researcher knows exactly what to execute
    - Recommended tools aligned with `researching-assistant` (e.g., Zotero, Rayyan, G*Power, Python, R, Jamovi, Git, OSF)
    - Clear Definition of Done (`dod`) and inter-member dependencies (`depends_on`, as a list of task_ids)
+   - When a guideline pack applies: `guideline_items` listing the pack item IDs this task owns (e.g. `["PRISMA-8", "PRISMA-9"]`). Every applicable item must be owned by exactly the task(s) that produce its evidence; items that do not apply stay unassigned and are explained via the pack's applicability note, never silently dropped.
 
 See `examples/team_plan.json` in the repository for a complete valid plan.
 

@@ -2,6 +2,11 @@
 
 Use these cached playbooks to structure any research project from zero to submission. If the project falls outside these study types, query the fallback authoritative portals listed at the bottom.
 
+PRISMA 2020, TRIPOD+AI and STROBE additionally have item-by-item packs in
+`guidelines/` (see `guidelines/README.md`): build those WBSs from the
+pack, set `guideline_id` in the plan, and claim items via
+`guideline_items` so the master plan renders the per-project checklist.
+
 ## 1. Systematic Review & Meta-Analysis
 - **Standards:** [PRISMA 2020](https://www.prisma-statement.org/prisma-2020), [PRISMA 2020 Checklist](https://www.prisma-statement.org/prisma-2020-checklist), [Cochrane Handbook](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current).
 - **Standard WBS Phases:**

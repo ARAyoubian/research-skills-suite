@@ -30,6 +30,14 @@ investigators (PIs), and student researchers:
    packages:
    - `00_Coordinator_Master_Plan.md`
    - Individual per-researcher ZIP archives containing `01_Researcher_Action_Guide.md` and `02_For_Researching_Assistant.md` (**Handoff Spec v1.1**, including optional per-project `report_email`).
+   - **Item-by-item guideline packs** for PRISMA 2020 (27 items, 21
+     subitems), TRIPOD+AI (27 items, 35 subitems) and STROBE (22 items,
+     18 subitems): every checklist item/subitem mapped to a task, CRediT
+     role(s), definition of done, evidence, applicability and curriculum
+     module, with 100% coverage validated in CI. Set `guideline_id` in
+     the plan and claim items via `guideline_items`; the master plan
+     renders a per-project checklist with per-item assignment status.
+     See `skills/team-coordinator/references/guidelines/README.md`.
 
 2. **`researching-assistant` (`skills/researching-assistant/`)**
    A zero-ghostwriting research mentor and tool coach that ingests
@@ -39,6 +47,16 @@ investigators (PIs), and student researchers:
    (100 curated tutorials), schedules FSRS-inspired spaced-repetition
    concept reviews, and builds bilingual (Persian + English) 72-hour
    progress digests.
+   - **Curriculum modules** (`references/curriculum/modules.json`, English
+     core with a Persian overlay in `modules.fa.json`) are linked from
+     guideline-pack items, so the researcher meets each module — objective,
+     exercise with concrete output, pass criterion, official sources —
+     exactly when their task needs it.
+   - **Verified tool catalog:** every tool carries its official URL,
+     cost/license note, free alternative, and `last_verified` date
+     (verified 2026-12-24). Re-verify periodically with
+     `scripts/check_tool_links.py --live`; verification older than 90 days
+     is reported as stale, never silently presented as fresh.
    - Digests are **consent-gated**: they are built only after the researcher
      explicitly consents, and can be paused, resumed, or withdrawn at any
      time. Building a digest never advances any cursor; cursors advance per
@@ -86,6 +104,7 @@ investigators (PIs), and student researchers:
 ├── CHANGELOG.md
 ├── LICENSE
 ├── README.md
+├── ROADMAP.md
 ├── examples/                  # runnable sample plan + expected outputs
 ├── tests/                     # stdlib unittest suite (no extra dependencies)
 ├── .github/workflows/ci.yml   # tests + Quick Start smoke test
@@ -94,20 +113,23 @@ investigators (PIs), and student researchers:
     │   ├── SKILL.md
     │   ├── references/
     │   │   ├── credit_role_matrix.md
+    │   │   ├── guidelines/          # PRISMA/TRIPOD+AI/STROBE item packs
     │   │   ├── guidelines_playbooks.md
     │   │   └── handoff_spec_v1.md   # documents Handoff Spec v1.1
     │   └── scripts/
+    │       ├── guideline_pack.py
     │       └── package_team_outputs.py
     └── researching-assistant/
         ├── SKILL.md
         ├── references/
-        │   ├── curriculum/ (01..05)
+        │   ├── curriculum/ (01..05 + modules.json + modules.fa.json)
         │   ├── tools/tools_catalog.json
         │   ├── email_templates.md
         │   └── evolution_engine.md
         ├── schemas/
         │   └── global_profile.schema.json
         └── scripts/
+            ├── check_tool_links.py
             └── workspace_manager.py
 ```
 
@@ -193,16 +215,23 @@ Quick Start smoke test above.
 
 ## Limitations & Maturity
 
-This is a **research prototype** (v1.1.0), intended to run under human mentor
-supervision — not an autonomous research manager.
+This is a **research prototype** (v1.1.0 released; scientific-depth work
+unreleased on top), intended to run under human mentor supervision — not
+an autonomous research manager.
 
-- Guideline playbooks align WBS phases with reporting guidelines; they do
-  not yet map every checklist item (e.g. all 27 PRISMA 2020 items) to tasks.
-  The accurate claim is "guideline-aligned", not "guideline-compliant".
+- PRISMA 2020, TRIPOD+AI and STROBE are mapped item-by-item (100%
+  checklist coverage, validated in CI); requirement texts are paraphrases
+  and the official checklists remain authoritative. Other playbooks
+  (CONSORT/SPIRIT, CLAIM, COREQ/SRQR) align WBS phases only. The accurate
+  claims are "guideline-mapped" / "guideline-aligned", not
+  "guideline-compliant" — only a finished manuscript can be that.
 - Concept review uses a simple **FSRS-inspired heuristic**, not the FSRS
   algorithm, and is not fitted to review history.
-- Curriculum and playbook references are concise pointers to authoritative
+- Curriculum modules are concise, exercise-based pointers to authoritative
   sources, not substitutes for them.
+- Tool catalog cost/license data was verified on 2026-12-24 and goes
+  stale; `check_tool_links.py` reports freshness and link health, but
+  prices and licensing change without notice.
 - The regression gate checks the zero-ghostwriting guardrail's presence and
   state/schema integrity; it cannot judge semantic weakening of the policy.
 - Digest delivery depends on the host agent's email capability; the state
